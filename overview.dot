@@ -1,0 +1,84 @@
+digraph {
+    rankdir = BT;
+    "Trait::Traced_cpan:KAIEPI_1.1.0_2" [color=gray];
+    "Trait::Traced_cpan:KAIEPI_1.1.0_2" -> "Concurrent::Queue_zef:raku-community-modules_1.2_0";
+    "Trait::Traced_cpan:KAIEPI_1.1.0_2" -> "Kind_zef:Kaiepi_1.0.3_2";
+
+    "JSON::Fast_zef:timo_0.21.0_0" [color=green];
+
+    "Trait::Traced_github:Kaiepi_0.4.4_1" [color=gray];
+    "Trait::Traced_github:Kaiepi_0.4.4_1" -> "Kind_zef:Kaiepi_1.0.3_2";
+
+    "Type-Relations-Digraph_zef:finanalyst_0.2.0_0" [color=gray];
+    "Type-Relations-Digraph_zef:finanalyst_0.2.0_0" -> "File::Directory::Tree_zef:raku-community-modules_0.2_0";
+    "Type-Relations-Digraph_zef:finanalyst_0.2.0_0" -> "Rakudo-Type-Introspection_zef:lizmat_0.0.3_0";
+
+    "Concurrent::Queue_zef:raku-community-modules_1.2_0" [color=gray];
+
+    "File::Temp_zef:raku-community-modules_0.0.12_0" [color=green];
+    "File::Temp_zef:raku-community-modules_0.0.12_0" -> "File::Directory::Tree_zef:raku-community-modules_0.2_0";
+
+    "Kind_zef:Kaiepi_1.0.3_2" [color=red];
+
+    "Rakudo-Type-Introspection_zef:lizmat_0.0.3_0" [color=red];
+
+    "Rakudo::Perl6::Tracer__0.1.1_0" [color=red];
+    "Rakudo::Perl6::Tracer__0.1.1_0" -> "Rakudo::Perl6::Parsing__1.0.1_0";
+
+    "Rakudo::Perl6::Tracer__0.1.1_0" [color=gray];
+    "Rakudo::Perl6::Tracer__0.1.1_0" -> "Rakudo::Perl6::Parsing__1.0.1_0";
+
+    "Kind::Subset::Parametric_zef:Kaiepi_1.0.0_1" [color=gray];
+    "Kind::Subset::Parametric_zef:Kaiepi_1.0.0_1" -> "Kind_zef:Kaiepi_1.0.3_2";
+
+    "Type-Relations-Digraph_zef:finanalyst_0.2.0_0" [color=gray];
+    "Type-Relations-Digraph_zef:finanalyst_0.2.0_0" -> "Rakudo-Type-Introspection_zef:lizmat_0.0.3_0";
+    "Type-Relations-Digraph_zef:finanalyst_0.2.0_0" -> "File::Directory::Tree_zef:raku-community-modules_0.2_0";
+
+    "Kind::Subset::Parametric_github:Kaiepi_0.0.5_0" [color=gray];
+    "Kind::Subset::Parametric_github:Kaiepi_0.0.5_0" -> "Kind_zef:Kaiepi_1.0.3_2";
+
+    "File::Directory::Tree_zef:raku-community-modules_0.2_0" [color=green];
+
+    "Trait::Traced_cpan:KAIEPI_1.1.1_2" [color=gray];
+    "Trait::Traced_cpan:KAIEPI_1.1.1_2" -> "Kind_zef:Kaiepi_1.0.3_2";
+    "Trait::Traced_cpan:KAIEPI_1.1.1_2" -> "Concurrent::Queue_zef:raku-community-modules_1.2_0";
+
+    "Rakudo::Perl6::Format__0.1_0" [color=gray];
+    "Rakudo::Perl6::Format__0.1_0" -> "Rakudo::Perl6::Parsing__1.0.1_0";
+
+    "Kind::Subset::Parametric_zef:Kaiepi_1.0.0_1" [color=gray];
+    "Kind::Subset::Parametric_zef:Kaiepi_1.0.0_1" -> "Kind_zef:Kaiepi_1.0.3_2";
+
+    "UML::Translators_zef:antononcube_0.1.7_1" [color=red];
+
+    "Rakudo::Perl6::Format__0.1_0" [color=gray];
+    "Rakudo::Perl6::Format__0.1_0" -> "Rakudo::Perl6::Parsing__1.0.1_0";
+
+    "Trait::Traced_cpan:KAIEPI_0.4.4_1" [color=gray];
+    "Trait::Traced_cpan:KAIEPI_0.4.4_1" -> "Kind_zef:Kaiepi_1.0.3_2";
+
+    "Kind::Subset::Parametric_cpan:KAIEPI_0.0.4_0" [color=gray];
+    "Kind::Subset::Parametric_cpan:KAIEPI_0.0.4_0" -> "Kind_zef:Kaiepi_1.0.3_2";
+
+    "URI_zef:raku-community-modules_0.3.8_0" [color=green];
+
+    "HTTP::Tinyish_zef:skaji_0.4.2_0" [color=green];
+    "HTTP::Tinyish_zef:skaji_0.4.2_0" -> "File::Temp_zef:raku-community-modules_0.0.12_0";
+
+    "Trait::Traced_github:Kaiepi_1.1.1_2" [color=gray];
+    "Trait::Traced_github:Kaiepi_1.1.1_2" -> "Concurrent::Queue_zef:raku-community-modules_1.2_0";
+    "Trait::Traced_github:Kaiepi_1.1.1_2" -> "Kind_zef:Kaiepi_1.0.3_2";
+
+    "Kind::Subset::Parametric_cpan:KAIEPI_0.0.5_0" [color=gray];
+    "Kind::Subset::Parametric_cpan:KAIEPI_0.0.5_0" -> "Kind_zef:Kaiepi_1.0.3_2";
+
+    "Rakudo::Perl6::Parsing__1.0.1_0" [color=red];
+
+    "RakuPM_zef:skyter10086_1.1.6_1" [color=red];
+    "RakuPM_zef:skyter10086_1.1.6_1" -> "HTTP::Tinyish_zef:skaji_0.4.2_0";
+    "RakuPM_zef:skyter10086_1.1.6_1" -> "URI_zef:raku-community-modules_0.3.8_0";
+    "RakuPM_zef:skyter10086_1.1.6_1" -> "JSON::Fast_zef:timo_0.21.0_0";
+
+
+}

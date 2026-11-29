@@ -1,0 +1,54 @@
+BDD::Behave – AlwaysFail
+Base64 – OK
+Blogin – OK
+CBOR::Simple – OK
+Cro::Core – OK
+Cro::HTTP – OK
+Cro::TLS – OK
+Cro::WebSocket – OK
+Crypt::Random – OK
+Date::Discordian – OK
+DateTime::Parse – OK
+Digest – OK
+Digest::HMAC – OK
+Digest::SHA1::Native – OK
+File::Directory::Tree – OK
+File::Find – OK
+File::Temp – OK
+File::Which – OK
+HTTP::HPACK – OK
+HTTP::Tinyish – OK
+IO::Path::ChildSecure – OK
+IO::Socket::Async::SSL – InstallableButUntested
+JSON::Class – AlwaysFail
+JSON::Fast – OK
+JSON::JWT – OK
+JSON::Marshal – OK
+JSON::Name – OK
+JSON::OptIn – OK
+JSON::Unmarshal – OK
+Kind – Fail, Bisected: 55b1e921c770576ca04ebdd9f555662678827951
+LibraryMake – OK
+License::SPDX – AlwaysFail
+Lingua::EN::Numbers – OK
+Log::Timeline – OK
+META6 – AlwaysFail
+MIME::Base64 – OK
+Mux – OK
+OO::Monitors – OK
+OpenSSL – OK
+RakuPM – Fail, Bisected: a9267d86e25eb26b20c150f8138a45aedf017bc4
+Rakudo – OK
+Rakudo-Type-Introspection – Fail, Bisected: 55b1e921c770576ca04ebdd9f555662678827951
+Rakudo::Perl6::Parsing – Fail, Bisected: bd65915b260100799914514191bd648cfb2fa902
+Rakudo::Perl6::Tracer – Fail, Bisected: bd65915b260100799914514191bd648cfb2fa902
+Shell::Command – OK
+Template::HAML – OK
+Test::META – AlwaysFail
+Test::Output – OK
+TinyFloats – OK
+UML::Translators – Fail, Bisected: 55b1e921c770576ca04ebdd9f555662678827951
+URI – OK
+XML – OK
+YAMLish – OK
+if – OK
