@@ -1,0 +1,107 @@
+Running as unit: run-p828599-i877989.service; invocation ID: 1c9908040cd443dd96b4166c67d65832
+Press ^] three times within 1s to disconnect TTY.
+===> Searching for: HTML::Canvas::To::PDF
+===> Found: HTML::Canvas::To::PDF:ver<0.0.13>:auth<zef:dwarring> [via Zef::Repository::Ecosystems<fez>]
+[HTML::Canvas::To::PDF] Command: curl --silent -L -o /home/coke/sandbox/blin/data/zef-data/tmp/1796268997.828600.1368.3853871148776/f994348cba16099718fee975360aac2faa41b3c6.tar.gz https://360.zef.pm/H/TM/HTML_CANVAS_TO_PDF/f994348cba16099718fee975360aac2faa41b3c6.tar.gz
+===> Fetching [OK]: HTML::Canvas::To::PDF:ver<0.0.13>:auth<zef:dwarring> to /home/coke/sandbox/blin/data/zef-data/tmp/1796268997.828600.1368.3853871148776/f994348cba16099718fee975360aac2faa41b3c6.tar.gz
+[HTML::Canvas::To::PDF] Command: tar -t -f ./f994348cba16099718fee975360aac2faa41b3c6.tar.gz
+[HTML::Canvas::To::PDF] Command: tar -xvf ./f994348cba16099718fee975360aac2faa41b3c6.tar.gz -C ../f994348cba16099718fee975360aac2faa41b3c6.tar.gz
+===> Extraction [OK]: HTML::Canvas::To::PDF to /home/coke/sandbox/blin/data/zef-data/tmp/f994348cba16099718fee975360aac2faa41b3c6.tar.gz
+===> Testing: HTML::Canvas::To::PDF:ver<0.0.13>:auth<zef:dwarring>
+[HTML::Canvas::To::PDF] Command: /tmp/whateverable/rakudo-moar/40301a952358352a8addcd60a553224f907abc1f/bin/perl6 -I /home/coke/sandbox/blin/data/zef-data/tmp/f994348cba16099718fee975360aac2faa41b3c6.tar.gz/HTML-Canvas-To-PDF-0.0.13 t/00-readme.t
+[HTML::Canvas::To::PDF] 1..1
+[HTML::Canvas::To::PDF] not ok 1 - code sample
+[HTML::Canvas::To::PDF] # Failed test 'code sample'
+[HTML::Canvas::To::PDF] # at t/00-readme.t line 21
+[HTML::Canvas::To::PDF] # ===SORRY!=== Error while compiling /home/coke/sandbox/blin/data/zef-data/tmp/f994348cba16099718fee975360aac2faa41b3c6.tar.gz/HTML-Canvas-To-PDF-0.0.13/lib/HTML/Canvas/To/PDF.rakumod (HTML::Canvas::To::PDF)
+[HTML::Canvas::To::PDF] # ===SORRY!===
+[HTML::Canvas::To::PDF] # existskey requires a concrete object (got a NQPMu type object instead)
+[HTML::Canvas::To::PDF] # 
+[HTML::Canvas::To::PDF] # at /home/coke/sandbox/blin/data/zef-data/tmp/f994348cba16099718fee975360aac2faa41b3c6.tar.gz/HTML-Canvas-To-PDF-0.0.13/lib/HTML/Canvas/To/PDF.rakumod (HTML::Canvas::To::PDF):3
+[HTML::Canvas::To::PDF] # ------> <BOL><HERE>use HTML::Canvas :FillRule;
+[HTML::Canvas::To::PDF] # 
+[HTML::Canvas::To::PDF] eval error: use v6;
+[HTML::Canvas::To::PDF] # Finish an existing PDF. Add a background color and page numbers
+[HTML::Canvas::To::PDF] use PDF::Lite;
+[HTML::Canvas::To::PDF] use PDF::Content;
+[HTML::Canvas::To::PDF] use PDF::Content::Page;
+[HTML::Canvas::To::PDF] use HTML::Canvas::To::PDF;
+[HTML::Canvas::To::PDF] # render to a PDF page
+[HTML::Canvas::To::PDF] my PDF::Lite $pdf .= open: "examples/render-pdf-test-sheets.pdf";
+[HTML::Canvas::To::PDF] # use a cache for shared resources such as fonts and images.
+[HTML::Canvas::To::PDF] # for faster production and smaller multi-page PDF files
+[HTML::Canvas::To::PDF] my HTML::Canvas::To::PDF::Cache $cache .= new;
+[HTML::Canvas::To::PDF] my UInt $pages = $pdf.page-count;
+[HTML::Canvas::To::PDF] for 1 .. $pages -> $page-num {
+[HTML::Canvas::To::PDF]     my PDF::Content::Page $page = $pdf.page($page-num);
+[HTML::Canvas::To::PDF]     my PDF::Content $gfx = $page.pre-gfx;
+[HTML::Canvas::To::PDF]     $gfx.html-canvas: :$cache, -> \ctx {
+[HTML::Canvas::To::PDF]         ctx.fillStyle = "rgba(0, 0, 200, 0.2)";
+[HTML::Canvas::To::PDF]         ctx.fillRect(10, 25, $page.width - 20, $page.height - 45);
+[HTML::Canvas::To::PDF]         ctx.font = "12px Arial";
+[HTML::Canvas::To::PDF]         ctx.fillStyle = "rgba(50, 50, 200, 0.8)";
+[HTML::Canvas::To::PDF]         ctx.fillText("Page $page-num/$pages", 550, 15);
+[HTML::Canvas::To::PDF]     }
+[HTML::Canvas::To::PDF] }
+[HTML::Canvas::To::PDF] $pdf.save-as: "examples/demo.pdf";
+[HTML::Canvas::To::PDF]   in block  at t/00-readme.t line 21
+[HTML::Canvas::To::PDF]   in block <unit> at t/00-readme.t line 14
+[HTML::Canvas::To::PDF] # You failed 1 test of 1
+[HTML::Canvas::To::PDF] Command: /tmp/whateverable/rakudo-moar/40301a952358352a8addcd60a553224f907abc1f/bin/perl6 -I /home/coke/sandbox/blin/data/zef-data/tmp/f994348cba16099718fee975360aac2faa41b3c6.tar.gz/HTML-Canvas-To-PDF-0.0.13 t/direction.t
+[HTML::Canvas::To::PDF] ===SORRY!=== Error while compiling t/direction.t
+[HTML::Canvas::To::PDF] ===SORRY!===
+[HTML::Canvas::To::PDF] existskey requires a concrete object (got a NQPMu type object instead)
+[HTML::Canvas::To::PDF] at t/direction.t:5
+[HTML::Canvas::To::PDF] ------> <BOL><HERE>use HTML::Canvas;
+[HTML::Canvas::To::PDF] Command: /tmp/whateverable/rakudo-moar/40301a952358352a8addcd60a553224f907abc1f/bin/perl6 -I /home/coke/sandbox/blin/data/zef-data/tmp/f994348cba16099718fee975360aac2faa41b3c6.tar.gz/HTML-Canvas-To-PDF-0.0.13 t/font-face.t
+[HTML::Canvas::To::PDF] ===SORRY!=== Error while compiling t/font-face.t
+[HTML::Canvas::To::PDF] ===SORRY!===
+[HTML::Canvas::To::PDF] existskey requires a concrete object (got a NQPMu type object instead)
+[HTML::Canvas::To::PDF] at t/font-face.t:5
+[HTML::Canvas::To::PDF] ------> <BOL><HERE>use HTML::Canvas;
+[HTML::Canvas::To::PDF] Command: /tmp/whateverable/rakudo-moar/40301a952358352a8addcd60a553224f907abc1f/bin/perl6 -I /home/coke/sandbox/blin/data/zef-data/tmp/f994348cba16099718fee975360aac2faa41b3c6.tar.gz/HTML-Canvas-To-PDF-0.0.13 t/path-2d.t
+[HTML::Canvas::To::PDF] ===SORRY!=== Error while compiling t/path-2d.t
+[HTML::Canvas::To::PDF] ===SORRY!===
+[HTML::Canvas::To::PDF] existskey requires a concrete object (got a NQPMu type object instead)
+[HTML::Canvas::To::PDF] at t/path-2d.t:6
+[HTML::Canvas::To::PDF] ------> <BOL><HERE>use HTML::Canvas;
+[HTML::Canvas::To::PDF] Command: /tmp/whateverable/rakudo-moar/40301a952358352a8addcd60a553224f907abc1f/bin/perl6 -I /home/coke/sandbox/blin/data/zef-data/tmp/f994348cba16099718fee975360aac2faa41b3c6.tar.gz/HTML-Canvas-To-PDF-0.0.13 t/render-pdf-basic.t
+[HTML::Canvas::To::PDF] ===SORRY!=== Error while compiling t/render-pdf-basic.t
+[HTML::Canvas::To::PDF] ===SORRY!===
+[HTML::Canvas::To::PDF] existskey requires a concrete object (got a NQPMu type object instead)
+[HTML::Canvas::To::PDF] at t/render-pdf-basic.t:6
+[HTML::Canvas::To::PDF] ------> <BOL><HERE>use HTML::Canvas;
+[HTML::Canvas::To::PDF] Command: /tmp/whateverable/rakudo-moar/40301a952358352a8addcd60a553224f907abc1f/bin/perl6 -I /home/coke/sandbox/blin/data/zef-data/tmp/f994348cba16099718fee975360aac2faa41b3c6.tar.gz/HTML-Canvas-To-PDF-0.0.13 t/render-pdf-test-sheets.t
+[HTML::Canvas::To::PDF] ===SORRY!=== Error while compiling t/render-pdf-test-sheets.t
+[HTML::Canvas::To::PDF] ===SORRY!===
+[HTML::Canvas::To::PDF] existskey requires a concrete object (got a NQPMu type object instead)
+[HTML::Canvas::To::PDF] at t/render-pdf-test-sheets.t:7
+[HTML::Canvas::To::PDF] ------> <BOL><HERE>use HTML::Canvas;
+[HTML::Canvas::To::PDF] Command: /tmp/whateverable/rakudo-moar/40301a952358352a8addcd60a553224f907abc1f/bin/perl6 -I /home/coke/sandbox/blin/data/zef-data/tmp/f994348cba16099718fee975360aac2faa41b3c6.tar.gz/HTML-Canvas-To-PDF-0.0.13 t/transforms.t
+[HTML::Canvas::To::PDF] ===SORRY!=== Error while compiling t/transforms.t
+[HTML::Canvas::To::PDF] ===SORRY!===
+[HTML::Canvas::To::PDF] existskey requires a concrete object (got a NQPMu type object instead)
+[HTML::Canvas::To::PDF] at t/transforms.t:6
+[HTML::Canvas::To::PDF] ------> <BOL><HERE>use HTML::Canvas;
+===> Testing [FAIL]: HTML::Canvas::To::PDF:ver<0.0.13>:auth<zef:dwarring>
+[HTML::Canvas::To::PDF] Failed to get passing tests, but continuing with --force-test
+===> Installing: HTML::Canvas::To::PDF:ver<0.0.13>:auth<zef:dwarring>
+===> Install [FAIL] for HTML::Canvas::To::PDF:ver<0.0.13>:auth<zef:dwarring>: ===SORRY!=== Error while compiling /home/coke/sandbox/blin/installed/HTML::Canvas::To::PDF_zef:dwarring_0.0.13_0/sources/03F1CB9D4CF4D7D191FB2A78B6A5BD4B1381B7D4 (HTML::Canvas::To::PDF)
+===SORRY!===
+existskey requires a concrete object (got a NQPMu type object instead)
+
+at /home/coke/sandbox/blin/installed/HTML::Canvas::To::PDF_zef:dwarring_0.0.13_0/sources/03F1CB9D4CF4D7D191FB2A78B6A5BD4B1381B7D4 (HTML::Canvas::To::PDF):3
+------> <BOL><HERE>use HTML::Canvas :FillRule;
+
+===SORRY!=== Error while compiling /home/coke/sandbox/blin/installed/HTML::Canvas::To::PDF_zef:dwarring_0.0.13_0/sources/03F1CB9D4CF4D7D191FB2A78B6A5BD4B1381B7D4 (HTML::Canvas::To::PDF)
+===SORRY!===
+existskey requires a concrete object (got a NQPMu type object instead)
+
+at /home/coke/sandbox/blin/installed/HTML::Canvas::To::PDF_zef:dwarring_0.0.13_0/sources/03F1CB9D4CF4D7D191FB2A78B6A5BD4B1381B7D4 (HTML::Canvas::To::PDF):3
+------> <BOL><HERE>use HTML::Canvas :FillRule;
+
+          Finished with result: exit-code
+Main processes terminated with: code=exited, status=1/FAILURE
+               Service runtime: 18.020s
+             CPU time consumed: 21.967s
+                   Memory peak: 1.3G (swap: 0B)

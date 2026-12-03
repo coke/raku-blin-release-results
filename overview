@@ -1,23 +1,54 @@
-BDD::Behave – AlwaysFail
+App::FontSample – OK
+App::Prove6 – OK
 Base64 – OK
-Blogin – OK
+Base64::Native – OK
 CBOR::Simple – OK
+CRDT – Fail, Bisected: 6dae5d1b6680f78413cd0cfa401d68b856dff6d7
+CRoaring – OK
+CSS::Font::Resources – OK
+CSS::Grammar – OK
+CSS::Module – OK
+CSS::Module::CSS3::Selectors – OK
+CSS::Properties – OK
+CSS::Specification – OK
+CSS::Writer – OK
+Cairo – AlwaysFail
+Color – OK
+Color::Names – OK
+Compress::Zlib – OK
+Compress::Zlib::Raw – OK
 Cro::Core – OK
 Cro::HTTP – OK
 Cro::TLS – OK
-Cro::WebSocket – OK
 Crypt::Random – OK
-Date::Discordian – OK
+DBIish – AlwaysFail
 DateTime::Parse – OK
 Digest – OK
 Digest::HMAC – OK
-Digest::SHA1::Native – OK
+Digest::SHA256::Native – OK
+Display::Listings – OK
+Distribution::Builder::Cmake-alt – AlwaysFail
+Distribution::Builder::MakeFromJSON – OK
 File::Directory::Tree – OK
 File::Find – OK
 File::Temp – OK
 File::Which – OK
+Font::AFM – OK
+Font::FreeType – OK
+FontConfig – OK
+GTK::Simple – OK
+Getopt::Long – OK
+Gzz::Readline – AlwaysFail
+Gzz::Text::Utils – OK
+HTML::Canvas – Fail, Bisected: 6dae5d1b6680f78413cd0cfa401d68b856dff6d7
+HTML::Canvas::To::PDF – Fail, Bisected: 6dae5d1b6680f78413cd0cfa401d68b856dff6d7
 HTTP::HPACK – OK
 HTTP::Tinyish – OK
+HarfBuzz – OK
+HarfBuzz::Font::FreeType – OK
+HarfBuzz::Shaper::Cairo – OK
+Hash::Agnostic – OK
+Hash::int – OK
 IO::Path::ChildSecure – OK
 IO::Socket::Async::SSL – InstallableButUntested
 JSON::Class – AlwaysFail
@@ -26,29 +57,68 @@ JSON::JWT – OK
 JSON::Marshal – OK
 JSON::Name – OK
 JSON::OptIn – OK
+JSON::Tiny – OK
 JSON::Unmarshal – OK
-Kind – Fail, Bisected: 55b1e921c770576ca04ebdd9f555662678827951
+LLM::Chat – OK
+LLM::Data::Inference – OK
+LWP::Simple – OK
+LibCurl – AlwaysFail
 LibraryMake – OK
 License::SPDX – AlwaysFail
-Lingua::EN::Numbers – OK
 Log::Timeline – OK
 META6 – AlwaysFail
 MIME::Base64 – OK
-Mux – OK
+MacOS::NativeLib – OK
+Method::Also – OK
+Native::Packing – OK
+NativeHelpers::Blob – OK
 OO::Monitors – OK
 OpenSSL – OK
+P5readlink – OK
+PDF – OK
+PDF::API6 – OK
+PDF::Class – OK
+PDF::Content – Fail, Bisected: 40301a952358352a8addcd60a553224f907abc1f
+PDF::Font::Loader – OK
+PDF::Font::Loader::CSS – OK
+PDF::Font::Loader::HarfBuzz – OK
+PDF::Grammar – OK
+PDF::Lite – OK
+Path::Finder – OK
+Pod::Load – AlwaysFail
+Pod::To::Man – OK
+Pod::To::Markdown – AlwaysFail
+Pod::Usage – OK
+Raku::Pod::Render – AlwaysFail
 RakuPM – Fail, Bisected: a9267d86e25eb26b20c150f8138a45aedf017bc4
 Rakudo – OK
-Rakudo-Type-Introspection – Fail, Bisected: 55b1e921c770576ca04ebdd9f555662678827951
-Rakudo::Perl6::Parsing – Fail, Bisected: bd65915b260100799914514191bd648cfb2fa902
-Rakudo::Perl6::Tracer – Fail, Bisected: bd65915b260100799914514191bd648cfb2fa902
+Rakudo::Perl6::Parsing – Fail, Bisected: 428aace216c695bd2d311eb4ee2bf43d71502468
+Rakudo::Perl6::Tracer – Fail, Bisected: 428aace216c695bd2d311eb4ee2bf43d71502468
+Roaring::Tags – OK
 Shell::Command – OK
-Template::HAML – OK
+String::Utils – OK
+Syntax::Highlighters – OK
+System::Query – OK
+TAP – OK
+Temp::Path – OK
+Template::Jinja2 – OK
+Template::Mustache – OK
+Term::ReadKey – OK
+Term::termios – OK
+Terminal::ANSI – OK
+Terminal::WCWidth – OK
+Terminal::Width – AlwaysFail
+Test::Deeply::Relaxed – AlwaysFail
 Test::META – AlwaysFail
 Test::Output – OK
+Test::When – OK
+Testo – OK
+Text::FriBidi – OK
 TinyFloats – OK
-UML::Translators – Fail, Bisected: 55b1e921c770576ca04ebdd9f555662678827951
+Tokenizers – OK
+UML::Translators – Fail, Bisected: 428aace216c695bd2d311eb4ee2bf43d71502468
 URI – OK
-XML – OK
-YAMLish – OK
+UUID – OK
+UUID::V4 – OK
 if – OK
+sigpipe – OK

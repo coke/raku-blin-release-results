@@ -1,0 +1,52 @@
+Running as unit: run-p776331-i835688.service; invocation ID: 60a4fecc79ea4577ae6420293e296ed8
+Press ^] three times within 1s to disconnect TTY.
+===> Searching for: UML::Translators
+===> Found: UML::Translators:ver<0.1.8>:auth<zef:antononcube>:api<1> [via Zef::Repository::Ecosystems<fez>]
+[UML::Translators] Command: curl --silent -L -o /home/coke/sandbox/blin/data/zef-data/tmp/1796266628.776336.4387.295522786702/2e2bb3a0fe12136317b0e7a899e84318a35e1efa.tar.gz https://360.zef.pm/U/ML/UML_TRANSLATORS/2e2bb3a0fe12136317b0e7a899e84318a35e1efa.tar.gz
+===> Fetching [OK]: UML::Translators:ver<0.1.8>:auth<zef:antononcube>:api<1> to /home/coke/sandbox/blin/data/zef-data/tmp/1796266628.776336.4387.295522786702/2e2bb3a0fe12136317b0e7a899e84318a35e1efa.tar.gz
+[UML::Translators] Command: tar -t -f ./2e2bb3a0fe12136317b0e7a899e84318a35e1efa.tar.gz
+[UML::Translators] Command: tar -xvf ./2e2bb3a0fe12136317b0e7a899e84318a35e1efa.tar.gz -C ../2e2bb3a0fe12136317b0e7a899e84318a35e1efa.tar.gz
+===> Extraction [OK]: UML::Translators to /home/coke/sandbox/blin/data/zef-data/tmp/2e2bb3a0fe12136317b0e7a899e84318a35e1efa.tar.gz
+===> Testing: UML::Translators:ver<0.1.8>:auth<zef:antononcube>:api<1>
+[UML::Translators] Command: /tmp/whateverable/rakudo-moar/40301a952358352a8addcd60a553224f907abc1f/bin/perl6 -I /home/coke/sandbox/blin/data/zef-data/tmp/2e2bb3a0fe12136317b0e7a899e84318a35e1efa.tar.gz/dist t/01-over-classes.rakutest
+[UML::Translators] 1..7
+[UML::Translators] ok 1 - to-plant-uml-spec call
+[UML::Translators] ok 2 - to-wl-uml-spec call
+[UML::Translators] ok 3 - to-uml-spec call
+[UML::Translators] not ok 4 - Expected relationships
+[UML::Translators] # Failed test 'Expected relationships'
+[UML::Translators] # at t/01-over-classes.rakutest line 36
+[UML::Translators] # expected: 'True'
+[UML::Translators] #      got: 'False'
+[UML::Translators] ok 5 - to-uml-spec call with :remove-unlinked
+[UML::Translators] ok 6 - to-uml-spec call with remove=><D>
+[UML::Translators] ok 7 - to-uml-spec call with remove=><D> has "remove D"
+[UML::Translators] # You failed 1 test of 7
+[UML::Translators] Command: /tmp/whateverable/rakudo-moar/40301a952358352a8addcd60a553224f907abc1f/bin/perl6 -I /home/coke/sandbox/blin/data/zef-data/tmp/2e2bb3a0fe12136317b0e7a899e84318a35e1efa.tar.gz/dist t/02-over-grammars.rakutest
+[UML::Translators] 1..5
+[UML::Translators] ok 1 - to-plant-uml-spec call
+[UML::Translators] ok 2 - to-wl-uml-spec call
+[UML::Translators] ok 3 - to-uml-spec call
+[UML::Translators] not ok 4 - Expected role relationships
+[UML::Translators] not ok 5 - Expected methods
+[UML::Translators] # Failed test 'Expected role relationships'
+[UML::Translators] # at t/02-over-grammars.rakutest line 36
+[UML::Translators] # expected: 'True'
+[UML::Translators] #      got: 'False'
+[UML::Translators] # Failed test 'Expected methods'
+[UML::Translators] # at t/02-over-grammars.rakutest line 47
+[UML::Translators] # expected: 'True'
+[UML::Translators] #      got: 'False'
+[UML::Translators] # You failed 2 tests of 5
+===> Testing [FAIL]: UML::Translators:ver<0.1.8>:auth<zef:antononcube>:api<1>
+[UML::Translators] Failed to get passing tests, but continuing with --force-test
+===> Installing: UML::Translators:ver<0.1.8>:auth<zef:antononcube>:api<1>
+===> Install [OK] for UML::Translators:ver<0.1.8>:auth<zef:antononcube>:api<1>
+
+1 bin/ script [to-uml-spec] installed to:
+/home/coke/sandbox/blin/installed/UML::Translators_zef:antononcube_0.1.8_1/bin
+          Finished with result: success
+Main processes terminated with: code=exited, status=0/SUCCESS
+               Service runtime: 24.555s
+             CPU time consumed: 24.042s
+                   Memory peak: 843.2M (swap: 0B)
