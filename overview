@@ -1,52 +1,51 @@
-App::FontSample – OK
+AlgorithmsIT – OK
+Alien::Libduckdb – OK
 App::Prove6 – OK
+Archive::Libarchive::Raw – OK
+Arrow::IPC – Fail, Bisected: b45b75773f7e4959c666111455a2c926f7bdef96
 Base64 – OK
 Base64::Native – OK
+BitEnum – AlwaysFail
 CBOR::Simple – OK
-CRDT – Fail, Bisected: 6dae5d1b6680f78413cd0cfa401d68b856dff6d7
-CRoaring – OK
 CSS::Font::Resources – OK
 CSS::Grammar – OK
 CSS::Module – OK
 CSS::Module::CSS3::Selectors – OK
 CSS::Properties – OK
+CSS::Selector::To::XPath – OK
 CSS::Specification – OK
+CSS::Stylesheet – OK
 CSS::Writer – OK
-Cairo – AlwaysFail
 Color – OK
 Color::Names – OK
 Compress::Zlib – OK
 Compress::Zlib::Raw – OK
+Concurrent::Iterator – OK
+Concurrent::Stack – OK
 Cro::Core – OK
 Cro::HTTP – OK
+Cro::HTTP::RouterUtils – AlwaysFail
+Cro::HTTP::Test – OK
 Cro::TLS – OK
+Crolite – OK
 Crypt::Random – OK
+DB – OK
+DB::DuckDB – AlwaysFail
 DBIish – AlwaysFail
 DateTime::Parse – OK
-Digest – OK
+Digest – Fail, Bisected: b45b75773f7e4959c666111455a2c926f7bdef96
 Digest::HMAC – OK
-Digest::SHA256::Native – OK
-Display::Listings – OK
-Distribution::Builder::Cmake-alt – AlwaysFail
-Distribution::Builder::MakeFromJSON – OK
+EC – Fail, Bisected: b45b75773f7e4959c666111455a2c926f7bdef96
+ECMA262Regex – OK
 File::Directory::Tree – OK
 File::Find – OK
 File::Temp – OK
 File::Which – OK
+FiniteFields – OK
 Font::AFM – OK
-Font::FreeType – OK
-FontConfig – OK
 GTK::Simple – OK
 Getopt::Long – OK
-Gzz::Readline – AlwaysFail
-Gzz::Text::Utils – OK
-HTML::Canvas – Fail, Bisected: 6dae5d1b6680f78413cd0cfa401d68b856dff6d7
-HTML::Canvas::To::PDF – Fail, Bisected: 6dae5d1b6680f78413cd0cfa401d68b856dff6d7
 HTTP::HPACK – OK
-HTTP::Tinyish – OK
-HarfBuzz – OK
-HarfBuzz::Font::FreeType – OK
-HarfBuzz::Shaper::Cairo – OK
 Hash::Agnostic – OK
 Hash::int – OK
 IO::Path::ChildSecure – OK
@@ -57,68 +56,62 @@ JSON::JWT – OK
 JSON::Marshal – OK
 JSON::Name – OK
 JSON::OptIn – OK
+JSON::Pointer – OK
 JSON::Tiny – OK
 JSON::Unmarshal – OK
-LLM::Chat – OK
-LLM::Data::Inference – OK
 LWP::Simple – OK
 LibCurl – AlwaysFail
+LibXML – OK
+Libarchive – AlwaysFail
 LibraryMake – OK
 License::SPDX – AlwaysFail
 Log::Timeline – OK
 META6 – AlwaysFail
 MIME::Base64 – OK
-MacOS::NativeLib – OK
 Method::Also – OK
+Method::Protected – OK
 Native::Packing – OK
 NativeHelpers::Blob – OK
+NativeHelpers::Callback – AlwaysFail
+Number::Bytes::Human – OK
 OO::Monitors – OK
+OpenAPI::Schema::Validate – Fail, Bisected: 694f7c766b64275b51ee9a4c389173f65a969e6b
 OpenSSL – OK
-P5readlink – OK
 PDF – OK
-PDF::API6 – OK
 PDF::Class – OK
-PDF::Content – Fail, Bisected: 40301a952358352a8addcd60a553224f907abc1f
-PDF::Font::Loader – OK
-PDF::Font::Loader::CSS – OK
-PDF::Font::Loader::HarfBuzz – OK
+PDF::Content – OK
 PDF::Grammar – OK
 PDF::Lite – OK
+Pakku::Spec – Fail, Bisected: 0e26b76929e1888e0b035fb149aa4a170b2d2cf6
 Path::Finder – OK
 Pod::Load – AlwaysFail
-Pod::To::Man – OK
 Pod::To::Markdown – AlwaysFail
 Pod::Usage – OK
+Radamsa – OK
 Raku::Pod::Render – AlwaysFail
-RakuPM – Fail, Bisected: a9267d86e25eb26b20c150f8138a45aedf017bc4
 Rakudo – OK
 Rakudo::Perl6::Parsing – Fail, Bisected: 428aace216c695bd2d311eb4ee2bf43d71502468
 Rakudo::Perl6::Tracer – Fail, Bisected: 428aace216c695bd2d311eb4ee2bf43d71502468
-Roaring::Tags – OK
 Shell::Command – OK
-String::Utils – OK
-Syntax::Highlighters – OK
-System::Query – OK
+Spreadsheet::XLSX – OK
+Stomp – OK
 TAP – OK
 Temp::Path – OK
-Template::Jinja2 – OK
 Template::Mustache – OK
-Term::ReadKey – OK
-Term::termios – OK
-Terminal::ANSI – OK
-Terminal::WCWidth – OK
-Terminal::Width – AlwaysFail
+Test::Assertion – OK
 Test::Deeply::Relaxed – AlwaysFail
+Test::IO::Socket::Async – OK
 Test::META – AlwaysFail
 Test::Output – OK
 Test::When – OK
 Testo – OK
-Text::FriBidi – OK
+Text::Utils – OK
 TinyFloats – OK
-Tokenizers – OK
 UML::Translators – Fail, Bisected: 428aace216c695bd2d311eb4ee2bf43d71502468
 URI – OK
 UUID – OK
-UUID::V4 – OK
+W3C::DOM – OK
+Windows::Test – OK
+XML – OK
 if – OK
 sigpipe – OK

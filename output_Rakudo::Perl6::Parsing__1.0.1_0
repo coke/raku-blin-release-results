@@ -1,0 +1,36 @@
+Running as unit: run-p1174171-i1215240.service; invocation ID: 8b676a7e8f804dfeabdba6748869bd8e
+Press ^] three times within 1s to disconnect TTY.
+===> Searching for: Rakudo::Perl6::Parsing
+===> Found: Rakudo::Perl6::Parsing:ver<1.0.1> [via Zef::Repository::Ecosystems<rea>]
+[Rakudo::Perl6::Parsing] Command: curl --silent -L -o /home/coke/sandbox/blin/data/zef-data/tmp/1796956003.1174176.598.2854055171915/Rakudo%3A%3APerl6%3A%3AParsing%3Aver%3C1.0.1%3E%3Aauth%3Cgithub%3Ajaffa4%3E.tar.gz https://raw.githubusercontent.com/raku/REA/main/archive/R/Rakudo%3A%3APerl6%3A%3AParsing/Rakudo%3A%3APerl6%3A%3AParsing%3Aver%3C1.0.1%3E%3Aauth%3Cgithub%3Ajaffa4%3E.tar.gz
+===> Fetching [OK]: Rakudo::Perl6::Parsing:ver<1.0.1> to /home/coke/sandbox/blin/data/zef-data/tmp/1796956003.1174176.598.2854055171915/Rakudo%3A%3APerl6%3A%3AParsing%3Aver%3C1.0.1%3E%3Aauth%3Cgithub%3Ajaffa4%3E.tar.gz
+[Rakudo::Perl6::Parsing] Command: tar -t -f ./Rakudo%3A%3APerl6%3A%3AParsing%3Aver%3C1.0.1%3E%3Aauth%3Cgithub%3Ajaffa4%3E.tar.gz
+[Rakudo::Perl6::Parsing] Command: tar -xvf ./Rakudo%3A%3APerl6%3A%3AParsing%3Aver%3C1.0.1%3E%3Aauth%3Cgithub%3Ajaffa4%3E.tar.gz -C ../Rakudo%3A%3APerl6%3A%3AParsing%3Aver%3C1.0.1%3E%3Aauth%3Cgithub%3Ajaffa4%3E.tar.gz
+===> Extraction [OK]: Rakudo::Perl6::Parsing to /home/coke/sandbox/blin/data/zef-data/tmp/Rakudo%3A%3APerl6%3A%3AParsing%3Aver%3C1.0.1%3E%3Aauth%3Cgithub%3Ajaffa4%3E.tar.gz
+===> Testing: Rakudo::Perl6::Parsing:ver<1.0.1>
+[Rakudo::Perl6::Parsing] Command: /tmp/whateverable/rakudo-moar/0ee01e326d5dc3000c6767da604e64b7445671cf/bin/perl6 -I /home/coke/sandbox/blin/data/zef-data/tmp/Rakudo%3A%3APerl6%3A%3AParsing%3Aver%3C1.0.1%3E%3Aauth%3Cgithub%3Ajaffa4%3E.tar.gz/perl6parsing-master t/basic.t
+[Rakudo::Perl6::Parsing] ===SORRY!=== Error while compiling t/basic.t
+[Rakudo::Perl6::Parsing] ===SORRY!=== Error while compiling /home/coke/sandbox/blin/data/zef-data/tmp/Rakudo%3A%3APerl6%3A%3AParsing%3Aver%3C1.0.1%3E%3Aauth%3Cgithub%3Ajaffa4%3E.tar.gz/perl6parsing-master/lib/Rakudo/Perl6/Parsing.rakumod (Rakudo::Perl6::Parsing)
+[Rakudo::Perl6::Parsing] While looking for 'Perl6/Grammar.moarvm': no such file or directory
+[Rakudo::Perl6::Parsing] at /home/coke/sandbox/blin/data/zef-data/tmp/Rakudo%3A%3APerl6%3A%3AParsing%3Aver%3C1.0.1%3E%3Aauth%3Cgithub%3Ajaffa4%3E.tar.gz/perl6parsing-master/lib/Rakudo/Perl6/Parsing.rakumod (Rakudo::Perl6::Parsing):1
+[Rakudo::Perl6::Parsing] ------> <BOL><HERE>use Perl6::Grammar:from<NQP>; 
+[Rakudo::Perl6::Parsing] at t/basic.t:3
+[Rakudo::Perl6::Parsing] ------> <BOL><HERE>use Rakudo::Perl6::Parsing;
+===> Testing [FAIL]: Rakudo::Perl6::Parsing:ver<1.0.1>
+[Rakudo::Perl6::Parsing] Failed to get passing tests, but continuing with --force-test
+===> Installing: Rakudo::Perl6::Parsing:ver<1.0.1>
+===> Install [FAIL] for Rakudo::Perl6::Parsing:ver<1.0.1>: ===SORRY!=== Error while compiling /home/coke/sandbox/blin/installed/Rakudo::Perl6::Parsing__1.0.1_0/sources/856B87352B83CD217DCF74EF618631BC732DB716 (Rakudo::Perl6::Parsing)
+While looking for 'Perl6/Grammar.moarvm': no such file or directory
+at /home/coke/sandbox/blin/installed/Rakudo::Perl6::Parsing__1.0.1_0/sources/856B87352B83CD217DCF74EF618631BC732DB716 (Rakudo::Perl6::Parsing):1
+------> <BOL><HERE>use Perl6::Grammar:from<NQP>; 
+
+===SORRY!=== Error while compiling /home/coke/sandbox/blin/installed/Rakudo::Perl6::Parsing__1.0.1_0/sources/856B87352B83CD217DCF74EF618631BC732DB716 (Rakudo::Perl6::Parsing)
+While looking for 'Perl6/Grammar.moarvm': no such file or directory
+at /home/coke/sandbox/blin/installed/Rakudo::Perl6::Parsing__1.0.1_0/sources/856B87352B83CD217DCF74EF618631BC732DB716 (Rakudo::Perl6::Parsing):1
+------> <BOL><HERE>use Perl6::Grammar:from<NQP>; 
+
+          Finished with result: exit-code
+Main processes terminated with: code=exited, status=1/FAILURE
+               Service runtime: 36.447s
+             CPU time consumed: 34.276s
+                   Memory peak: 1.2G (swap: 408K)

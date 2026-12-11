@@ -1,0 +1,132 @@
+Running as unit: run-p1214608-i1266751.service; invocation ID: b414fa8cf52b4609801768db83afaf32
+Press ^] three times within 1s to disconnect TTY.
+===> Searching for: EC
+===> Found: EC:ver<0.6.3>:auth<zef:grondilu> [via Zef::Repository::Ecosystems<fez>]
+[EC] Command: curl --silent -L -o /home/coke/sandbox/blin/data/zef-data/tmp/1796956937.1214610.9474.196097821381/35fa40e336caa2a4cadc7eeea7caa6f394eeca7f.tar.gz https://360.zef.pm/E/EC/35fa40e336caa2a4cadc7eeea7caa6f394eeca7f.tar.gz
+===> Fetching [OK]: EC:ver<0.6.3>:auth<zef:grondilu> to /home/coke/sandbox/blin/data/zef-data/tmp/1796956937.1214610.9474.196097821381/35fa40e336caa2a4cadc7eeea7caa6f394eeca7f.tar.gz
+[EC] Command: tar -t -f ./35fa40e336caa2a4cadc7eeea7caa6f394eeca7f.tar.gz
+[EC] Command: tar -xvf ./35fa40e336caa2a4cadc7eeea7caa6f394eeca7f.tar.gz -C ../35fa40e336caa2a4cadc7eeea7caa6f394eeca7f.tar.gz
+===> Extraction [OK]: EC to /home/coke/sandbox/blin/data/zef-data/tmp/35fa40e336caa2a4cadc7eeea7caa6f394eeca7f.tar.gz
+===> Testing: EC:ver<0.6.3>:auth<zef:grondilu>
+[EC] Command: /tmp/whateverable/rakudo-moar/0ee01e326d5dc3000c6767da604e64b7445671cf/bin/perl6 -I /home/coke/sandbox/blin/data/zef-data/tmp/35fa40e336caa2a4cadc7eeea7caa6f394eeca7f.tar.gz/elliptic-curves-raku t/basic.t
+[EC] ok 1 - basic construction
+[EC] Cannot unbox negative bigint into native unsigned integer
+[EC]   in block  at /home/coke/sandbox/blin/installed/Digest_zef:grondilu_1.1.0_0/sources/5F37C24C738F8DFA48410BD59A2D800F13A431F6 (Digest::SHA2) line 117
+[EC]   in sub sha512 at /home/coke/sandbox/blin/installed/Digest_zef:grondilu_1.1.0_0/sources/5F37C24C738F8DFA48410BD59A2D800F13A431F6 (Digest::SHA2) line 101
+[EC]   in sub sha512 at /home/coke/sandbox/blin/installed/Digest_zef:grondilu_1.1.0_0/sources/5F37C24C738F8DFA48410BD59A2D800F13A431F6 (Digest::SHA2) line 7
+[EC]   in method seed-hash at /home/coke/sandbox/blin/data/zef-data/tmp/35fa40e336caa2a4cadc7eeea7caa6f394eeca7f.tar.gz/elliptic-curves-raku/lib/ed25519.rakumod (ed25519) line 109
+[EC]   in method Int at /home/coke/sandbox/blin/data/zef-data/tmp/35fa40e336caa2a4cadc7eeea7caa6f394eeca7f.tar.gz/elliptic-curves-raku/lib/ed25519.rakumod (ed25519) line 111
+[EC]   in method point at /home/coke/sandbox/blin/data/zef-data/tmp/35fa40e336caa2a4cadc7eeea7caa6f394eeca7f.tar.gz/elliptic-curves-raku/lib/ed25519.rakumod (ed25519) line 117
+[EC]   in method ACCEPTS at /home/coke/sandbox/blin/data/zef-data/tmp/35fa40e336caa2a4cadc7eeea7caa6f394eeca7f.tar.gz/elliptic-curves-raku/lib/ed25519.rakumod (ed25519) line 118
+[EC]   in block <unit> at t/basic.t line 12
+[EC] Command: /tmp/whateverable/rakudo-moar/0ee01e326d5dc3000c6767da604e64b7445671cf/bin/perl6 -I /home/coke/sandbox/blin/data/zef-data/tmp/35fa40e336caa2a4cadc7eeea7caa6f394eeca7f.tar.gz/elliptic-curves-raku t/secp256k1.t
+[EC] ok 1 - 
+[EC] ok 2 - 
+[EC] ok 3 - 
+[EC] ok 4 - 
+[EC] ok 5 - 
+[EC] ok 6 - 
+[EC] ok 7 - 
+[EC] ok 8 - 
+[EC] ok 9 - 
+[EC] ok 10 - 
+[EC] ok 11 - 
+[EC] ok 12 - 
+[EC] ok 13 - 
+[EC] ok 14 - 
+[EC] ok 15 - 
+[EC] ok 16 - 
+[EC] ok 17 - 
+[EC] ok 18 - 
+[EC] ok 19 - 
+[EC] ok 20 - 
+[EC] ok 21 - 
+[EC] ok 22 - 
+[EC] ok 23 - 
+[EC] ok 24 - 
+[EC] ok 25 - 
+[EC] ok 26 - 
+[EC] ok 27 - 
+[EC] ok 28 - 
+[EC] ok 29 - 
+[EC] ok 30 - 
+[EC] ok 31 - 
+[EC] ok 32 - 
+[EC] ok 33 - 
+[EC] ok 34 - 
+[EC] ok 35 - 
+[EC] ok 36 - 
+[EC] ok 37 - 
+[EC] ok 38 - 
+[EC] ok 39 - 
+[EC] ok 40 - 
+[EC] ok 41 - 
+[EC] ok 42 - 
+[EC] ok 43 - 
+[EC] ok 44 - 
+[EC] ok 45 - 
+[EC] 1..45
+[EC] Command: /tmp/whateverable/rakudo-moar/0ee01e326d5dc3000c6767da604e64b7445671cf/bin/perl6 -I /home/coke/sandbox/blin/data/zef-data/tmp/35fa40e336caa2a4cadc7eeea7caa6f394eeca7f.tar.gz/elliptic-curves-raku t/speccheck.t
+[EC] 1..12
+[EC] not ok 1 - ...22b6
+[EC] # Failed test '...22b6'
+[EC] # at t/speccheck.t line 15
+[EC] # Cannot unbox negative bigint into native unsigned integer
+[EC] not ok 2 - ...2e79
+[EC] # Failed test '...2e79'
+[EC] # at t/speccheck.t line 15
+[EC] # Cannot unbox negative bigint into native unsigned integer
+[EC] not ok 3 - ...b9ab
+[EC] # Failed test '...b9ab'
+[EC] # at t/speccheck.t line 15
+[EC] # Cannot unbox negative bigint into native unsigned integer
+[EC] not ok 4 - ...2e79
+[EC] # Failed test '...2e79'
+[EC] # at t/speccheck.t line 15
+[EC] # Cannot unbox negative bigint into native unsigned integer
+[EC] not ok 5 - ...f56c
+[EC] # Failed test '...f56c'
+[EC] # at t/speccheck.t line 15
+[EC] # Cannot unbox negative bigint into native unsigned integer
+[EC] not ok 6 - ...f56c
+[EC] # Failed test '...f56c'
+[EC] # at t/speccheck.t line 15
+[EC] # Cannot unbox negative bigint into native unsigned integer
+[EC] ok 7 - # SKIP problematic case
+[EC] ok 8 - # SKIP problematic case
+[EC] not ok 9 - ...8b41
+[EC] # Failed test '...8b41'
+[EC] # at t/speccheck.t line 15
+[EC] # Cannot unbox negative bigint into native unsigned integer
+[EC] ok 10 - # SKIP problematic case
+[EC] not ok 11 - ...155b
+[EC] # Failed test '...155b'
+[EC] # at t/speccheck.t line 15
+[EC] # Cannot unbox negative bigint into native unsigned integer
+[EC] not ok 12 - ...c06f
+[EC] # Failed test '...c06f'
+[EC] # at t/speccheck.t line 15
+[EC] # Cannot unbox negative bigint into native unsigned integer
+[EC] # You failed 9 tests of 12
+[EC] Command: /tmp/whateverable/rakudo-moar/0ee01e326d5dc3000c6767da604e64b7445671cf/bin/perl6 -I /home/coke/sandbox/blin/data/zef-data/tmp/35fa40e336caa2a4cadc7eeea7caa6f394eeca7f.tar.gz/elliptic-curves-raku t/synopsis.t
+[EC] 1..4
+[EC] ok 1 - key creation
+[EC] not ok 2 - signing
+[EC] # Failed test 'signing'
+[EC] # at t/synopsis.t line 14
+[EC] # Cannot unbox negative bigint into native unsigned integer
+[EC] not ok 3 - signature verification, true match
+[EC] # Failed test 'signature verification, true match'
+[EC] # at t/synopsis.t line 16
+[EC] # Cannot unbox negative bigint into native unsigned integer
+[EC] ok 4 - signature verification, true mismatch
+[EC] # You failed 2 tests of 4
+===> Testing [FAIL]: EC:ver<0.6.3>:auth<zef:grondilu>
+[EC] Failed to get passing tests, but continuing with --force-test
+===> Installing: EC:ver<0.6.3>:auth<zef:grondilu>
+===> Install [OK] for EC:ver<0.6.3>:auth<zef:grondilu>
+          Finished with result: success
+Main processes terminated with: code=exited, status=0/SUCCESS
+               Service runtime: 20.992s
+             CPU time consumed: 24.152s
+                   Memory peak: 1.2G (swap: 0B)

@@ -1,0 +1,178 @@
+Running as unit: run-p1173318-i1109050.service
+Press ^] three times within 1s to disconnect TTY.
+===> Searching for: Digest
+===> Found: Digest:ver<1.1.0>:auth<zef:grondilu> [via Zef::Repository::Ecosystems<fez>]
+[Digest] Command: curl --silent -L -o /home/coke/sandbox/blin/data/zef-data/tmp/1796955976.1173325.4147.471694817951/8f2092538c1c35ea49c3e9d613a82fe2a3ba4708.tar.gz https://360.zef.pm/D/IG/DIGEST/8f2092538c1c35ea49c3e9d613a82fe2a3ba4708.tar.gz
+===> Fetching [OK]: Digest:ver<1.1.0>:auth<zef:grondilu> to /home/coke/sandbox/blin/data/zef-data/tmp/1796955976.1173325.4147.471694817951/8f2092538c1c35ea49c3e9d613a82fe2a3ba4708.tar.gz
+[Digest] Command: tar -t -f ./8f2092538c1c35ea49c3e9d613a82fe2a3ba4708.tar.gz
+[Digest] Command: tar -xvf ./8f2092538c1c35ea49c3e9d613a82fe2a3ba4708.tar.gz -C ../8f2092538c1c35ea49c3e9d613a82fe2a3ba4708.tar.gz
+===> Extraction [OK]: Digest to /home/coke/sandbox/blin/data/zef-data/tmp/8f2092538c1c35ea49c3e9d613a82fe2a3ba4708.tar.gz
+===> Testing: Digest:ver<1.1.0>:auth<zef:grondilu>
+[Digest] Command: /tmp/whateverable/rakudo-moar/0ee01e326d5dc3000c6767da604e64b7445671cf/bin/perl6 -I /home/coke/sandbox/blin/data/zef-data/tmp/8f2092538c1c35ea49c3e9d613a82fe2a3ba4708.tar.gz/libdigest-raku t/md5.t
+[Digest] # Subtest: rfc1321
+[Digest]     ok 1 - md5('') is 'd41d8cd98f00b204e9800998ecf8427e'
+[Digest]     ok 2 - md5('a') is '0cc175b9c0f1b6a831c399e269772661'
+[Digest]     ok 3 - md5('abc') is '900150983cd24fb0d6963f7d28e17f72'
+[Digest]     ok 4 - md5('message digest') is 'f96b697d7cb7938d525a2f31aaf161d0'
+[Digest]     ok 5 - md5('abcdefghijklmnopqrstuvwxyz') is 'c3fcd3d76192e4007dfb496cca67e13b'
+[Digest]     ok 6 - md5('ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789') is 'd174ab98d277d9f5a5611c2c9f419d9f'
+[Digest]     ok 7 - md5('12345678901234567890123456789012345678901234567890123456789012345678901234567890') is '57edf4a22be3c955ac49da2e2107b67a'
+[Digest]     1..7
+[Digest] ok 1 - rfc1321
+[Digest] # Subtest: hash 100 random strings
+[Digest]     ok 1 - gnvxaxtr
+[Digest]     ok 2 - cygwfzuo
+[Digest]     ok 3 - pyuddakp
+[Digest]     ok 4 - xopjvmva
+[Digest]     ok 5 - xbwurwkx
+[Digest]     ok 6 - hwjiixyo
+[Digest]     ok 7 - njfzlxka
+[Digest]     ok 8 - ebwmatqn
+[Digest]     ok 9 - keppiuki
+[Digest]     ok 10 - hwwrjxhb
+[Digest]     ok 11 - ilgihpzo
+[Digest]     ok 12 - cwiyipqa
+[Digest]     ok 13 - lqqvnmbj
+[Digest]     ok 14 - gcnhnflb
+[Digest]     ok 15 - eokebgrk
+[Digest]     ok 16 - ylcdncxx
+[Digest]     ok 17 - rduprzkp
+[Digest]     ok 18 - flqqkiaj
+[Digest]     ok 19 - tdnwxibl
+[Digest]     ok 20 - bvatlghy
+[Digest]     ok 21 - cdxutlig
+[Digest]     ok 22 - nzqjifvr
+[Digest]     ok 23 - wevwbgli
+[Digest]     ok 24 - vhpyxvxw
+[Digest]     ok 25 - mifvxkel
+[Digest]     ok 26 - xygcggml
+[Digest]     ok 27 - mcjvcqba
+[Digest]     ok 28 - nixhmkyy
+[Digest]     ok 29 - grvfmyjh
+[Digest]     ok 30 - xwhqxmhq
+[Digest]     ok 31 - avbharhv
+[Digest]     ok 32 - dxecqjlp
+[Digest]     ok 33 - hzfwyufq
+[Digest]     ok 34 - rzovsuoo
+[Digest]     ok 35 - otzrxzpu
+[Digest]     ok 36 - kpcwsokg
+[Digest]     ok 37 - itrptrtg
+[Digest]     ok 38 - yeuyetlq
+[Digest]     ok 39 - niyjpwcd
+[Digest]     ok 40 - sflhlxcj
+[Digest]     ok 41 - gocqobbo
+[Digest]     ok 42 - jwfssizb
+[Digest]     ok 43 - ohlvinzg
+[Digest]     ok 44 - wqyjszbh
+[Digest]     ok 45 - skuosfgj
+[Digest]     ok 46 - ohqadzmw
+[Digest]     ok 47 - yfvgkkyj
+[Digest]     ok 48 - bsxgqyes
+[Digest]     ok 49 - lgpllkmt
+[Digest]     ok 50 - ktwfujzd
+[Digest]     ok 51 - jlibgpdn
+[Digest]     ok 52 - snvamvnh
+[Digest]     ok 53 - maqroajm
+[Digest]     ok 54 - upvxnodo
+[Digest]     ok 55 - fvjxsxfk
+[Digest]     ok 56 - zbmskihf
+[Digest]     ok 57 - znpjsgku
+[Digest]     ok 58 - vbtzialg
+[Digest]     ok 59 - unzkyhip
+[Digest]     ok 60 - eeakysvh
+[Digest]     ok 61 - nnpmgrvg
+[Digest]     ok 62 - blfbtfou
+[Digest]     ok 63 - wkfwgasc
+[Digest]     ok 64 - nhoogozy
+[Digest]     ok 65 - lcexrler
+[Digest]     ok 66 - ghpvxuqv
+[Digest]     ok 67 - yunnidjz
+[Digest]     ok 68 - mjrcfkow
+[Digest]     ok 69 - xcqswswn
+[Digest]     ok 70 - sewecylp
+[Digest]     ok 71 - qhipbzqp
+[Digest]     ok 72 - yhfweclc
+[Digest]     ok 73 - uitghdiw
+[Digest]     ok 74 - bfulyiae
+[Digest]     ok 75 - jygrruzh
+[Digest]     ok 76 - fhzxtrvz
+[Digest]     ok 77 - qrntmmll
+[Digest]     ok 78 - vrzwbktq
+[Digest]     ok 79 - tfamzjrx
+[Digest]     ok 80 - cfoyyfyg
+[Digest]     ok 81 - gcooxgzk
+[Digest]     ok 82 - sazxfuwb
+[Digest]     ok 83 - kwmhqdsc
+[Digest]     ok 84 - kedyprsu
+[Digest]     ok 85 - yduybfoh
+[Digest]     ok 86 - ewyuesyg
+[Digest]     ok 87 - twzehxzs
+[Digest]     ok 88 - bixlzzxg
+[Digest]     ok 89 - tyughigx
+[Digest]     ok 90 - nnzkmaau
+[Digest]     ok 91 - mtykqpvt
+[Digest]     ok 92 - psmzkyyr
+[Digest]     ok 93 - pplocpgb
+[Digest]     ok 94 - puueyiqa
+[Digest]     ok 95 - vjnlruva
+[Digest]     ok 96 - dcohrmix
+[Digest]     ok 97 - samhngqc
+[Digest]     ok 98 - sidyixxc
+[Digest]     ok 99 - rwfawuul
+[Digest]     ok 100 - csaclgbv
+[Digest]     1..100
+[Digest] ok 2 - hash 100 random strings
+[Digest] 1..2
+[Digest] Command: /tmp/whateverable/rakudo-moar/0ee01e326d5dc3000c6767da604e64b7445671cf/bin/perl6 -I /home/coke/sandbox/blin/data/zef-data/tmp/8f2092538c1c35ea49c3e9d613a82fe2a3ba4708.tar.gz/libdigest-raku t/rfc4231.t
+[Digest] # Subtest
+[Digest]     ok 1 - 
+[Digest]     ok 2 - 
+[Digest] Cannot unbox negative bigint into native unsigned integer
+[Digest]   in block  at /home/coke/sandbox/blin/data/zef-data/tmp/8f2092538c1c35ea49c3e9d613a82fe2a3ba4708.tar.gz/libdigest-raku/lib/Digest/SHA2.rakumod (Digest::SHA2) line 117
+[Digest]   in sub sha512 at /home/coke/sandbox/blin/data/zef-data/tmp/8f2092538c1c35ea49c3e9d613a82fe2a3ba4708.tar.gz/libdigest-raku/lib/Digest/SHA2.rakumod (Digest::SHA2) line 101
+[Digest]   in sub sha512 at /home/coke/sandbox/blin/data/zef-data/tmp/8f2092538c1c35ea49c3e9d613a82fe2a3ba4708.tar.gz/libdigest-raku/lib/Digest/SHA2.rakumod (Digest::SHA2) line 7
+[Digest]   in sub sha384 at /home/coke/sandbox/blin/data/zef-data/tmp/8f2092538c1c35ea49c3e9d613a82fe2a3ba4708.tar.gz/libdigest-raku/lib/Digest/SHA2.rakumod (Digest::SHA2) line 82
+[Digest]   in sub hmac at /home/coke/sandbox/blin/data/zef-data/tmp/8f2092538c1c35ea49c3e9d613a82fe2a3ba4708.tar.gz/libdigest-raku/lib/HMAC.rakumod (HMAC) line 17
+[Digest]   in sub hmac at /home/coke/sandbox/blin/data/zef-data/tmp/8f2092538c1c35ea49c3e9d613a82fe2a3ba4708.tar.gz/libdigest-raku/lib/HMAC.rakumod (HMAC) line 3
+[Digest]   in sub hmac at /home/coke/sandbox/blin/data/zef-data/tmp/8f2092538c1c35ea49c3e9d613a82fe2a3ba4708.tar.gz/libdigest-raku/lib/HMAC.rakumod (HMAC) line 12
+[Digest]   in sub hmac at /home/coke/sandbox/blin/data/zef-data/tmp/8f2092538c1c35ea49c3e9d613a82fe2a3ba4708.tar.gz/libdigest-raku/lib/HMAC.rakumod (HMAC) line 3
+[Digest]   in block <unit> at t/rfc4231.t line 33
+[Digest] Command: /tmp/whateverable/rakudo-moar/0ee01e326d5dc3000c6767da604e64b7445671cf/bin/perl6 -I /home/coke/sandbox/blin/data/zef-data/tmp/8f2092538c1c35ea49c3e9d613a82fe2a3ba4708.tar.gz/libdigest-raku t/ripemd.t
+[Digest] ok 1 - RIPEMD('')
+[Digest] ok 2 - RIPEMD('a')
+[Digest] ok 3 - RIPEMD('abc')
+[Digest] ok 4 - RIPEMD('message digest')
+[Digest] ok 5 - RIPEMD('abcdefghijklmnopqrstuvwxyz')
+[Digest] ok 6 - RIPEMD('abcdbcdecdefdefgefghfghighijhijkijkljklmklmnlmnomn...')
+[Digest] ok 7 - RIPEMD('ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwx...')
+[Digest] ok 8 - RIPEMD('12345678901234567890123456789012345678901234567890...')
+[Digest] ok 9 - RIPEMD('aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa...')
+[Digest] 1..9
+[Digest] Command: /tmp/whateverable/rakudo-moar/0ee01e326d5dc3000c6767da604e64b7445671cf/bin/perl6 -I /home/coke/sandbox/blin/data/zef-data/tmp/8f2092538c1c35ea49c3e9d613a82fe2a3ba4708.tar.gz/libdigest-raku t/sha.t
+[Digest] # Subtest: SHA-1
+[Digest]     ok 1 - SHA-1('abc')
+[Digest]     ok 2 - SHA-1('abcdbcdecdefdefgefghfghighijhijkijkljklmklmnlmnomnopnopq')
+[Digest]     1..2
+[Digest] ok 1 - SHA-1
+[Digest] # Subtest: SHA-2
+[Digest]     ok 1 - SHA-2-224('')
+[Digest]     ok 2 - SHA-2-224('abc')
+[Digest]     ok 3 - SHA-2-224('abcdbcdecdefdefgefghfghighijhijkijkljklmklmnlmnomnopnopq')
+[Digest]     ok 4 - SHA-2-256('abc')
+[Digest]     ok 5 - SHA-2-256('abcdbcdecdefdefgefghfghighijhijkijkljklmklmnlmnomnopnopq')
+[Digest] Cannot unbox negative bigint into native unsigned integer
+[Digest]   in block  at /home/coke/sandbox/blin/data/zef-data/tmp/8f2092538c1c35ea49c3e9d613a82fe2a3ba4708.tar.gz/libdigest-raku/lib/Digest/SHA2.rakumod (Digest::SHA2) line 117
+[Digest]   in sub sha512 at /home/coke/sandbox/blin/data/zef-data/tmp/8f2092538c1c35ea49c3e9d613a82fe2a3ba4708.tar.gz/libdigest-raku/lib/Digest/SHA2.rakumod (Digest::SHA2) line 101
+[Digest]   in sub sha512 at /home/coke/sandbox/blin/data/zef-data/tmp/8f2092538c1c35ea49c3e9d613a82fe2a3ba4708.tar.gz/libdigest-raku/lib/Digest/SHA2.rakumod (Digest::SHA2) line 7
+[Digest]   in sub sha384 at /home/coke/sandbox/blin/data/zef-data/tmp/8f2092538c1c35ea49c3e9d613a82fe2a3ba4708.tar.gz/libdigest-raku/lib/Digest/SHA2.rakumod (Digest::SHA2) line 82
+[Digest]   in sub sha384 at /home/coke/sandbox/blin/data/zef-data/tmp/8f2092538c1c35ea49c3e9d613a82fe2a3ba4708.tar.gz/libdigest-raku/lib/Digest/SHA2.rakumod (Digest::SHA2) line 11
+[Digest]   in block <unit> at t/sha.t line 34
+===> Testing [FAIL]: Digest:ver<1.1.0>:auth<zef:grondilu>
+[Digest] Failed to get passing tests, but continuing with --force-test
+===> Installing: Digest:ver<1.1.0>:auth<zef:grondilu>
+===> Install [OK] for Digest:ver<1.1.0>:auth<zef:grondilu>
+          Finished with result: success
+Main processes terminated with: code=exited, status=0/SUCCESS
+               Service runtime: 2min 23.947s
+             CPU time consumed: 2min 39.797s
+                   Memory peak: 1G (swap: 180K)

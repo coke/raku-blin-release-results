@@ -1,0 +1,378 @@
+Running as unit: run-p1178484-i1133182.service; invocation ID: c16f70c250724e509431e53a103e6cff
+Press ^] three times within 1s to disconnect TTY.
+===> Searching for: OpenAPI::Schema::Validate
+===> Found: OpenAPI::Schema::Validate:ver<1.0.7>:auth<cpan:JNTHN> [via Zef::Repository::Ecosystems<rea>]
+[OpenAPI::Schema::Validate] Command: curl --silent -L -o /home/coke/sandbox/blin/data/zef-data/tmp/1796956094.1178489.8671.275157394519/OpenAPI%3A%3ASchema%3A%3AValidate%3Aver%3C1.0.7%3E%3Aauth%3Ccpan%3AJNTHN%3E.tar.gz https://raw.githubusercontent.com/raku/REA/main/archive/O/OpenAPI%3A%3ASchema%3A%3AValidate/OpenAPI%3A%3ASchema%3A%3AValidate%3Aver%3C1.0.7%3E%3Aauth%3Ccpan%3AJNTHN%3E.tar.gz
+===> Fetching [OK]: OpenAPI::Schema::Validate:ver<1.0.7>:auth<cpan:JNTHN> to /home/coke/sandbox/blin/data/zef-data/tmp/1796956094.1178489.8671.275157394519/OpenAPI%3A%3ASchema%3A%3AValidate%3Aver%3C1.0.7%3E%3Aauth%3Ccpan%3AJNTHN%3E.tar.gz
+[OpenAPI::Schema::Validate] Command: tar -t -f ./OpenAPI%3A%3ASchema%3A%3AValidate%3Aver%3C1.0.7%3E%3Aauth%3Ccpan%3AJNTHN%3E.tar.gz
+[OpenAPI::Schema::Validate] Command: tar -xvf ./OpenAPI%3A%3ASchema%3A%3AValidate%3Aver%3C1.0.7%3E%3Aauth%3Ccpan%3AJNTHN%3E.tar.gz -C ../OpenAPI%3A%3ASchema%3A%3AValidate%3Aver%3C1.0.7%3E%3Aauth%3Ccpan%3AJNTHN%3E.tar.gz
+===> Extraction [OK]: OpenAPI::Schema::Validate to /home/coke/sandbox/blin/data/zef-data/tmp/OpenAPI%3A%3ASchema%3A%3AValidate%3Aver%3C1.0.7%3E%3Aauth%3Ccpan%3AJNTHN%3E.tar.gz
+===> Testing: OpenAPI::Schema::Validate:ver<1.0.7>
+[OpenAPI::Schema::Validate] Command: /tmp/whateverable/rakudo-moar/0ee01e326d5dc3000c6767da604e64b7445671cf/bin/perl6 -I /home/coke/sandbox/blin/data/zef-data/tmp/OpenAPI%3A%3ASchema%3A%3AValidate%3Aver%3C1.0.7%3E%3Aauth%3Ccpan%3AJNTHN%3E.tar.gz/OpenAPI-Schema-Validate t/array.t
+[OpenAPI::Schema::Validate] # Subtest: Having minItems property be an non-integer is refused (Rat)
+[OpenAPI::Schema::Validate]     1..2
+[OpenAPI::Schema::Validate]     ok 1 - code dies
+[OpenAPI::Schema::Validate]     ok 2 - right exception type (X::OpenAPI::Schema::Validate::BadSchema)
+[OpenAPI::Schema::Validate] ok 1 - Having minItems property be an non-integer is refused (Rat)
+[OpenAPI::Schema::Validate] # Subtest: Having maxItems property be an non-integer is refused (Str)
+[OpenAPI::Schema::Validate]     1..2
+[OpenAPI::Schema::Validate]     ok 1 - code dies
+[OpenAPI::Schema::Validate]     ok 2 - right exception type (X::OpenAPI::Schema::Validate::BadSchema)
+[OpenAPI::Schema::Validate] ok 2 - Having maxItems property be an non-integer is refused (Str)
+[OpenAPI::Schema::Validate] # Subtest: Having uniqueItems property be an non-boolean is refused (Str)
+[OpenAPI::Schema::Validate]     1..2
+[OpenAPI::Schema::Validate]     ok 1 - code dies
+[OpenAPI::Schema::Validate]     ok 2 - right exception type (X::OpenAPI::Schema::Validate::BadSchema)
+[OpenAPI::Schema::Validate] ok 3 - Having uniqueItems property be an non-boolean is refused (Str)
+[OpenAPI::Schema::Validate] ok 4 - Array below minimum length rejected
+[OpenAPI::Schema::Validate] ok 5 - Array of minimum length rejected
+[OpenAPI::Schema::Validate] ok 6 - Array of maximum length accepted
+[OpenAPI::Schema::Validate] ok 7 - Array over maximum length rejected
+[OpenAPI::Schema::Validate] ok 8 - String instead of array rejected
+[OpenAPI::Schema::Validate] ok 9 - Array with duplicates accepted
+[OpenAPI::Schema::Validate] ok 10 - Array of objects without duplicates accepted
+[OpenAPI::Schema::Validate] ok 11 - Array of objects with duplicates rejected
+[OpenAPI::Schema::Validate] ok 12 - Schema with simple type passes
+[OpenAPI::Schema::Validate] # Subtest: Incorrect array values rejected
+[OpenAPI::Schema::Validate]     1..2
+[OpenAPI::Schema::Validate]     not ok 1 - code dies
+[OpenAPI::Schema::Validate]     # Failed test 'code dies'
+[OpenAPI::Schema::Validate]     # at t/array.t line 54
+[OpenAPI::Schema::Validate]     ok 2 - # SKIP Code did not die, can not check exception
+[OpenAPI::Schema::Validate]     # You failed 1 test of 2
+[OpenAPI::Schema::Validate] not ok 13 - Incorrect array values rejected
+[OpenAPI::Schema::Validate] # Failed test 'Incorrect array values rejected'
+[OpenAPI::Schema::Validate] # at t/array.t line 54
+[OpenAPI::Schema::Validate] # Subtest: items check goes after other array checks
+[OpenAPI::Schema::Validate]     1..3
+[OpenAPI::Schema::Validate]     ok 1 - code dies
+[OpenAPI::Schema::Validate]     ok 2 - right exception type (X::OpenAPI::Schema::Validate::Failed)
+[OpenAPI::Schema::Validate]     ok 3 - .message matches /'less'/
+[OpenAPI::Schema::Validate] ok 14 - items check goes after other array checks
+[OpenAPI::Schema::Validate] ok 15 - Nested array accepted
+[OpenAPI::Schema::Validate] not ok 16 - Incorrect inner array rejected
+[OpenAPI::Schema::Validate] not ok 17 - Incorrect outer array rejected
+[OpenAPI::Schema::Validate] # Subtest: Path is correct
+[OpenAPI::Schema::Validate]     1..3
+[OpenAPI::Schema::Validate]     not ok 1 - code dies
+[OpenAPI::Schema::Validate]     ok 2 - # SKIP Code did not die, can not check exception
+[OpenAPI::Schema::Validate]     ok 3 - # SKIP Code did not die, can not check exception
+[OpenAPI::Schema::Validate] not ok 18 - Path is correct
+[OpenAPI::Schema::Validate] 1..18
+[OpenAPI::Schema::Validate] # Failed test 'Incorrect inner array rejected'
+[OpenAPI::Schema::Validate] # at t/array.t line 69
+[OpenAPI::Schema::Validate] # Failed test 'Incorrect outer array rejected'
+[OpenAPI::Schema::Validate] # at t/array.t line 70
+[OpenAPI::Schema::Validate]     # Failed test 'code dies'
+[OpenAPI::Schema::Validate]     # at t/array.t line 71
+[OpenAPI::Schema::Validate]     # You failed 1 test of 3
+[OpenAPI::Schema::Validate] # Failed test 'Path is correct'
+[OpenAPI::Schema::Validate] # at t/array.t line 71
+[OpenAPI::Schema::Validate] # You failed 4 tests of 18
+[OpenAPI::Schema::Validate] Command: /tmp/whateverable/rakudo-moar/0ee01e326d5dc3000c6767da604e64b7445671cf/bin/perl6 -I /home/coke/sandbox/blin/data/zef-data/tmp/OpenAPI%3A%3ASchema%3A%3AValidate%3Aver%3C1.0.7%3E%3Aauth%3Ccpan%3AJNTHN%3E.tar.gz/OpenAPI-Schema-Validate t/format.t
+[OpenAPI::Schema::Validate] ok 1 - Integer within range of format accepted
+[OpenAPI::Schema::Validate] ok 2 - Integer below lower bound of range rejected
+[OpenAPI::Schema::Validate] ok 3 - Integer exceeding upper bound of range rejected
+[OpenAPI::Schema::Validate] ok 4 - Valid IPv4 accepted
+[OpenAPI::Schema::Validate] ok 5 - Partial IPv4 rejected
+[OpenAPI::Schema::Validate] ok 6 - Invalid IPv4 rejected
+[OpenAPI::Schema::Validate] ok 7 - Valid IPv6 accepted
+[OpenAPI::Schema::Validate] ok 8 - Invalid IPv6 rejected
+[OpenAPI::Schema::Validate] ok 9 - Valid URI accepted
+[OpenAPI::Schema::Validate] ok 10 - Invalid URI rejected
+[OpenAPI::Schema::Validate] ok 11 - Valid JSON Pointer accepted
+[OpenAPI::Schema::Validate] ok 12 - Invalid JSON Pointer rejected
+[OpenAPI::Schema::Validate] ok 13 - Valid relative JSON Pointer accepted
+[OpenAPI::Schema::Validate] ok 14 - Invalid relative JSON Pointer rejected
+[OpenAPI::Schema::Validate] ok 15 - Valid datetime is accepted
+[OpenAPI::Schema::Validate] ok 16 - Invalid datetime rejected
+[OpenAPI::Schema::Validate] ok 17 - Valid relative time accepted
+[OpenAPI::Schema::Validate] ok 18 - Invalid relative time rejected
+[OpenAPI::Schema::Validate] ok 19 - Invalid date-time by second
+[OpenAPI::Schema::Validate] ok 20 - Invalid date-time by minute
+[OpenAPI::Schema::Validate] ok 21 - Invalid date-time by hour
+[OpenAPI::Schema::Validate] ok 22 - Invalid date-time by day
+[OpenAPI::Schema::Validate] ok 23 - Invalid date-time by February month, 1
+[OpenAPI::Schema::Validate] ok 24 - Invalid date-time by February month, 2
+[OpenAPI::Schema::Validate] ok 25 - Invalid date-time by month
+[OpenAPI::Schema::Validate] ok 26 - Invalid date-time with day 0
+[OpenAPI::Schema::Validate] ok 27 - Invalid date-time by month 0
+[OpenAPI::Schema::Validate] ok 28 - Invalid date-time with tab instead of space
+[OpenAPI::Schema::Validate] ok 29 - Valid URI Reference accepted
+[OpenAPI::Schema::Validate] ok 30 - 
+[OpenAPI::Schema::Validate] ok 31 - Valid URI Template accepted
+[OpenAPI::Schema::Validate] ok 32 - 
+[OpenAPI::Schema::Validate] ok 33 - Valid regex accepted 1
+[OpenAPI::Schema::Validate] ok 34 - Valid regex accepted 2
+[OpenAPI::Schema::Validate] ok 35 - Invalid regex rejected
+[OpenAPI::Schema::Validate] ok 36 - add-formats format accepted valid input
+[OpenAPI::Schema::Validate] ok 37 - add-formats format rejected invalid input
+[OpenAPI::Schema::Validate] ok 38 - Default int64 check is overloaded
+[OpenAPI::Schema::Validate] ok 39 - add-formats format used instead of default one
+[OpenAPI::Schema::Validate] 1..39
+[OpenAPI::Schema::Validate] Command: /tmp/whateverable/rakudo-moar/0ee01e326d5dc3000c6767da604e64b7445671cf/bin/perl6 -I /home/coke/sandbox/blin/data/zef-data/tmp/OpenAPI%3A%3ASchema%3A%3AValidate%3Aver%3C1.0.7%3E%3Aauth%3Ccpan%3AJNTHN%3E.tar.gz/OpenAPI-Schema-Validate t/min-max-length.t
+[OpenAPI::Schema::Validate] # Subtest: Having minLength property be an non-integer is refused (Rat)
+[OpenAPI::Schema::Validate]     1..2
+[OpenAPI::Schema::Validate]     ok 1 - code dies
+[OpenAPI::Schema::Validate]     ok 2 - right exception type (X::OpenAPI::Schema::Validate::BadSchema)
+[OpenAPI::Schema::Validate] ok 1 - Having minLength property be an non-integer is refused (Rat)
+[OpenAPI::Schema::Validate] # Subtest: Having minLength property be an non-integer is refused (Str)
+[OpenAPI::Schema::Validate]     1..2
+[OpenAPI::Schema::Validate]     ok 1 - code dies
+[OpenAPI::Schema::Validate]     ok 2 - right exception type (X::OpenAPI::Schema::Validate::BadSchema)
+[OpenAPI::Schema::Validate] ok 2 - Having minLength property be an non-integer is refused (Str)
+[OpenAPI::Schema::Validate] # Subtest: Having maxLength property be an non-integer is refused (Rat)
+[OpenAPI::Schema::Validate]     1..2
+[OpenAPI::Schema::Validate]     ok 1 - code dies
+[OpenAPI::Schema::Validate]     ok 2 - right exception type (X::OpenAPI::Schema::Validate::BadSchema)
+[OpenAPI::Schema::Validate] ok 3 - Having maxLength property be an non-integer is refused (Rat)
+[OpenAPI::Schema::Validate] # Subtest: Having maxLength property be an non-integer is refused (Str)
+[OpenAPI::Schema::Validate]     1..2
+[OpenAPI::Schema::Validate]     ok 1 - code dies
+[OpenAPI::Schema::Validate]     ok 2 - right exception type (X::OpenAPI::Schema::Validate::BadSchema)
+[OpenAPI::Schema::Validate] ok 4 - Having maxLength property be an non-integer is refused (Str)
+[OpenAPI::Schema::Validate] ok 5 - String of minimum length is ok
+[OpenAPI::Schema::Validate] ok 6 - String below minimum length rejected
+[OpenAPI::Schema::Validate] ok 7 - String of maximum length is ok
+[OpenAPI::Schema::Validate] ok 8 - String over maximum length rejected
+[OpenAPI::Schema::Validate] ok 9 - String between minimum and maximum ok
+[OpenAPI::Schema::Validate] 1..9
+[OpenAPI::Schema::Validate] Command: /tmp/whateverable/rakudo-moar/0ee01e326d5dc3000c6767da604e64b7445671cf/bin/perl6 -I /home/coke/sandbox/blin/data/zef-data/tmp/OpenAPI%3A%3ASchema%3A%3AValidate%3Aver%3C1.0.7%3E%3Aauth%3Ccpan%3AJNTHN%3E.tar.gz/OpenAPI-Schema-Validate t/modifiers.t
+[OpenAPI::Schema::Validate] ok 1 - Object that satisfies all checks accepted
+[OpenAPI::Schema::Validate] # Subtest: Throws when one of checks is failed in allOf
+[OpenAPI::Schema::Validate]     1..3
+[OpenAPI::Schema::Validate]     ok 1 - code dies
+[OpenAPI::Schema::Validate]     ok 2 - right exception type (X::OpenAPI::Schema::Validate::Failed)
+[OpenAPI::Schema::Validate]     ok 3 - .message matches /'allOf/2'/
+[OpenAPI::Schema::Validate] ok 2 - Throws when one of checks is failed in allOf
+[OpenAPI::Schema::Validate] ok 3 - anyOf of object and string accepted object
+[OpenAPI::Schema::Validate] ok 4 - anyOf of object and string accepted string
+[OpenAPI::Schema::Validate] ok 5 - anyOf of object and string rejected integer
+[OpenAPI::Schema::Validate] ok 6 - oneOf accepted single-matched integer
+[OpenAPI::Schema::Validate] ok 7 - oneOf rejected string matched twice
+[OpenAPI::Schema::Validate] ok 8 - oneOf rejected object
+[OpenAPI::Schema::Validate] ok 9 - not string rejected string
+[OpenAPI::Schema::Validate] ok 10 - not string accepted integer
+[OpenAPI::Schema::Validate] ok 11 - not string accepted object
+[OpenAPI::Schema::Validate] # Subtest: Having nullable property be an non-boolean is refused (Str)
+[OpenAPI::Schema::Validate]     1..2
+[OpenAPI::Schema::Validate]     ok 1 - code dies
+[OpenAPI::Schema::Validate]     ok 2 - right exception type (X::OpenAPI::Schema::Validate::BadSchema)
+[OpenAPI::Schema::Validate] ok 12 - Having nullable property be an non-boolean is refused (Str)
+[OpenAPI::Schema::Validate] ok 13 - Type object accepted when nullable is True
+[OpenAPI::Schema::Validate] ok 14 - String accepted when nullable is True
+[OpenAPI::Schema::Validate] ok 15 - String accepted when nullable is False
+[OpenAPI::Schema::Validate] ok 16 - Type object rejected when nullable is False
+[OpenAPI::Schema::Validate] ok 17 - String accepted when nullable is True and property is required
+[OpenAPI::Schema::Validate] ok 18 - Type object accepted when nullable is True and property is required
+[OpenAPI::Schema::Validate] ok 19 - Missing property rejected when nullable is True and property is required
+[OpenAPI::Schema::Validate] ok 20 - Property with readOnly accepted when :read
+[OpenAPI::Schema::Validate] ok 21 - readOnly property rejected when :write
+[OpenAPI::Schema::Validate] 1..21
+[OpenAPI::Schema::Validate] Command: /tmp/whateverable/rakudo-moar/0ee01e326d5dc3000c6767da604e64b7445671cf/bin/perl6 -I /home/coke/sandbox/blin/data/zef-data/tmp/OpenAPI%3A%3ASchema%3A%3AValidate%3Aver%3C1.0.7%3E%3Aauth%3Ccpan%3AJNTHN%3E.tar.gz/OpenAPI-Schema-Validate t/number-range.t
+[OpenAPI::Schema::Validate] # Subtest: Having multipleOf property be a non-integer is refused (Str)
+[OpenAPI::Schema::Validate]     1..2
+[OpenAPI::Schema::Validate]     ok 1 - code dies
+[OpenAPI::Schema::Validate]     ok 2 - right exception type (X::OpenAPI::Schema::Validate::BadSchema)
+[OpenAPI::Schema::Validate] ok 1 - Having multipleOf property be a non-integer is refused (Str)
+[OpenAPI::Schema::Validate] # Subtest: Having multipleOf property be 0 is refused
+[OpenAPI::Schema::Validate]     1..2
+[OpenAPI::Schema::Validate]     ok 1 - code dies
+[OpenAPI::Schema::Validate]     ok 2 - right exception type (X::OpenAPI::Schema::Validate::BadSchema)
+[OpenAPI::Schema::Validate] ok 2 - Having multipleOf property be 0 is refused
+[OpenAPI::Schema::Validate] # Subtest: Having multipleOf property be negative is refused
+[OpenAPI::Schema::Validate]     1..2
+[OpenAPI::Schema::Validate]     ok 1 - code dies
+[OpenAPI::Schema::Validate]     ok 2 - right exception type (X::OpenAPI::Schema::Validate::BadSchema)
+[OpenAPI::Schema::Validate] ok 3 - Having multipleOf property be negative is refused
+[OpenAPI::Schema::Validate] # Subtest: Having minimum property be a non-integer is refused (Str)
+[OpenAPI::Schema::Validate]     1..2
+[OpenAPI::Schema::Validate]     ok 1 - code dies
+[OpenAPI::Schema::Validate]     ok 2 - right exception type (X::OpenAPI::Schema::Validate::BadSchema)
+[OpenAPI::Schema::Validate] ok 4 - Having minimum property be a non-integer is refused (Str)
+[OpenAPI::Schema::Validate] # Subtest: Having exclusiveMinimum property be an non-Bool is refused (Str)
+[OpenAPI::Schema::Validate]     1..2
+[OpenAPI::Schema::Validate]     ok 1 - code dies
+[OpenAPI::Schema::Validate]     ok 2 - right exception type (X::OpenAPI::Schema::Validate::BadSchema)
+[OpenAPI::Schema::Validate] ok 5 - Having exclusiveMinimum property be an non-Bool is refused (Str)
+[OpenAPI::Schema::Validate] # Subtest: Having maximum property be a non-integer is refused (Str)
+[OpenAPI::Schema::Validate]     1..2
+[OpenAPI::Schema::Validate]     ok 1 - code dies
+[OpenAPI::Schema::Validate]     ok 2 - right exception type (X::OpenAPI::Schema::Validate::BadSchema)
+[OpenAPI::Schema::Validate] ok 6 - Having maximum property be a non-integer is refused (Str)
+[OpenAPI::Schema::Validate] # Subtest: Having exclusiveMaximum property be an non-Bool is refused (Str)
+[OpenAPI::Schema::Validate]     1..2
+[OpenAPI::Schema::Validate]     ok 1 - code dies
+[OpenAPI::Schema::Validate]     ok 2 - right exception type (X::OpenAPI::Schema::Validate::BadSchema)
+[OpenAPI::Schema::Validate] ok 7 - Having exclusiveMaximum property be an non-Bool is refused (Str)
+[OpenAPI::Schema::Validate] ok 8 - 25 is a multiple of 5
+[OpenAPI::Schema::Validate] ok 9 - 6 is not a multiple of 5
+[OpenAPI::Schema::Validate] ok 10 - 10 is more than 5
+[OpenAPI::Schema::Validate] ok 11 - 5 is accepted as exclusive is set to False by default
+[OpenAPI::Schema::Validate] ok 12 - 5 is rejected as exclusiveMaximum is set
+[OpenAPI::Schema::Validate] ok 13 - string is rejected
+[OpenAPI::Schema::Validate] ok 14 - 1 is less than 5
+[OpenAPI::Schema::Validate] ok 15 - 5 is accepted as exclusive is set to False by default
+[OpenAPI::Schema::Validate] ok 16 - 5 is rejected as exclusiveMinimum is set
+[OpenAPI::Schema::Validate] ok 17 - string is rejected
+[OpenAPI::Schema::Validate] 1..17
+[OpenAPI::Schema::Validate] Command: /tmp/whateverable/rakudo-moar/0ee01e326d5dc3000c6767da604e64b7445671cf/bin/perl6 -I /home/coke/sandbox/blin/data/zef-data/tmp/OpenAPI%3A%3ASchema%3A%3AValidate%3Aver%3C1.0.7%3E%3Aauth%3Ccpan%3AJNTHN%3E.tar.gz/OpenAPI-Schema-Validate t/object.t
+[OpenAPI::Schema::Validate] # Subtest: Having minProperties property be an non-integer is refused (Rat)
+[OpenAPI::Schema::Validate]     1..2
+[OpenAPI::Schema::Validate]     ok 1 - code dies
+[OpenAPI::Schema::Validate]     ok 2 - right exception type (X::OpenAPI::Schema::Validate::BadSchema)
+[OpenAPI::Schema::Validate] ok 1 - Having minProperties property be an non-integer is refused (Rat)
+[OpenAPI::Schema::Validate] # Subtest: Having maxProperties property be an non-integer is refused (Str)
+[OpenAPI::Schema::Validate]     1..2
+[OpenAPI::Schema::Validate]     ok 1 - code dies
+[OpenAPI::Schema::Validate]     ok 2 - right exception type (X::OpenAPI::Schema::Validate::BadSchema)
+[OpenAPI::Schema::Validate] ok 2 - Having maxProperties property be an non-integer is refused (Str)
+[OpenAPI::Schema::Validate] # Subtest: Having required property be an non-unique list is refused
+[OpenAPI::Schema::Validate]     1..2
+[OpenAPI::Schema::Validate]     ok 1 - code dies
+[OpenAPI::Schema::Validate]     ok 2 - right exception type (X::OpenAPI::Schema::Validate::BadSchema)
+[OpenAPI::Schema::Validate] ok 3 - Having required property be an non-unique list is refused
+[OpenAPI::Schema::Validate] ok 4 - Object below minimum properties number rejected
+[OpenAPI::Schema::Validate] ok 5 - Object of minimum properties number rejected
+[OpenAPI::Schema::Validate] ok 6 - Object of maximum properties number accepted
+[OpenAPI::Schema::Validate] ok 7 - Object over maximum properties number rejected
+[OpenAPI::Schema::Validate] ok 8 - String instead of array rejected
+[OpenAPI::Schema::Validate] ok 9 - Object without required attribute rejected
+[OpenAPI::Schema::Validate] ok 10 - Object with all required attributes accepted
+[OpenAPI::Schema::Validate] ok 11 - Object that has additional attributes besides required accepted
+[OpenAPI::Schema::Validate] ok 12 - Correct object accepted
+[OpenAPI::Schema::Validate] ok 13 - Correct object with values not in properties accepted
+[OpenAPI::Schema::Validate] ok 14 - Object with incorrect schema rejected
+[OpenAPI::Schema::Validate] ok 15 - Object with incorrect schema rejected
+[OpenAPI::Schema::Validate] # Subtest: properties check goes after other object checks
+[OpenAPI::Schema::Validate]     1..3
+[OpenAPI::Schema::Validate]     ok 1 - code dies
+[OpenAPI::Schema::Validate]     ok 2 - right exception type (X::OpenAPI::Schema::Validate::Failed)
+[OpenAPI::Schema::Validate]     ok 3 - .message matches /'more'/
+[OpenAPI::Schema::Validate] ok 16 - properties check goes after other object checks
+[OpenAPI::Schema::Validate] ok 17 - Correct object with additionalProperties accepted
+[OpenAPI::Schema::Validate] ok 18 - Incorrect object with additionalProperties rejected
+[OpenAPI::Schema::Validate] ok 19 - additionalProperties set to True allows other properties, 1
+[OpenAPI::Schema::Validate] ok 20 - additionalProperties set to True allows other properties, 2
+[OpenAPI::Schema::Validate] ok 21 - additionalProperties set to False accepts correct object
+[OpenAPI::Schema::Validate] # Subtest: additionalProperties set to False rejects other attributes
+[OpenAPI::Schema::Validate]     1..3
+[OpenAPI::Schema::Validate]     ok 1 - 
+[OpenAPI::Schema::Validate]     ok 2 - right exception type (X::OpenAPI::Schema::Validate::Failed)
+[OpenAPI::Schema::Validate]     ok 3 - .message matches /'text'/
+[OpenAPI::Schema::Validate] ok 22 - additionalProperties set to False rejects other attributes
+[OpenAPI::Schema::Validate] ok 23 - additionalProperties checks a subset, not equality
+[OpenAPI::Schema::Validate] ok 24 - Object with property value from enum accepted
+[OpenAPI::Schema::Validate] ok 25 - Object with custom property value rejected
+[OpenAPI::Schema::Validate] 1..25
+[OpenAPI::Schema::Validate] Command: /tmp/whateverable/rakudo-moar/0ee01e326d5dc3000c6767da604e64b7445671cf/bin/perl6 -I /home/coke/sandbox/blin/data/zef-data/tmp/OpenAPI%3A%3ASchema%3A%3AValidate%3Aver%3C1.0.7%3E%3Aauth%3Ccpan%3AJNTHN%3E.tar.gz/OpenAPI-Schema-Validate t/primitive-types.t
+[OpenAPI::Schema::Validate] # Subtest: Having type property be an integer is refused
+[OpenAPI::Schema::Validate]     1..2
+[OpenAPI::Schema::Validate]     ok 1 - code dies
+[OpenAPI::Schema::Validate]     ok 2 - right exception type (X::OpenAPI::Schema::Validate::BadSchema)
+[OpenAPI::Schema::Validate] ok 1 - Having type property be an integer is refused
+[OpenAPI::Schema::Validate] # Subtest: Having type property be an invalid type is refused
+[OpenAPI::Schema::Validate]     1..2
+[OpenAPI::Schema::Validate]     ok 1 - code dies
+[OpenAPI::Schema::Validate]     ok 2 - right exception type (X::OpenAPI::Schema::Validate::BadSchema)
+[OpenAPI::Schema::Validate] ok 2 - Having type property be an invalid type is refused
+[OpenAPI::Schema::Validate] # Subtest: Having type property be null is refused
+[OpenAPI::Schema::Validate]     1..2
+[OpenAPI::Schema::Validate]     ok 1 - code dies
+[OpenAPI::Schema::Validate]     ok 2 - right exception type (X::OpenAPI::Schema::Validate::BadSchema)
+[OpenAPI::Schema::Validate] ok 3 - Having type property be null is refused
+[OpenAPI::Schema::Validate] ok 4 - Simple string validation accepts a string
+[OpenAPI::Schema::Validate] ok 5 - Simple string validation rejects an integer
+[OpenAPI::Schema::Validate] ok 6 - Simple string validation rejects a type object
+[OpenAPI::Schema::Validate] ok 7 - Simple number validation accepts a Rat
+[OpenAPI::Schema::Validate] ok 8 - Simple number validation accepts an Int
+[OpenAPI::Schema::Validate] ok 9 - Simple number validation accepts a Num
+[OpenAPI::Schema::Validate] ok 10 - Simple number validation rejects a string
+[OpenAPI::Schema::Validate] ok 11 - Simple number validation rejects a type object
+[OpenAPI::Schema::Validate] ok 12 - Simple integer validation accepts an integer
+[OpenAPI::Schema::Validate] ok 13 - Simple integer validation rejects a Rat
+[OpenAPI::Schema::Validate] ok 14 - Simple integer validation rejects a string
+[OpenAPI::Schema::Validate] ok 15 - Simple integer validation rejects a type object
+[OpenAPI::Schema::Validate] ok 16 - Simple boolean validation accepts an boolean
+[OpenAPI::Schema::Validate] ok 17 - Simple boolean validation rejects a string
+[OpenAPI::Schema::Validate] ok 18 - Simple boolean validation rejects a type object
+[OpenAPI::Schema::Validate] ok 19 - Simple array validation accepts a Positional
+[OpenAPI::Schema::Validate] ok 20 - Simple array validation accepts an empty list
+[OpenAPI::Schema::Validate] ok 21 - Simple array validation rejects a string
+[OpenAPI::Schema::Validate] ok 22 - Simple array validation rejects a type object
+[OpenAPI::Schema::Validate] ok 23 - Simple object validation accepts a Hash
+[OpenAPI::Schema::Validate] ok 24 - Simple object validation rejects a string
+[OpenAPI::Schema::Validate] ok 25 - Simple object validation rejects a type object
+[OpenAPI::Schema::Validate] # Subtest: Having enum property be an integer is refused
+[OpenAPI::Schema::Validate]     1..2
+[OpenAPI::Schema::Validate]     ok 1 - code dies
+[OpenAPI::Schema::Validate]     ok 2 - right exception type (X::OpenAPI::Schema::Validate::BadSchema)
+[OpenAPI::Schema::Validate] ok 26 - Having enum property be an integer is refused
+[OpenAPI::Schema::Validate] ok 27 - Correct integer is accepted
+[OpenAPI::Schema::Validate] ok 28 - Incorrect integer is rejected
+[OpenAPI::Schema::Validate] ok 29 - Correct string is accepted
+[OpenAPI::Schema::Validate] ok 30 - Incorrect string is rejected
+[OpenAPI::Schema::Validate] ok 31 - Equal enum is rejected
+[OpenAPI::Schema::Validate] ok 32 - Correct array is accepted
+[OpenAPI::Schema::Validate] ok 33 - Correct object is accepted
+[OpenAPI::Schema::Validate] 1..33
+[OpenAPI::Schema::Validate] Command: /tmp/whateverable/rakudo-moar/0ee01e326d5dc3000c6767da604e64b7445671cf/bin/perl6 -I /home/coke/sandbox/blin/data/zef-data/tmp/OpenAPI%3A%3ASchema%3A%3AValidate%3Aver%3C1.0.7%3E%3Aauth%3Ccpan%3AJNTHN%3E.tar.gz/OpenAPI-Schema-Validate t/regex.t
+[OpenAPI::Schema::Validate] # Subtest: Having pattern property be an non-string is refused (Int)
+[OpenAPI::Schema::Validate]     1..2
+[OpenAPI::Schema::Validate]     ok 1 - code dies
+[OpenAPI::Schema::Validate]     ok 2 - right exception type (X::OpenAPI::Schema::Validate::BadSchema)
+[OpenAPI::Schema::Validate] ok 1 - Having pattern property be an non-string is refused (Int)
+[OpenAPI::Schema::Validate] # Subtest: Having pattern property be an non-string is refused (Hash)
+[OpenAPI::Schema::Validate]     1..2
+[OpenAPI::Schema::Validate]     ok 1 - code dies
+[OpenAPI::Schema::Validate]     ok 2 - right exception type (X::OpenAPI::Schema::Validate::BadSchema)
+[OpenAPI::Schema::Validate] ok 2 - Having pattern property be an non-string is refused (Hash)
+[OpenAPI::Schema::Validate] ok 3 - String matching ^\d+$ validates (1)
+[OpenAPI::Schema::Validate] ok 4 - String matching ^\d+$ validates (2)
+[OpenAPI::Schema::Validate] ok 5 - String not matching ^\d+$ is invalid
+[OpenAPI::Schema::Validate] ok 6 - String matching a|b validates (1)
+[OpenAPI::Schema::Validate] ok 7 - String matching a|b validates (2)
+[OpenAPI::Schema::Validate] ok 8 - String not matching a|b is invalid
+[OpenAPI::Schema::Validate] ok 9 - String matching \bass\b validates
+[OpenAPI::Schema::Validate] ok 10 - String not matching \bass\b is invalid
+[OpenAPI::Schema::Validate] ok 11 - String matching ^(?=a|b)\w+$ validates (1)
+[OpenAPI::Schema::Validate] ok 12 - String matching ^(?=a|b)\w+$ validates (2)
+[OpenAPI::Schema::Validate] ok 13 - String not matching ^(?=a|b)\w+$ is invalid
+[OpenAPI::Schema::Validate] ok 14 - String matching ^(?!0)\d+$ validates
+[OpenAPI::Schema::Validate] ok 15 - String not matching ^(?!0)\d+$ is invalid
+[OpenAPI::Schema::Validate] ok 16 - String matching ^\d*?9$ validates (1)
+[OpenAPI::Schema::Validate] ok 17 - String matching ^\d*?9$ validates (2)
+[OpenAPI::Schema::Validate] ok 18 - String not matching ^\d*?9$ is invalid
+[OpenAPI::Schema::Validate] ok 19 - String matching ^a{2}b{3,}c{1,4}$ validates (1)
+[OpenAPI::Schema::Validate] ok 20 - String matching ^a{2}b{3,}c{1,4}$ validates (2)
+[OpenAPI::Schema::Validate] ok 21 - String not matching ^a{2}b{3,}c{1,4}$ is invalid
+[OpenAPI::Schema::Validate] ok 22 - String matching ^.(\w)(?:\d+)$ validates
+[OpenAPI::Schema::Validate] ok 23 - String not matching ^.(\w)(?:\d+)$ is invalid
+[OpenAPI::Schema::Validate] ok 24 - String matching (\w)\1 validates
+[OpenAPI::Schema::Validate] ok 25 - String not matching (\w)\1 is invalid
+[OpenAPI::Schema::Validate] ok 26 - String matching \t\n validates
+[OpenAPI::Schema::Validate] ok 27 - String not matching \t\n is invalid
+[OpenAPI::Schema::Validate] ok 28 - String matching \\ validates
+[OpenAPI::Schema::Validate] ok 29 - String not matching \\ is invalid
+[OpenAPI::Schema::Validate] ok 30 - String matching \x61 validates
+[OpenAPI::Schema::Validate] ok 31 - String not matching \x61 is invalid
+[OpenAPI::Schema::Validate] ok 32 - String matching [abc]+ validates
+[OpenAPI::Schema::Validate] ok 33 - String not matching [abc]+ is invalid
+[OpenAPI::Schema::Validate] ok 34 - String matching [^open]+ validates
+[OpenAPI::Schema::Validate] ok 35 - String not matching [^open]+ is invalid
+[OpenAPI::Schema::Validate] ok 36 - String matching [A-Fa-f]+ validates
+[OpenAPI::Schema::Validate] ok 37 - String not matching [A-fa-f]+ is invalid
+[OpenAPI::Schema::Validate] ok 38 - String matching [-]{2} validates
+[OpenAPI::Schema::Validate] ok 39 - String not matching [-]{2} is invalid
+[OpenAPI::Schema::Validate] ok 40 - String matching ^[\d.]+$ validates
+[OpenAPI::Schema::Validate] ok 41 - String not matching ^[\d.]+$ is invalid
+[OpenAPI::Schema::Validate] 1..41
+===> Testing [FAIL]: OpenAPI::Schema::Validate:ver<1.0.7>
+[OpenAPI::Schema::Validate] Failed to get passing tests, but continuing with --force-test
+===> Installing: OpenAPI::Schema::Validate:ver<1.0.7>
+===> Install [OK] for OpenAPI::Schema::Validate:ver<1.0.7>
+          Finished with result: success
+Main processes terminated with: code=exited, status=0/SUCCESS
+               Service runtime: 30.223s
+             CPU time consumed: 35.613s
+                   Memory peak: 1.3G (swap: 0B)
