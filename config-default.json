@@ -1,0 +1,24 @@
+{
+    "projects": {
+        "rakudo-moar": {
+            "repo-origin": "https://github.com/rakudo/rakudo.git",
+            "repo-path": "./data/rakudo-moar",
+            "archives-path": "./data/builds/rakudo-moar"
+        },
+        "moarvm": {
+            "repo-origin": "https://github.com/MoarVM/MoarVM.git",
+            "repo-path": "./data/moarvm",
+            "archives-path": "./data/builds/moarvm"
+        }
+    },
+    "builds-location"          : "/tmp/whateverable/",
+    "sandbox-path"             : "./sandbox",
+
+    "mothership": "https://whateverable.6lang.org",
+
+    "bisectable": {
+        "commit-link" : "https://github.com/rakudo/rakudo/commit",
+        "build-lock"  : "./lock",
+        "trim-chars"  : 2000
+    }
+}

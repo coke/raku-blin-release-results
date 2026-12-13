@@ -1,0 +1,27 @@
+#!/usr/bin/sh
+
+# Intended to wrap bin/blin.p6 for standard pre-release runs.
+#
+# Runs under systemd-run to avoid individual tests taking down the entire machine.
+export RUNDIR=$HOME/sandbox/blin
+
+# A large store directory causes the initial zef update run to take *10 minutes* to complete
+# Remove it each time. (This probably impacts individual calls later during the blin run).
+rm -rf data/zef-data/store 
+rm -rf data/zef-data/tmp
+
+# failed jobs might leave the rakudo copies in a locked state.
+rm -rf /tmp/whateverable/rakudo-moar/
+
+# Test last released version against HEAD
+# bin/blin.p6 defaults to this, but now we can swap out to something else also
+export OLD=2026.11
+export NEW=0858e24191
+
+# How often to emit diagnostics
+export HEARTBEAT=30
+
+# In case last run crashed, clear the error
+systemctl --user reset-failed
+
+systemd-run -E RAKULIB=. --user --tty --wait --working-directory=$RUNDIR --unit=blin --slice=user.slice --property="CPUWeight=101" --property="OOMPolicy=continue" --property="ManagedOOMPreference=omit" --property="OOMScoreAdjust=-1000" raku bin/blin.p6 --old=$OLD --new=$NEW --heartbeat=$HEARTBEAT APISports::Football Acme::Advent::Highlighter Air Air-Plugin-RakuDoc Air::Examples Air::Play Air::Plugin::Asciinema Air::Plugin::Donate Air::Plugin::Hilite Air::Plugin::MailForm Air::Plugin::Rakudoc Air::Plugin::Wordcloud App::AizuOnlineJudge App::Assixt App::Crag App::Doc-N-Save App::DuckETL App::FontSample App::GTD App::MPD::AutoQueue App::MPD::Notify App::Mi6 App::Nopaste App::Raku::Log App::RakuDocToPDF App::Urls App::upgrade-raku.raku App:Racl App:Ralc Arrow::IPC Astro::Almanac BDD::Behave::Playwright Bailador Bailador::Plugin::NamedQueries Blin Blogin CSS CSS::Stylesheet CSS::TagSet CSV-AutoClass CSV-Autoclass CSV::Table Calendar Clu Cofra Collection Collection-Plugin-Development Collection-Plugins Collection-Raku-Documentation Config::Parser::NetRC Config::Parser::json Config::Parser::toml Config::Parser::yaml Cro::APIToken::Store::Pg Cro::HTTP::RouterUtils Cro::HTTP::Session::MySQL Cro::HTTP::Session::Pg Cro::HTTP::Session::Red Cro::RPC::JSON Cro::WebApp::Evaluate Crolite Cromponent Crust::Middleware::Session Crust::Middleware::Session::Store::DBIish Crust::Middleware::Syslog DB::Xoos DB::Xoos::MySQL DB::Xoos::Pg DB::Xoos::SQLite Data::Cryptocurrencies Data::ExampleDatasets Data::Summarizers Date::Christian::Advent Date::Easter Ddt Display::Listings Distribution::Builder::Auto Distribution::Builder::Cmake-alt Distribution::Extension::Updater Docker::API Documentable Draw2D::Furniture Duckula Elucid8::Build FDF FFmpegProgressBar File::Utils FontFactory::Type1 Frinfon GIO GLib GOTO GUI::Editors GnomeTools GraphQL Gzz::Paths Gzz::Readline Gzz::Text::Utils HTML::Canvas HTML::Canvas::To::PDF Hematite Hematite::Middleware::Session Holidays::Miscellaneous Holidays::US::Federal IRC::Client::Plugin::DiceRolls IRC::Client::Plugin::Github IRC::Client::Plugin::NickServ IRC::Client::Plugin::Rakkable Intl::Fluent Intl::Format::Unit JSON-CSV JSON::GLib JSON::GLib::Node JSON::Stream Jupyter::Chatbook LLM::Agent LLM::DWIM LLM::Graph LLM::Resources LN Lumberjack::Application MCP::Server::Tool::Ask MCP::Server::Tool::FileSystem MCP::Server::Tool::Shell MCP::Server::Tool::Web ML::AssociationRuleLearning ML::FindTextualAnswer ML::NLPTemplateEngine MUGS MUGS::Core MUGS::Games MUGS::UI::CLI MUGS::UI::TUI MUGS::UI::WebSimple MVC::Keayl MVC::Keayl::Admin Mac::Battery::Alerter Markup::Calendar Marrow Math::Libgsl::DigitalFiltering Math::Libgsl::RandomDistribution Matrix::Bot::Plugin::AutoAcceptInvites Mi6::Helper Mint MoarVM::Profile Net::BGP Net::IP Node::Ethereum::KeyStore::V3 NotoFonts-OT OO::Plugin ORM::ActiveRecord ORM::Factory Opt::Handler PB-Lottery PDF::API6 PDF::Class PDF::Combiner PDF::Document PDF::Font::Loader PDF::Font::Loader::CSS PDF::Font::Loader::HarfBuzz PDF::NameTags PDF::Tags PDF::Tags::Reader PDF::To::Cairo PDF::Writer Pakku::Meta Pakku::RecMan Pakku::Spec Paths Perl6::Documentable Perl6::Maven Pheix Pod::Render Pod::To::Markdown Pod::Weave Podviewer RakuAdvent::WordPress RakuPM Rakudo::Perl6::Parsing Rakudo::Perl6::Tracer Rakuest Rakuish Red Red::Driver::DuckDB Red::Driver::MySQL RedFactory RedX::HashedPassword SHAI SantaClaus::Utils Slangify::Tutorial Sparky Sparky-Job-Api Sparky::Minimal Sparky::Plugin::Hello Sparky::Plugin::Notify::Email Sparky::Plugin::Notify::Telegram Sparrow6::Rakudo::Install Sparrowdo Sparrowdo::Archive Sparrowdo::Azure::Web::Cert Sparrowdo::Chef::Client Sparrowdo::Chef::Manager Sparrowdo::Cordova::OSx::Build Sparrowdo::Cordova::OSx::Fortify Sparrowdo::Cpanm::GitHub Sparrowdo::Cpm Sparrowdo::Goss Sparrowdo::Nginx Sparrowdo::Prometheus Sparrowdo::Rakudo Sparrowdo::RemoteFile Sparrowdo::Ruby::Bundler Sparrowdo::Rvm Sparrowdo::Sparrow::Update Sparrowdo::VSTS::YAML::Angular::Build Sparrowdo::VSTS::YAML::Artifact Sparrowdo::VSTS::YAML::Build Sparrowdo::VSTS::YAML::Build::Assembly::Patch Sparrowdo::VSTS::YAML::Cordova Sparrowdo::VSTS::YAML::DotNet Sparrowdo::VSTS::YAML::MsBuild Sparrowdo::VSTS::YAML::Nuget Sparrowdo::VSTS::YAML::Nuget::Build Sparrowdo::VSTS::YAML::Solution Sparrowdo::VSTS::YAML::Update::Azure::SSL Sparrowform Spreadsheet::ODS Spreadsheet::XLSX Teddy Template::HAML Text::Utils Timezones::ZoneInfo Toaster Tomtit Tomty TooLoo UML::Translators Usage::Utils Vikna WAT WAT--CLI WWW::GCloud::API::Storage WWW::GCloud::API::Vision Web::RF Whateverable Windows::Test XML::Rabbit Zeco bird content-storage-cli dosh p6lert raku-pod-extraction rakudoc2man
