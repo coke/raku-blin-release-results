@@ -1,5 +1,3 @@
-Abbreviations – OK
-AlgorithmsIT – OK
 App::Prove6 – OK
 Base64 – OK
 CBOR::Simple – OK
@@ -7,73 +5,45 @@ Cro::Core – OK
 Cro::HTTP – OK
 Cro::TLS – OK
 Crypt::Random – OK
-DBIish – AlwaysFail
-Date::Calendar::Hebrew – AlwaysFail
-Date::Calendar::Strftime – AlwaysFail
-Date::Event – OK
-Date::Names – OK
-Date::Utils – OK
 DateTime::Parse – OK
 Digest – OK
 Digest::HMAC – OK
+Digest::SHA256::Native – OK
 File::Directory::Tree – OK
 File::Find – OK
 File::Temp – OK
 File::Which – OK
-Font::AFM – OK
-GTK::Simple – OK
 Getopt::Long – OK
 HTTP::HPACK – OK
-HTTP::Tinyish – OK
-Holidays::Miscellaneous – OK
-Holidays::US::Federal – OK
 IO::Path::ChildSecure – OK
 IO::Socket::Async::SSL – InstallableButUntested
-JSON::Class – AlwaysFail
 JSON::Fast – OK
 JSON::JWT – OK
-JSON::Marshal – OK
-JSON::Name – OK
-JSON::OptIn – OK
-JSON::Unmarshal – OK
-LibCurl – AlwaysFail
+LLM::Chat – OK
 LibXML – OK
 LibraryMake – OK
-License::SPDX – AlwaysFail
-List::MoreUtils – OK
 Log::Timeline – OK
-META6 – AlwaysFail
 MIME::Base64 – OK
 Method::Also – OK
-NativeHelpers::Blob – OK
 OO::Monitors – OK
 OpenSSL – OK
 Pakku::Meta – Fail, Bisected: 0e26b76929e1888e0b035fb149aa4a170b2d2cf6
 Pakku::Spec – Fail, Bisected: 0e26b76929e1888e0b035fb149aa4a170b2d2cf6
 Path::Finder – OK
-Pod::Load – AlwaysFail
-Pod::To::Markdown – AlwaysFail
 Pod::Usage – OK
-Raku::Pod::Render – AlwaysFail
-RakuPM – Fail, Bisected: a9267d86e25eb26b20c150f8138a45aedf017bc4
 Rakudo – OK
 Rakudo::Perl6::Parsing – Fail, Bisected: 428aace216c695bd2d311eb4ee2bf43d71502468
 Rakudo::Perl6::Tracer – Fail, Bisected: 428aace216c695bd2d311eb4ee2bf43d71502468
-Rakuest – Fail, Bisected: 428aace216c695bd2d311eb4ee2bf43d71502468
 Shell::Command – OK
 TAP – OK
-Template::Mustache – OK
+Template::Jinja2 – OK
 Terminal::ANSIColor – OK
-Test::Deeply::Relaxed – AlwaysFail
-Test::META – AlwaysFail
-Test::Output – OK
-Test::When – OK
-Text::Utils – OK
 TinyFloats – OK
+Tokenizers – OK
 UML::Translators – Fail, Bisected: 428aace216c695bd2d311eb4ee2bf43d71502468
-URI – OK
 UUID::V4 – OK
 W3C::DOM – OK
 XML – OK
 if – OK
 sigpipe – OK
+static – OK

@@ -1,408 +1,393 @@
 digraph {
     rankdir = BT;
-    "Cro::Core_zef:cro_0.8.10_0" [color=green];
+    "Rakudo::Perl6::Tracer__0.1.1_0" [color=gray];
+    "Rakudo::Perl6::Tracer__0.1.1_0" -> "Rakudo::Perl6::Parsing__1.0.1_0";
 
-    "Badger_zef:raku-community-modules_1.2.0_0" [color=gray];
+    "JSON::Name_zef:jonathanstowe_0.0.7_1.0" [color=gray];
+    "JSON::Name_zef:jonathanstowe_0.0.7_1.0" -> "JSON::OptIn_zef:jonathanstowe_0.0.2_0";
 
-    "IO::Path::ChildSecure__1.001011_0" [color=green];
+    "Rakudo::Perl6::Format__0.1_0" [color=gray];
+    "Rakudo::Perl6::Format__0.1_0" -> "Rakudo::Perl6::Parsing__1.0.1_0";
 
-    "Concurrent::Stack_zef:raku-community-modules_1.3_0" [color=gray];
+    "LibCurl_github:CurtTilmes_1.5_1" [color=gray];
+    "LibCurl_github:CurtTilmes_1.5_1" -> "Test::When_zef:raku-community-modules_2.1_0";
+    "LibCurl_github:CurtTilmes_1.5_1" -> "JSON::Fast_zef:timo_0.21.0_0";
+    "LibCurl_github:CurtTilmes_1.5_1" -> "DBIish_github:raku-community-modules_0.6.1_0";
 
-    "URI::Encode_zef:raku-community-modules_1.0_0" [color=gray];
+    "URI_zef:raku-community-modules_0.3.8_0" [color=gray];
 
-    "Pakku::Meta_github:hythm7_pupa_0" [color=gray];
-    "Pakku::Meta_github:hythm7_pupa_0" -> "Pakku::Spec_github:hythm7_0.0.6_0";
-    "Pakku::Meta_github:hythm7_pupa_0" -> "Terminal::ANSIColor_zef:raku-community-modules_0.14_0";
-
-    "JSON::JWT_zef:raku-community-modules_1.1.2_0" [color=green];
-    "JSON::JWT_zef:raku-community-modules_1.1.2_0" -> "JSON::Fast_zef:timo_0.21.0_0";
-    "JSON::JWT_zef:raku-community-modules_1.1.2_0" -> "Digest::HMAC_zef:jjmerelo_1.0.7_0";
-    "JSON::JWT_zef:raku-community-modules_1.1.2_0" -> "OpenSSL_zef:raku-community-modules_0.2.10_0";
-    "JSON::JWT_zef:raku-community-modules_1.1.2_0" -> "MIME::Base64_zef:raku-community-modules_1.2.5_0";
-
-    "HTTP::Tinyish_zef:skaji_0.4.2_0" [color=green];
-    "HTTP::Tinyish_zef:skaji_0.4.2_0" -> "File::Temp_zef:raku-community-modules_0.0.12_0";
-
-    "DBIish_github:raku-community-modules_0.6.1_0" [color=violet];
-    "DBIish_github:raku-community-modules_0.6.1_0" -> "NativeHelpers::Blob_zef:raku-community-modules_0.1.13_0";
-
-    "File::Directory::Tree_zef:raku-community-modules_0.2_0" [color=green];
-
-    "Pakku::RecMan_github:hythm7_0.0.4_0" [color=gray];
-    "Pakku::RecMan_github:hythm7_0.0.4_0" -> "Pakku::RecMan::Client_github:hythm7_0.0.7_0";
-    "Pakku::RecMan_github:hythm7_0.0.4_0" -> "File::Find_zef:raku-community-modules_0.2.5_0";
-    "Pakku::RecMan_github:hythm7_0.0.4_0" -> "Badger_zef:raku-community-modules_1.2.0_0";
-    "Pakku::RecMan_github:hythm7_0.0.4_0" -> "Archive::Libarchive_zef:FRITH_0.0.17_0";
-    "Pakku::RecMan_github:hythm7_0.0.4_0" -> "JSON::Fast_zef:timo_0.21.0_0";
-    "Pakku::RecMan_github:hythm7_0.0.4_0" -> "Pakku::Spec_github:hythm7_0.0.6_0";
-    "Pakku::RecMan_github:hythm7_0.0.4_0" -> "Pakku::Meta_github:hythm7_0.0.4_0";
-    "Pakku::RecMan_github:hythm7_0.0.4_0" -> "DB::SQLite_cpan:CTILMES_0.7_1";
-    "Pakku::RecMan_github:hythm7_0.0.4_0" -> "LibCurl_github:CurtTilmes_1.5_1";
-    "Pakku::RecMan_github:hythm7_0.0.4_0" -> "Cro::HTTP_zef:cro_0.8.13_0";
-
-    "File::Temp_zef:raku-community-modules_0.0.12_0" [color=green];
-    "File::Temp_zef:raku-community-modules_0.0.12_0" -> "File::Directory::Tree_zef:raku-community-modules_0.2_0";
-
-    "Pakku::RecMan_github:hythm7_0.0.6_0" [color=gray];
-    "Pakku::RecMan_github:hythm7_0.0.6_0" -> "File::Find_zef:raku-community-modules_0.2.5_0";
-    "Pakku::RecMan_github:hythm7_0.0.6_0" -> "Cro::HTTP_zef:cro_0.8.13_0";
-    "Pakku::RecMan_github:hythm7_0.0.6_0" -> "JSON::Fast_zef:timo_0.21.0_0";
-    "Pakku::RecMan_github:hythm7_0.0.6_0" -> "Archive::Libarchive_zef:FRITH_0.0.17_0";
-    "Pakku::RecMan_github:hythm7_0.0.6_0" -> "Pakku::Spec_github:hythm7_0.0.6_0";
-    "Pakku::RecMan_github:hythm7_0.0.6_0" -> "LibCurl_github:CurtTilmes_1.5_1";
-    "Pakku::RecMan_github:hythm7_0.0.6_0" -> "Pakku::Meta_github:hythm7_0.0.4_0";
-    "Pakku::RecMan_github:hythm7_0.0.6_0" -> "Pakku::RecMan::Client_github:hythm7_0.0.7_0";
-    "Pakku::RecMan_github:hythm7_0.0.6_0" -> "Badger_zef:raku-community-modules_1.2.0_0";
-    "Pakku::RecMan_github:hythm7_0.0.6_0" -> "DB::SQLite_cpan:CTILMES_0.7_1";
-
-    "MIME::Base64_zef:raku-community-modules_1.2.5_0" [color=green];
-
-    "Cro::TLS_zef:cro_0.8.10_0" [color=green];
-    "Cro::TLS_zef:cro_0.8.10_0" -> "IO::Socket::Async::SSL_zef:raku-community-modules_0.8.2_0";
-    "Cro::TLS_zef:cro_0.8.10_0" -> "Cro::Core_zef:cro_0.8.10_0";
-
-    "Rakuest_zef:skyter10086_0.8.2_0" [color=red];
-    "Rakuest_zef:skyter10086_0.8.2_0" -> "JSON::Fast_zef:timo_0.21.0_0";
-    "Rakuest_zef:skyter10086_0.8.2_0" -> "Cro::HTTP_zef:cro_0.8.13_0";
-
-    "Pakku::RecMan_github:hythm7_pupa_0" [color=gray];
-    "Pakku::RecMan_github:hythm7_pupa_0" -> "Badger_zef:raku-community-modules_1.2.0_0";
-    "Pakku::RecMan_github:hythm7_pupa_0" -> "Archive::Libarchive_zef:FRITH_0.0.17_0";
-    "Pakku::RecMan_github:hythm7_pupa_0" -> "JSON::Fast_zef:timo_0.21.0_0";
-    "Pakku::RecMan_github:hythm7_pupa_0" -> "Pakku::Meta_github:hythm7_0.0.4_0";
-    "Pakku::RecMan_github:hythm7_pupa_0" -> "DB::SQLite_cpan:CTILMES_0.7_1";
-    "Pakku::RecMan_github:hythm7_pupa_0" -> "File::Find_zef:raku-community-modules_0.2.5_0";
-    "Pakku::RecMan_github:hythm7_pupa_0" -> "Pakku::RecMan::Client_github:hythm7_0.0.7_0";
-    "Pakku::RecMan_github:hythm7_pupa_0" -> "Pakku::Spec_github:hythm7_0.0.6_0";
-    "Pakku::RecMan_github:hythm7_pupa_0" -> "Cro::HTTP_zef:cro_0.8.13_0";
-    "Pakku::RecMan_github:hythm7_pupa_0" -> "LibCurl_github:CurtTilmes_1.5_1";
-
-    "Digest_zef:grondilu_1.1.0_0" [color=green];
-
-    "Pakku::Meta_github:hythm7_0.0.3_0" [color=gray];
-    "Pakku::Meta_github:hythm7_0.0.3_0" -> "Terminal::ANSIColor_zef:raku-community-modules_0.14_0";
-    "Pakku::Meta_github:hythm7_0.0.3_0" -> "Pakku::Spec_github:hythm7_0.0.6_0";
+    "Pakku::RecMan_github:hythm7_0.0.9_0" [color=gray];
+    "Pakku::RecMan_github:hythm7_0.0.9_0" -> "File::Find_zef:raku-community-modules_0.2.5_0";
+    "Pakku::RecMan_github:hythm7_0.0.9_0" -> "Pakku::RecMan::Client_github:hythm7_0.0.7_0";
+    "Pakku::RecMan_github:hythm7_0.0.9_0" -> "Badger_zef:raku-community-modules_1.2.0_0";
+    "Pakku::RecMan_github:hythm7_0.0.9_0" -> "DB::SQLite_cpan:CTILMES_0.7_1";
+    "Pakku::RecMan_github:hythm7_0.0.9_0" -> "Pakku::Spec_github:hythm7_0.0.6_0";
+    "Pakku::RecMan_github:hythm7_0.0.9_0" -> "JSON::Fast_zef:timo_0.21.0_0";
+    "Pakku::RecMan_github:hythm7_0.0.9_0" -> "Pakku::Meta_github:hythm7_0.0.4_0";
+    "Pakku::RecMan_github:hythm7_0.0.9_0" -> "Cro::HTTP_zef:cro_0.8.13_0";
+    "Pakku::RecMan_github:hythm7_0.0.9_0" -> "LibCurl_github:CurtTilmes_1.5_1";
+    "Pakku::RecMan_github:hythm7_0.0.9_0" -> "Archive::Libarchive_zef:FRITH_0.0.17_0";
 
     "Pakku::RecMan::Client_github:hythm7_0.0.3_0" [color=gray];
     "Pakku::RecMan::Client_github:hythm7_0.0.3_0" -> "Retry_zef:hythm_0.0.5_0";
-    "Pakku::RecMan::Client_github:hythm7_0.0.3_0" -> "Pakku::Spec_github:hythm7_0.0.6_0";
-    "Pakku::RecMan::Client_github:hythm7_0.0.3_0" -> "URI::Encode_zef:raku-community-modules_1.0_0";
     "Pakku::RecMan::Client_github:hythm7_0.0.3_0" -> "LibCurl_github:CurtTilmes_1.5_1";
+    "Pakku::RecMan::Client_github:hythm7_0.0.3_0" -> "URI::Encode_zef:raku-community-modules_1.0_0";
+    "Pakku::RecMan::Client_github:hythm7_0.0.3_0" -> "Pakku::Spec_github:hythm7_0.0.6_0";
 
-    "Base64_github:ugexe_0.1.0_0" [color=green];
-    "Base64_github:ugexe_0.1.0_0" -> "Rakudo_Yet Another Society_2026.11_0";
+    "Digest::HMAC_zef:jjmerelo_1.0.7_0" [color=green];
+    "Digest::HMAC_zef:jjmerelo_1.0.7_0" -> "Digest_zef:grondilu_1.1.0_0";
 
-    "Pakku::RecMan_github:hythm7_0.0.7_0" [color=gray];
-    "Pakku::RecMan_github:hythm7_0.0.7_0" -> "JSON::Fast_zef:timo_0.21.0_0";
-    "Pakku::RecMan_github:hythm7_0.0.7_0" -> "LibCurl_github:CurtTilmes_1.5_1";
-    "Pakku::RecMan_github:hythm7_0.0.7_0" -> "Pakku::Spec_github:hythm7_0.0.6_0";
-    "Pakku::RecMan_github:hythm7_0.0.7_0" -> "Cro::HTTP_zef:cro_0.8.13_0";
-    "Pakku::RecMan_github:hythm7_0.0.7_0" -> "DB::SQLite_cpan:CTILMES_0.7_1";
-    "Pakku::RecMan_github:hythm7_0.0.7_0" -> "Archive::Libarchive_zef:FRITH_0.0.17_0";
-    "Pakku::RecMan_github:hythm7_0.0.7_0" -> "File::Find_zef:raku-community-modules_0.2.5_0";
-    "Pakku::RecMan_github:hythm7_0.0.7_0" -> "Pakku::RecMan::Client_github:hythm7_0.0.7_0";
-    "Pakku::RecMan_github:hythm7_0.0.7_0" -> "Pakku::Meta_github:hythm7_0.0.4_0";
-    "Pakku::RecMan_github:hythm7_0.0.7_0" -> "Badger_zef:raku-community-modules_1.2.0_0";
+    "TinyFloats_zef:japhb_0.0.5_0" [color=green];
 
-    "Crypt::Random__0.4.1_0" [color=green];
-    "Crypt::Random__0.4.1_0" -> "if_zef:raku-community-modules_0.1.6_0";
+    "Pakku::RecMan_github:hythm7_0.0.1_0" [color=gray];
+    "Pakku::RecMan_github:hythm7_0.0.1_0" -> "File::Find_zef:raku-community-modules_0.2.5_0";
+    "Pakku::RecMan_github:hythm7_0.0.1_0" -> "DB::SQLite_cpan:CTILMES_0.7_1";
+    "Pakku::RecMan_github:hythm7_0.0.1_0" -> "JSON::Fast_zef:timo_0.21.0_0";
+    "Pakku::RecMan_github:hythm7_0.0.1_0" -> "Pakku::Spec_github:hythm7_0.0.6_0";
+    "Pakku::RecMan_github:hythm7_0.0.1_0" -> "Pakku::RecMan::Client_github:hythm7_0.0.7_0";
+    "Pakku::RecMan_github:hythm7_0.0.1_0" -> "LibCurl_github:CurtTilmes_1.5_1";
+    "Pakku::RecMan_github:hythm7_0.0.1_0" -> "Cro::HTTP_zef:cro_0.8.13_0";
+    "Pakku::RecMan_github:hythm7_0.0.1_0" -> "Badger_zef:raku-community-modules_1.2.0_0";
+    "Pakku::RecMan_github:hythm7_0.0.1_0" -> "Archive::Libarchive_zef:FRITH_0.0.17_0";
+    "Pakku::RecMan_github:hythm7_0.0.1_0" -> "Pakku::Meta_github:hythm7_0.0.4_0";
 
-    "META6_zef:jonathanstowe_0.0.31_1.0" [color=violet];
-    "META6_zef:jonathanstowe_0.0.31_1.0" -> "JSON::Fast_zef:timo_0.21.0_0";
-    "META6_zef:jonathanstowe_0.0.31_1.0" -> "JSON::Class_zef:jonathanstowe_0.0.21_1.0";
-    "META6_zef:jonathanstowe_0.0.31_1.0" -> "JSON::Name_zef:jonathanstowe_0.0.7_1.0";
+    "Rakudo::Perl6::Format__0.1_0" [color=gray];
+    "Rakudo::Perl6::Format__0.1_0" -> "Rakudo::Perl6::Parsing__1.0.1_0";
+
+    "if_zef:raku-community-modules_0.1.6_0" [color=green];
+
+    "UML::Translators_zef:antononcube_0.1.8_1" [color=red];
+
+    "Rakudo::Perl6::Parsing__1.0.1_0" [color=red];
+
+    "Pakku::RecMan::Client_github:hythm7_0.0.1_0" [color=gray];
+    "Pakku::RecMan::Client_github:hythm7_0.0.1_0" -> "LibCurl_github:CurtTilmes_1.5_1";
+    "Pakku::RecMan::Client_github:hythm7_0.0.1_0" -> "Pakku::Spec_github:hythm7_0.0.6_0";
+    "Pakku::RecMan::Client_github:hythm7_0.0.1_0" -> "Retry_zef:hythm_0.0.5_0";
+
+    "Pakku::Meta_github:hythm7_0.0.2_0" [color=gray];
+    "Pakku::Meta_github:hythm7_0.0.2_0" -> "Terminal::ANSIColor_zef:raku-community-modules_0.14_0";
+    "Pakku::Meta_github:hythm7_0.0.2_0" -> "Pakku::Spec_github:hythm7_0.0.6_0";
+
+    "Pakku::RecMan_github:hythm7_0.1.0_0" [color=gray];
+    "Pakku::RecMan_github:hythm7_0.1.0_0" -> "Pakku::Meta_github:hythm7_0.0.4_0";
+    "Pakku::RecMan_github:hythm7_0.1.0_0" -> "File::Find_zef:raku-community-modules_0.2.5_0";
+    "Pakku::RecMan_github:hythm7_0.1.0_0" -> "Badger_zef:raku-community-modules_1.2.0_0";
+    "Pakku::RecMan_github:hythm7_0.1.0_0" -> "Pakku::RecMan::Client_github:hythm7_0.0.7_0";
+    "Pakku::RecMan_github:hythm7_0.1.0_0" -> "Cro::HTTP_zef:cro_0.8.13_0";
+    "Pakku::RecMan_github:hythm7_0.1.0_0" -> "DB::SQLite_cpan:CTILMES_0.7_1";
+    "Pakku::RecMan_github:hythm7_0.1.0_0" -> "LibCurl_github:CurtTilmes_1.5_1";
+    "Pakku::RecMan_github:hythm7_0.1.0_0" -> "Archive::Libarchive_zef:FRITH_0.0.17_0";
+    "Pakku::RecMan_github:hythm7_0.1.0_0" -> "Pakku::Spec_github:hythm7_0.0.6_0";
+    "Pakku::RecMan_github:hythm7_0.1.0_0" -> "JSON::Fast_zef:timo_0.21.0_0";
+
+    "Pakku::RecMan::Client_github:hythm7_0.0.7_0" [color=gray];
+    "Pakku::RecMan::Client_github:hythm7_0.0.7_0" -> "LibCurl_github:CurtTilmes_1.5_1";
+    "Pakku::RecMan::Client_github:hythm7_0.0.7_0" -> "Retry_zef:hythm_0.0.5_0";
+    "Pakku::RecMan::Client_github:hythm7_0.0.7_0" -> "URI::Encode_zef:raku-community-modules_1.0_0";
+    "Pakku::RecMan::Client_github:hythm7_0.0.7_0" -> "Pakku::Spec_github:hythm7_0.0.6_0";
+
+    "Pakku::Meta_github:hythm7_0.0.1_0" [color=gray];
+    "Pakku::Meta_github:hythm7_0.0.1_0" -> "Terminal::ANSIColor_zef:raku-community-modules_0.14_0";
+    "Pakku::Meta_github:hythm7_0.0.1_0" -> "Pakku::Spec_github:hythm7_0.0.6_0";
+
+    "OpenSSL_zef:raku-community-modules_0.2.10_0" [color=green];
+    "OpenSSL_zef:raku-community-modules_0.2.10_0" -> "JSON::Fast_zef:timo_0.21.0_0";
+    "OpenSSL_zef:raku-community-modules_0.2.10_0" -> "File::Directory::Tree_zef:raku-community-modules_0.2_0";
+
+    "JSON::OptIn_zef:jonathanstowe_0.0.2_0" [color=gray];
+
+    "Pakku::Meta_github:hythm7_pupa_0" [color=gray];
+    "Pakku::Meta_github:hythm7_pupa_0" -> "Terminal::ANSIColor_zef:raku-community-modules_0.14_0";
+    "Pakku::Meta_github:hythm7_pupa_0" -> "Pakku::Spec_github:hythm7_0.0.6_0";
+
+    "IO::Socket::Async::SSL_zef:raku-community-modules_0.8.2_0" [color=yellowgreen];
+    "IO::Socket::Async::SSL_zef:raku-community-modules_0.8.2_0" -> "OpenSSL_zef:raku-community-modules_0.2.10_0";
+
+    "Cro::HTTP_zef:cro_0.8.13_0" [color=green];
+    "Cro::HTTP_zef:cro_0.8.13_0" -> "Base64_github:ugexe_0.1.0_0";
+    "Cro::HTTP_zef:cro_0.8.13_0" -> "IO::Path::ChildSecure__1.001011_0";
+    "Cro::HTTP_zef:cro_0.8.13_0" -> "JSON::Fast_zef:timo_0.21.0_0";
+    "Cro::HTTP_zef:cro_0.8.13_0" -> "HTTP::HPACK_zef:raku-community-modules_1.0.3_0";
+    "Cro::HTTP_zef:cro_0.8.13_0" -> "Log::Timeline_zef:raku-community-modules_0.5.2_0";
+    "Cro::HTTP_zef:cro_0.8.13_0" -> "OO::Monitors_zef:raku-community-modules_1.1.7_0";
+    "Cro::HTTP_zef:cro_0.8.13_0" -> "JSON::JWT_zef:raku-community-modules_1.1.2_0";
+    "Cro::HTTP_zef:cro_0.8.13_0" -> "Cro::TLS_zef:cro_0.8.10_0";
+    "Cro::HTTP_zef:cro_0.8.13_0" -> "IO::Socket::Async::SSL_zef:raku-community-modules_0.8.2_0";
+    "Cro::HTTP_zef:cro_0.8.13_0" -> "Crypt::Random__0.4.1_0";
+    "Cro::HTTP_zef:cro_0.8.13_0" -> "DateTime::Parse_github:sergot_0.9.3_0";
+    "Cro::HTTP_zef:cro_0.8.13_0" -> "Cro::Core_zef:cro_0.8.10_0";
+
+    "Concurrent::Stack_zef:raku-community-modules_1.3_0" [color=gray];
+
+    "JSON::Fast_zef:timo_0.21.0_0" [color=green];
 
     "OO::Monitors_zef:raku-community-modules_1.1.7_0" [color=green];
 
-    "Pakku::RecMan::Client_github:hythm7_0.0.5_0" [color=gray];
-    "Pakku::RecMan::Client_github:hythm7_0.0.5_0" -> "URI::Encode_zef:raku-community-modules_1.0_0";
-    "Pakku::RecMan::Client_github:hythm7_0.0.5_0" -> "Retry_zef:hythm_0.0.5_0";
-    "Pakku::RecMan::Client_github:hythm7_0.0.5_0" -> "LibCurl_github:CurtTilmes_1.5_1";
-    "Pakku::RecMan::Client_github:hythm7_0.0.5_0" -> "Pakku::Spec_github:hythm7_0.0.6_0";
-
-    "LibCurl_github:CurtTilmes_1.5_1" [color=violet];
-    "LibCurl_github:CurtTilmes_1.5_1" -> "JSON::Fast_zef:timo_0.21.0_0";
-    "LibCurl_github:CurtTilmes_1.5_1" -> "Test::When_zef:raku-community-modules_2.1_0";
-    "LibCurl_github:CurtTilmes_1.5_1" -> "DBIish_github:raku-community-modules_0.6.1_0";
-
-    "Pakku::RecMan::Client_github:hythm7_0.0.4_0" [color=gray];
-    "Pakku::RecMan::Client_github:hythm7_0.0.4_0" -> "Retry_zef:hythm_0.0.5_0";
-    "Pakku::RecMan::Client_github:hythm7_0.0.4_0" -> "URI::Encode_zef:raku-community-modules_1.0_0";
-    "Pakku::RecMan::Client_github:hythm7_0.0.4_0" -> "LibCurl_github:CurtTilmes_1.5_1";
-    "Pakku::RecMan::Client_github:hythm7_0.0.4_0" -> "Pakku::Spec_github:hythm7_0.0.6_0";
-
-    "JSON::Marshal_zef:jonathanstowe_0.0.25_1.0" [color=green];
-    "JSON::Marshal_zef:jonathanstowe_0.0.25_1.0" -> "JSON::Fast_zef:timo_0.21.0_0";
-    "JSON::Marshal_zef:jonathanstowe_0.0.25_1.0" -> "JSON::OptIn_zef:jonathanstowe_0.0.2_0";
-    "JSON::Marshal_zef:jonathanstowe_0.0.25_1.0" -> "JSON::Name_zef:jonathanstowe_0.0.7_1.0";
-
-    "Pakku::Meta_github:hythm7_0.0.1_0" [color=gray];
-    "Pakku::Meta_github:hythm7_0.0.1_0" -> "Pakku::Spec_github:hythm7_0.0.6_0";
-    "Pakku::Meta_github:hythm7_0.0.1_0" -> "Terminal::ANSIColor_zef:raku-community-modules_0.14_0";
-
-    "URI_zef:raku-community-modules_0.3.8_0" [color=green];
-
-    "Cro::HTTP_zef:cro_0.8.13_0" [color=green];
-    "Cro::HTTP_zef:cro_0.8.13_0" -> "JSON::JWT_zef:raku-community-modules_1.1.2_0";
-    "Cro::HTTP_zef:cro_0.8.13_0" -> "JSON::Fast_zef:timo_0.21.0_0";
-    "Cro::HTTP_zef:cro_0.8.13_0" -> "Cro::TLS_zef:cro_0.8.10_0";
-    "Cro::HTTP_zef:cro_0.8.13_0" -> "IO::Socket::Async::SSL_zef:raku-community-modules_0.8.2_0";
-    "Cro::HTTP_zef:cro_0.8.13_0" -> "DateTime::Parse_github:sergot_0.9.3_0";
-    "Cro::HTTP_zef:cro_0.8.13_0" -> "IO::Path::ChildSecure__1.001011_0";
-    "Cro::HTTP_zef:cro_0.8.13_0" -> "Log::Timeline_zef:raku-community-modules_0.5.2_0";
-    "Cro::HTTP_zef:cro_0.8.13_0" -> "Crypt::Random__0.4.1_0";
-    "Cro::HTTP_zef:cro_0.8.13_0" -> "HTTP::HPACK_zef:raku-community-modules_1.0.3_0";
-    "Cro::HTTP_zef:cro_0.8.13_0" -> "Cro::Core_zef:cro_0.8.10_0";
-    "Cro::HTTP_zef:cro_0.8.13_0" -> "OO::Monitors_zef:raku-community-modules_1.1.7_0";
-    "Cro::HTTP_zef:cro_0.8.13_0" -> "Base64_github:ugexe_0.1.0_0";
-
-    "License::SPDX_zef:jonathanstowe_3.29.0_1.0" [color=violet];
-    "License::SPDX_zef:jonathanstowe_3.29.0_1.0" -> "JSON::Class_zef:jonathanstowe_0.0.21_1.0";
-
-    "Archive::Libarchive_zef:FRITH_0.0.17_0" [color=gray];
-    "Archive::Libarchive_zef:FRITH_0.0.17_0" -> "NativeHelpers::Blob_zef:raku-community-modules_0.1.13_0";
-    "Archive::Libarchive_zef:FRITH_0.0.17_0" -> "Archive::Libarchive::Raw_zef:FRITH_0.1.5_0";
-
-    "Pakku::RecMan_github:hythm7_0.0.1_0" [color=gray];
-    "Pakku::RecMan_github:hythm7_0.0.1_0" -> "Pakku::Meta_github:hythm7_0.0.4_0";
-    "Pakku::RecMan_github:hythm7_0.0.1_0" -> "Badger_zef:raku-community-modules_1.2.0_0";
-    "Pakku::RecMan_github:hythm7_0.0.1_0" -> "Cro::HTTP_zef:cro_0.8.13_0";
-    "Pakku::RecMan_github:hythm7_0.0.1_0" -> "File::Find_zef:raku-community-modules_0.2.5_0";
-    "Pakku::RecMan_github:hythm7_0.0.1_0" -> "DB::SQLite_cpan:CTILMES_0.7_1";
-    "Pakku::RecMan_github:hythm7_0.0.1_0" -> "Archive::Libarchive_zef:FRITH_0.0.17_0";
-    "Pakku::RecMan_github:hythm7_0.0.1_0" -> "Pakku::RecMan::Client_github:hythm7_0.0.7_0";
-    "Pakku::RecMan_github:hythm7_0.0.1_0" -> "LibCurl_github:CurtTilmes_1.5_1";
-    "Pakku::RecMan_github:hythm7_0.0.1_0" -> "Pakku::Spec_github:hythm7_0.0.6_0";
-    "Pakku::RecMan_github:hythm7_0.0.1_0" -> "JSON::Fast_zef:timo_0.21.0_0";
-
-    "Pakku::RecMan_github:hythm7_0.0.8_0" [color=gray];
-    "Pakku::RecMan_github:hythm7_0.0.8_0" -> "DB::SQLite_cpan:CTILMES_0.7_1";
-    "Pakku::RecMan_github:hythm7_0.0.8_0" -> "Badger_zef:raku-community-modules_1.2.0_0";
-    "Pakku::RecMan_github:hythm7_0.0.8_0" -> "LibCurl_github:CurtTilmes_1.5_1";
-    "Pakku::RecMan_github:hythm7_0.0.8_0" -> "Pakku::Meta_github:hythm7_0.0.4_0";
-    "Pakku::RecMan_github:hythm7_0.0.8_0" -> "Pakku::RecMan::Client_github:hythm7_0.0.7_0";
-    "Pakku::RecMan_github:hythm7_0.0.8_0" -> "Pakku::Spec_github:hythm7_0.0.6_0";
-    "Pakku::RecMan_github:hythm7_0.0.8_0" -> "Cro::HTTP_zef:cro_0.8.13_0";
-    "Pakku::RecMan_github:hythm7_0.0.8_0" -> "Archive::Libarchive_zef:FRITH_0.0.17_0";
-    "Pakku::RecMan_github:hythm7_0.0.8_0" -> "JSON::Fast_zef:timo_0.21.0_0";
-    "Pakku::RecMan_github:hythm7_0.0.8_0" -> "File::Find_zef:raku-community-modules_0.2.5_0";
-
-    "DB_cpan:CTILMES_0.5_1" [color=gray];
-    "DB_cpan:CTILMES_0.5_1" -> "Concurrent::Stack_zef:raku-community-modules_1.3_0";
-    "DB_cpan:CTILMES_0.5_1" -> "Test::META_zef:jonathanstowe_0.0.20_1.0";
-    "DB_cpan:CTILMES_0.5_1" -> "Test::When_zef:raku-community-modules_2.1_0";
-
-    "Pakku::RecMan_github:hythm7_0.0.5_0" [color=gray];
-    "Pakku::RecMan_github:hythm7_0.0.5_0" -> "Badger_zef:raku-community-modules_1.2.0_0";
-    "Pakku::RecMan_github:hythm7_0.0.5_0" -> "File::Find_zef:raku-community-modules_0.2.5_0";
-    "Pakku::RecMan_github:hythm7_0.0.5_0" -> "LibCurl_github:CurtTilmes_1.5_1";
-    "Pakku::RecMan_github:hythm7_0.0.5_0" -> "Pakku::RecMan::Client_github:hythm7_0.0.7_0";
-    "Pakku::RecMan_github:hythm7_0.0.5_0" -> "Pakku::Meta_github:hythm7_0.0.4_0";
-    "Pakku::RecMan_github:hythm7_0.0.5_0" -> "Pakku::Spec_github:hythm7_0.0.6_0";
-    "Pakku::RecMan_github:hythm7_0.0.5_0" -> "DB::SQLite_cpan:CTILMES_0.7_1";
-    "Pakku::RecMan_github:hythm7_0.0.5_0" -> "Archive::Libarchive_zef:FRITH_0.0.17_0";
-    "Pakku::RecMan_github:hythm7_0.0.5_0" -> "JSON::Fast_zef:timo_0.21.0_0";
-    "Pakku::RecMan_github:hythm7_0.0.5_0" -> "Cro::HTTP_zef:cro_0.8.13_0";
+    "Test::When_zef:raku-community-modules_2.1_0" [color=gray];
 
     "Pakku::Meta_github:hythm7_0.0.4_0" [color=red];
     "Pakku::Meta_github:hythm7_0.0.4_0" -> "Terminal::ANSIColor_zef:raku-community-modules_0.14_0";
     "Pakku::Meta_github:hythm7_0.0.4_0" -> "Pakku::Spec_github:hythm7_0.0.6_0";
 
-    "Pakku::Meta_github:hythm7_0.0.2_0" [color=gray];
-    "Pakku::Meta_github:hythm7_0.0.2_0" -> "Pakku::Spec_github:hythm7_0.0.6_0";
-    "Pakku::Meta_github:hythm7_0.0.2_0" -> "Terminal::ANSIColor_zef:raku-community-modules_0.14_0";
-
-    "Terminal::ANSIColor_zef:raku-community-modules_0.14_0" [color=green];
-
-    "UML::Translators_zef:antononcube_0.1.8_1" [color=red];
-
-    "JSON::Class_zef:jonathanstowe_0.0.21_1.0" [color=violet];
-    "JSON::Class_zef:jonathanstowe_0.0.21_1.0" -> "JSON::Marshal_zef:jonathanstowe_0.0.25_1.0";
-    "JSON::Class_zef:jonathanstowe_0.0.21_1.0" -> "JSON::Unmarshal_zef:raku-community-modules_0.18_0";
-    "JSON::Class_zef:jonathanstowe_0.0.21_1.0" -> "JSON::OptIn_zef:jonathanstowe_0.0.2_0";
-    "JSON::Class_zef:jonathanstowe_0.0.21_1.0" -> "JSON::Name_zef:jonathanstowe_0.0.7_1.0";
-    "JSON::Class_zef:jonathanstowe_0.0.21_1.0" -> "JSON::Fast_zef:timo_0.21.0_0";
-
-    "JSON::Name_zef:jonathanstowe_0.0.7_1.0" [color=green];
-    "JSON::Name_zef:jonathanstowe_0.0.7_1.0" -> "JSON::OptIn_zef:jonathanstowe_0.0.2_0";
-
-    "Rakudo::Perl6::Parsing__1.0.1_0" [color=red];
-
-    "BitEnum_cpan:CTILMES_0.5_1" [color=gray];
-    "BitEnum_cpan:CTILMES_0.5_1" -> "Test::When_zef:raku-community-modules_2.1_0";
-
-    "Pakku::RecMan_github:hythm7_0.1.0_0" [color=gray];
-    "Pakku::RecMan_github:hythm7_0.1.0_0" -> "Pakku::RecMan::Client_github:hythm7_0.0.7_0";
-    "Pakku::RecMan_github:hythm7_0.1.0_0" -> "Archive::Libarchive_zef:FRITH_0.0.17_0";
-    "Pakku::RecMan_github:hythm7_0.1.0_0" -> "Pakku::Meta_github:hythm7_0.0.4_0";
-    "Pakku::RecMan_github:hythm7_0.1.0_0" -> "LibCurl_github:CurtTilmes_1.5_1";
-    "Pakku::RecMan_github:hythm7_0.1.0_0" -> "Badger_zef:raku-community-modules_1.2.0_0";
-    "Pakku::RecMan_github:hythm7_0.1.0_0" -> "Pakku::Spec_github:hythm7_0.0.6_0";
-    "Pakku::RecMan_github:hythm7_0.1.0_0" -> "Cro::HTTP_zef:cro_0.8.13_0";
-    "Pakku::RecMan_github:hythm7_0.1.0_0" -> "JSON::Fast_zef:timo_0.21.0_0";
-    "Pakku::RecMan_github:hythm7_0.1.0_0" -> "DB::SQLite_cpan:CTILMES_0.7_1";
-    "Pakku::RecMan_github:hythm7_0.1.0_0" -> "File::Find_zef:raku-community-modules_0.2.5_0";
+    "Crypt::Random__0.4.1_0" [color=green];
+    "Crypt::Random__0.4.1_0" -> "if_zef:raku-community-modules_0.1.6_0";
 
     "Log::Timeline_zef:raku-community-modules_0.5.2_0" [color=green];
-    "Log::Timeline_zef:raku-community-modules_0.5.2_0" -> "CBOR::Simple_zef:japhb_0.1.4_0";
     "Log::Timeline_zef:raku-community-modules_0.5.2_0" -> "JSON::Fast_zef:timo_0.21.0_0";
+    "Log::Timeline_zef:raku-community-modules_0.5.2_0" -> "CBOR::Simple_zef:japhb_0.1.4_0";
 
-    "OpenSSL_zef:raku-community-modules_0.2.10_0" [color=green];
-    "OpenSSL_zef:raku-community-modules_0.2.10_0" -> "File::Directory::Tree_zef:raku-community-modules_0.2_0";
-    "OpenSSL_zef:raku-community-modules_0.2.10_0" -> "JSON::Fast_zef:timo_0.21.0_0";
+    "Pakku::Meta_github:hythm7_0.0.3_0" [color=gray];
+    "Pakku::Meta_github:hythm7_0.0.3_0" -> "Pakku::Spec_github:hythm7_0.0.6_0";
+    "Pakku::Meta_github:hythm7_0.0.3_0" -> "Terminal::ANSIColor_zef:raku-community-modules_0.14_0";
 
-    "Pakku::RecMan::Client_github:hythm7_0.0.7_0" [color=gray];
-    "Pakku::RecMan::Client_github:hythm7_0.0.7_0" -> "Retry_zef:hythm_0.0.5_0";
-    "Pakku::RecMan::Client_github:hythm7_0.0.7_0" -> "URI::Encode_zef:raku-community-modules_1.0_0";
-    "Pakku::RecMan::Client_github:hythm7_0.0.7_0" -> "LibCurl_github:CurtTilmes_1.5_1";
-    "Pakku::RecMan::Client_github:hythm7_0.0.7_0" -> "Pakku::Spec_github:hythm7_0.0.6_0";
+    "NativeHelpers::Blob_zef:raku-community-modules_0.1.13_0" [color=gray];
 
-    "DB::SQLite_cpan:CTILMES_0.7_1" [color=gray];
-    "DB::SQLite_cpan:CTILMES_0.7_1" -> "DBIish_github:raku-community-modules_0.6.1_0";
-    "DB::SQLite_cpan:CTILMES_0.7_1" -> "DB_cpan:CTILMES_0.5_1";
-    "DB::SQLite_cpan:CTILMES_0.7_1" -> "BitEnum_cpan:CTILMES_0.5_1";
-    "DB::SQLite_cpan:CTILMES_0.7_1" -> "Test::When_zef:raku-community-modules_2.1_0";
+    "JSON::JWT_zef:raku-community-modules_1.1.2_0" [color=green];
+    "JSON::JWT_zef:raku-community-modules_1.1.2_0" -> "Digest::HMAC_zef:jjmerelo_1.0.7_0";
+    "JSON::JWT_zef:raku-community-modules_1.1.2_0" -> "OpenSSL_zef:raku-community-modules_0.2.10_0";
+    "JSON::JWT_zef:raku-community-modules_1.1.2_0" -> "MIME::Base64_zef:raku-community-modules_1.2.5_0";
+    "JSON::JWT_zef:raku-community-modules_1.1.2_0" -> "JSON::Fast_zef:timo_0.21.0_0";
 
-    "Digest::HMAC_zef:jjmerelo_1.0.7_0" [color=green];
-    "Digest::HMAC_zef:jjmerelo_1.0.7_0" -> "Digest_zef:grondilu_1.1.0_0";
-
-    "Pakku::Spec_github:hythm7_0.0.6_0" [color=red];
-
-    "Rakudo::Perl6::Tracer__0.1.1_0" [color=gray];
-    "Rakudo::Perl6::Tracer__0.1.1_0" -> "Rakudo::Perl6::Parsing__1.0.1_0";
-
-    "Archive::Libarchive::Raw_zef:FRITH_0.1.5_0" [color=gray];
-
-    "JSON::Unmarshal_zef:raku-community-modules_0.18_0" [color=green];
-    "JSON::Unmarshal_zef:raku-community-modules_0.18_0" -> "JSON::Fast_zef:timo_0.21.0_0";
-    "JSON::Unmarshal_zef:raku-community-modules_0.18_0" -> "JSON::Name_zef:jonathanstowe_0.0.7_1.0";
-    "JSON::Unmarshal_zef:raku-community-modules_0.18_0" -> "JSON::OptIn_zef:jonathanstowe_0.0.2_0";
-
-    "TinyFloats_zef:japhb_0.0.5_0" [color=green];
-
-    "Rakudo_Yet Another Society_2026.11_0" [color=green];
-
-    "JSON::OptIn_zef:jonathanstowe_0.0.2_0" [color=green];
-
-    "Pakku::RecMan::Client_github:hythm7_pupa_0" [color=gray];
-    "Pakku::RecMan::Client_github:hythm7_pupa_0" -> "LibCurl_github:CurtTilmes_1.5_1";
-    "Pakku::RecMan::Client_github:hythm7_pupa_0" -> "Pakku::Spec_github:hythm7_0.0.6_0";
-
-    "Pakku::RecMan_github:hythm7_0.0.9_0" [color=gray];
-    "Pakku::RecMan_github:hythm7_0.0.9_0" -> "JSON::Fast_zef:timo_0.21.0_0";
-    "Pakku::RecMan_github:hythm7_0.0.9_0" -> "Pakku::Spec_github:hythm7_0.0.6_0";
-    "Pakku::RecMan_github:hythm7_0.0.9_0" -> "LibCurl_github:CurtTilmes_1.5_1";
-    "Pakku::RecMan_github:hythm7_0.0.9_0" -> "Badger_zef:raku-community-modules_1.2.0_0";
-    "Pakku::RecMan_github:hythm7_0.0.9_0" -> "DB::SQLite_cpan:CTILMES_0.7_1";
-    "Pakku::RecMan_github:hythm7_0.0.9_0" -> "Archive::Libarchive_zef:FRITH_0.0.17_0";
-    "Pakku::RecMan_github:hythm7_0.0.9_0" -> "Pakku::RecMan::Client_github:hythm7_0.0.7_0";
-    "Pakku::RecMan_github:hythm7_0.0.9_0" -> "Pakku::Meta_github:hythm7_0.0.4_0";
-    "Pakku::RecMan_github:hythm7_0.0.9_0" -> "File::Find_zef:raku-community-modules_0.2.5_0";
-    "Pakku::RecMan_github:hythm7_0.0.9_0" -> "Cro::HTTP_zef:cro_0.8.13_0";
-
-    "Test::META_zef:jonathanstowe_0.0.20_1.0" [color=violet];
-    "Test::META_zef:jonathanstowe_0.0.20_1.0" -> "License::SPDX_zef:jonathanstowe_3.29.0_1.0";
-    "Test::META_zef:jonathanstowe_0.0.20_1.0" -> "META6_zef:jonathanstowe_0.0.31_1.0";
-    "Test::META_zef:jonathanstowe_0.0.20_1.0" -> "URI_zef:raku-community-modules_0.3.8_0";
-
-    "Pakku::RecMan::Client_github:hythm7_0.0.7_0" [color=gray];
-    "Pakku::RecMan::Client_github:hythm7_0.0.7_0" -> "URI::Encode_zef:raku-community-modules_1.0_0";
-    "Pakku::RecMan::Client_github:hythm7_0.0.7_0" -> "LibCurl_github:CurtTilmes_1.5_1";
-    "Pakku::RecMan::Client_github:hythm7_0.0.7_0" -> "Retry_zef:hythm_0.0.5_0";
-    "Pakku::RecMan::Client_github:hythm7_0.0.7_0" -> "Pakku::Spec_github:hythm7_0.0.6_0";
-
-    "Rakudo::Perl6::Format__0.1_0" [color=gray];
-    "Rakudo::Perl6::Format__0.1_0" -> "Rakudo::Perl6::Parsing__1.0.1_0";
-
-    "Pakku::RecMan_github:hythm7_0.1.0_0" [color=gray];
-    "Pakku::RecMan_github:hythm7_0.1.0_0" -> "DB::SQLite_cpan:CTILMES_0.7_1";
-    "Pakku::RecMan_github:hythm7_0.1.0_0" -> "LibCurl_github:CurtTilmes_1.5_1";
-    "Pakku::RecMan_github:hythm7_0.1.0_0" -> "File::Find_zef:raku-community-modules_0.2.5_0";
-    "Pakku::RecMan_github:hythm7_0.1.0_0" -> "Pakku::Spec_github:hythm7_0.0.6_0";
-    "Pakku::RecMan_github:hythm7_0.1.0_0" -> "JSON::Fast_zef:timo_0.21.0_0";
-    "Pakku::RecMan_github:hythm7_0.1.0_0" -> "Pakku::RecMan::Client_github:hythm7_0.0.7_0";
-    "Pakku::RecMan_github:hythm7_0.1.0_0" -> "Badger_zef:raku-community-modules_1.2.0_0";
-    "Pakku::RecMan_github:hythm7_0.1.0_0" -> "Pakku::Meta_github:hythm7_0.0.4_0";
-    "Pakku::RecMan_github:hythm7_0.1.0_0" -> "Cro::HTTP_zef:cro_0.8.13_0";
-    "Pakku::RecMan_github:hythm7_0.1.0_0" -> "Archive::Libarchive_zef:FRITH_0.0.17_0";
-
-    "DateTime::Parse_github:sergot_0.9.3_0" [color=green];
-
-    "Pakku::RecMan_github:hythm7_0.0.3_0" [color=gray];
-    "Pakku::RecMan_github:hythm7_0.0.3_0" -> "Archive::Libarchive_zef:FRITH_0.0.17_0";
-    "Pakku::RecMan_github:hythm7_0.0.3_0" -> "Cro::HTTP_zef:cro_0.8.13_0";
-    "Pakku::RecMan_github:hythm7_0.0.3_0" -> "Pakku::Meta_github:hythm7_0.0.4_0";
-    "Pakku::RecMan_github:hythm7_0.0.3_0" -> "JSON::Fast_zef:timo_0.21.0_0";
-    "Pakku::RecMan_github:hythm7_0.0.3_0" -> "DB::SQLite_cpan:CTILMES_0.7_1";
-    "Pakku::RecMan_github:hythm7_0.0.3_0" -> "File::Find_zef:raku-community-modules_0.2.5_0";
-    "Pakku::RecMan_github:hythm7_0.0.3_0" -> "Pakku::RecMan::Client_github:hythm7_0.0.7_0";
-    "Pakku::RecMan_github:hythm7_0.0.3_0" -> "Badger_zef:raku-community-modules_1.2.0_0";
-    "Pakku::RecMan_github:hythm7_0.0.3_0" -> "Pakku::Spec_github:hythm7_0.0.6_0";
-    "Pakku::RecMan_github:hythm7_0.0.3_0" -> "LibCurl_github:CurtTilmes_1.5_1";
-
-    "CBOR::Simple_zef:japhb_0.1.4_0" [color=green];
-    "CBOR::Simple_zef:japhb_0.1.4_0" -> "TinyFloats_zef:japhb_0.0.5_0";
-
-    "Test::When_zef:raku-community-modules_2.1_0" [color=green];
-
-    "File::Find_zef:raku-community-modules_0.2.5_0" [color=green];
-
-    "IO::Socket::Async::SSL_zef:raku-community-modules_0.8.2_0" [color=yellowgreen];
-    "IO::Socket::Async::SSL_zef:raku-community-modules_0.8.2_0" -> "OpenSSL_zef:raku-community-modules_0.2.10_0";
-
-    "Rakudo::Perl6::Tracer__0.1.1_0" [color=red];
-    "Rakudo::Perl6::Tracer__0.1.1_0" -> "Rakudo::Perl6::Parsing__1.0.1_0";
-
-    "Pakku::RecMan::Client_github:hythm7_0.0.2_0" [color=gray];
-    "Pakku::RecMan::Client_github:hythm7_0.0.2_0" -> "Retry_zef:hythm_0.0.5_0";
-    "Pakku::RecMan::Client_github:hythm7_0.0.2_0" -> "Pakku::Spec_github:hythm7_0.0.6_0";
-    "Pakku::RecMan::Client_github:hythm7_0.0.2_0" -> "LibCurl_github:CurtTilmes_1.5_1";
-
-    "Pakku::RecMan::Client_github:hythm7_0.0.6_0" [color=gray];
-    "Pakku::RecMan::Client_github:hythm7_0.0.6_0" -> "Pakku::Spec_github:hythm7_0.0.6_0";
-    "Pakku::RecMan::Client_github:hythm7_0.0.6_0" -> "LibCurl_github:CurtTilmes_1.5_1";
-    "Pakku::RecMan::Client_github:hythm7_0.0.6_0" -> "URI::Encode_zef:raku-community-modules_1.0_0";
-    "Pakku::RecMan::Client_github:hythm7_0.0.6_0" -> "Retry_zef:hythm_0.0.5_0";
+    "DBIish_github:raku-community-modules_0.6.1_0" [color=gray];
+    "DBIish_github:raku-community-modules_0.6.1_0" -> "NativeHelpers::Blob_zef:raku-community-modules_0.1.13_0";
 
     "HTTP::HPACK_zef:raku-community-modules_1.0.3_0" [color=green];
 
-    "Retry_zef:hythm_0.0.5_0" [color=gray];
-    "Retry_zef:hythm_0.0.5_0" -> "Test::META_zef:jonathanstowe_0.0.20_1.0";
+    "Pakku::RecMan_github:hythm7_0.0.8_0" [color=gray];
+    "Pakku::RecMan_github:hythm7_0.0.8_0" -> "Archive::Libarchive_zef:FRITH_0.0.17_0";
+    "Pakku::RecMan_github:hythm7_0.0.8_0" -> "Cro::HTTP_zef:cro_0.8.13_0";
+    "Pakku::RecMan_github:hythm7_0.0.8_0" -> "JSON::Fast_zef:timo_0.21.0_0";
+    "Pakku::RecMan_github:hythm7_0.0.8_0" -> "LibCurl_github:CurtTilmes_1.5_1";
+    "Pakku::RecMan_github:hythm7_0.0.8_0" -> "DB::SQLite_cpan:CTILMES_0.7_1";
+    "Pakku::RecMan_github:hythm7_0.0.8_0" -> "Pakku::Spec_github:hythm7_0.0.6_0";
+    "Pakku::RecMan_github:hythm7_0.0.8_0" -> "Badger_zef:raku-community-modules_1.2.0_0";
+    "Pakku::RecMan_github:hythm7_0.0.8_0" -> "Pakku::Meta_github:hythm7_0.0.4_0";
+    "Pakku::RecMan_github:hythm7_0.0.8_0" -> "Pakku::RecMan::Client_github:hythm7_0.0.7_0";
+    "Pakku::RecMan_github:hythm7_0.0.8_0" -> "File::Find_zef:raku-community-modules_0.2.5_0";
+
+    "Rakudo_Yet Another Society_2026.11_0" [color=green];
+
+    "Pakku::RecMan::Client_github:hythm7_0.0.7_0" [color=gray];
+    "Pakku::RecMan::Client_github:hythm7_0.0.7_0" -> "Pakku::Spec_github:hythm7_0.0.6_0";
+    "Pakku::RecMan::Client_github:hythm7_0.0.7_0" -> "Retry_zef:hythm_0.0.5_0";
+    "Pakku::RecMan::Client_github:hythm7_0.0.7_0" -> "LibCurl_github:CurtTilmes_1.5_1";
+    "Pakku::RecMan::Client_github:hythm7_0.0.7_0" -> "URI::Encode_zef:raku-community-modules_1.0_0";
+
+    "JSON::Marshal_zef:jonathanstowe_0.0.25_1.0" [color=gray];
+    "JSON::Marshal_zef:jonathanstowe_0.0.25_1.0" -> "JSON::Fast_zef:timo_0.21.0_0";
+    "JSON::Marshal_zef:jonathanstowe_0.0.25_1.0" -> "JSON::Name_zef:jonathanstowe_0.0.7_1.0";
+    "JSON::Marshal_zef:jonathanstowe_0.0.25_1.0" -> "JSON::OptIn_zef:jonathanstowe_0.0.2_0";
 
     "Pakku::Meta_github:hythm7_0.0.4_0" [color=gray];
     "Pakku::Meta_github:hythm7_0.0.4_0" -> "Terminal::ANSIColor_zef:raku-community-modules_0.14_0";
     "Pakku::Meta_github:hythm7_0.0.4_0" -> "Pakku::Spec_github:hythm7_0.0.6_0";
 
-    "Rakudo::Perl6::Format__0.1_0" [color=gray];
-    "Rakudo::Perl6::Format__0.1_0" -> "Rakudo::Perl6::Parsing__1.0.1_0";
+    "Pakku::Spec_github:hythm7_0.0.6_0" [color=red];
 
-    "RakuPM_zef:skyter10086_1.12.2_1" [color=red];
-    "RakuPM_zef:skyter10086_1.12.2_1" -> "HTTP::Tinyish_zef:skaji_0.4.2_0";
-    "RakuPM_zef:skyter10086_1.12.2_1" -> "URI_zef:raku-community-modules_0.3.8_0";
-    "RakuPM_zef:skyter10086_1.12.2_1" -> "JSON::Fast_zef:timo_0.21.0_0";
+    "Pakku::RecMan::Client_github:hythm7_0.0.6_0" [color=gray];
+    "Pakku::RecMan::Client_github:hythm7_0.0.6_0" -> "LibCurl_github:CurtTilmes_1.5_1";
+    "Pakku::RecMan::Client_github:hythm7_0.0.6_0" -> "Pakku::Spec_github:hythm7_0.0.6_0";
+    "Pakku::RecMan::Client_github:hythm7_0.0.6_0" -> "Retry_zef:hythm_0.0.5_0";
+    "Pakku::RecMan::Client_github:hythm7_0.0.6_0" -> "URI::Encode_zef:raku-community-modules_1.0_0";
 
-    "if_zef:raku-community-modules_0.1.6_0" [color=green];
+    "Test::META_zef:jonathanstowe_0.0.20_1.0" [color=gray];
+    "Test::META_zef:jonathanstowe_0.0.20_1.0" -> "META6_zef:jonathanstowe_0.0.31_1.0";
+    "Test::META_zef:jonathanstowe_0.0.20_1.0" -> "URI_zef:raku-community-modules_0.3.8_0";
+    "Test::META_zef:jonathanstowe_0.0.20_1.0" -> "License::SPDX_zef:jonathanstowe_3.29.0_1.0";
 
-    "NativeHelpers::Blob_zef:raku-community-modules_0.1.13_0" [color=green];
+    "JSON::Class_zef:jonathanstowe_0.0.21_1.0" [color=gray];
+    "JSON::Class_zef:jonathanstowe_0.0.21_1.0" -> "JSON::OptIn_zef:jonathanstowe_0.0.2_0";
+    "JSON::Class_zef:jonathanstowe_0.0.21_1.0" -> "JSON::Unmarshal_zef:raku-community-modules_0.18_0";
+    "JSON::Class_zef:jonathanstowe_0.0.21_1.0" -> "JSON::Name_zef:jonathanstowe_0.0.7_1.0";
+    "JSON::Class_zef:jonathanstowe_0.0.21_1.0" -> "JSON::Fast_zef:timo_0.21.0_0";
+    "JSON::Class_zef:jonathanstowe_0.0.21_1.0" -> "JSON::Marshal_zef:jonathanstowe_0.0.25_1.0";
 
-    "JSON::Fast_zef:timo_0.21.0_0" [color=green];
+    "DB::SQLite_cpan:CTILMES_0.7_1" [color=gray];
+    "DB::SQLite_cpan:CTILMES_0.7_1" -> "BitEnum_cpan:CTILMES_0.5_1";
+    "DB::SQLite_cpan:CTILMES_0.7_1" -> "Test::When_zef:raku-community-modules_2.1_0";
+    "DB::SQLite_cpan:CTILMES_0.7_1" -> "DBIish_github:raku-community-modules_0.6.1_0";
+    "DB::SQLite_cpan:CTILMES_0.7_1" -> "DB_cpan:CTILMES_0.5_1";
+
+    "Pakku::RecMan::Client_github:hythm7_pupa_0" [color=gray];
+    "Pakku::RecMan::Client_github:hythm7_pupa_0" -> "LibCurl_github:CurtTilmes_1.5_1";
+    "Pakku::RecMan::Client_github:hythm7_pupa_0" -> "Pakku::Spec_github:hythm7_0.0.6_0";
+
+    "Digest_zef:grondilu_1.1.0_0" [color=green];
+
+    "File::Directory::Tree_zef:raku-community-modules_0.2_0" [color=green];
+
+    "Pakku::RecMan_github:hythm7_pupa_0" [color=gray];
+    "Pakku::RecMan_github:hythm7_pupa_0" -> "Pakku::RecMan::Client_github:hythm7_0.0.7_0";
+    "Pakku::RecMan_github:hythm7_pupa_0" -> "Cro::HTTP_zef:cro_0.8.13_0";
+    "Pakku::RecMan_github:hythm7_pupa_0" -> "DB::SQLite_cpan:CTILMES_0.7_1";
+    "Pakku::RecMan_github:hythm7_pupa_0" -> "Badger_zef:raku-community-modules_1.2.0_0";
+    "Pakku::RecMan_github:hythm7_pupa_0" -> "Pakku::Meta_github:hythm7_0.0.4_0";
+    "Pakku::RecMan_github:hythm7_pupa_0" -> "Archive::Libarchive_zef:FRITH_0.0.17_0";
+    "Pakku::RecMan_github:hythm7_pupa_0" -> "Pakku::Spec_github:hythm7_0.0.6_0";
+    "Pakku::RecMan_github:hythm7_pupa_0" -> "JSON::Fast_zef:timo_0.21.0_0";
+    "Pakku::RecMan_github:hythm7_pupa_0" -> "LibCurl_github:CurtTilmes_1.5_1";
+    "Pakku::RecMan_github:hythm7_pupa_0" -> "File::Find_zef:raku-community-modules_0.2.5_0";
+
+    "Archive::Libarchive::Raw_zef:FRITH_0.1.5_0" [color=gray];
+
+    "Pakku::RecMan_github:hythm7_0.0.5_0" [color=gray];
+    "Pakku::RecMan_github:hythm7_0.0.5_0" -> "File::Find_zef:raku-community-modules_0.2.5_0";
+    "Pakku::RecMan_github:hythm7_0.0.5_0" -> "Pakku::Spec_github:hythm7_0.0.6_0";
+    "Pakku::RecMan_github:hythm7_0.0.5_0" -> "Pakku::RecMan::Client_github:hythm7_0.0.7_0";
+    "Pakku::RecMan_github:hythm7_0.0.5_0" -> "Pakku::Meta_github:hythm7_0.0.4_0";
+    "Pakku::RecMan_github:hythm7_0.0.5_0" -> "Cro::HTTP_zef:cro_0.8.13_0";
+    "Pakku::RecMan_github:hythm7_0.0.5_0" -> "JSON::Fast_zef:timo_0.21.0_0";
+    "Pakku::RecMan_github:hythm7_0.0.5_0" -> "Archive::Libarchive_zef:FRITH_0.0.17_0";
+    "Pakku::RecMan_github:hythm7_0.0.5_0" -> "Badger_zef:raku-community-modules_1.2.0_0";
+    "Pakku::RecMan_github:hythm7_0.0.5_0" -> "LibCurl_github:CurtTilmes_1.5_1";
+    "Pakku::RecMan_github:hythm7_0.0.5_0" -> "DB::SQLite_cpan:CTILMES_0.7_1";
+
+    "JSON::Unmarshal_zef:raku-community-modules_0.18_0" [color=gray];
+    "JSON::Unmarshal_zef:raku-community-modules_0.18_0" -> "JSON::OptIn_zef:jonathanstowe_0.0.2_0";
+    "JSON::Unmarshal_zef:raku-community-modules_0.18_0" -> "JSON::Fast_zef:timo_0.21.0_0";
+    "JSON::Unmarshal_zef:raku-community-modules_0.18_0" -> "JSON::Name_zef:jonathanstowe_0.0.7_1.0";
+
+    "URI::Encode_zef:raku-community-modules_1.0_0" [color=gray];
+
+    "CBOR::Simple_zef:japhb_0.1.4_0" [color=green];
+    "CBOR::Simple_zef:japhb_0.1.4_0" -> "TinyFloats_zef:japhb_0.0.5_0";
+
+    "Pakku::RecMan::Client_github:hythm7_0.0.2_0" [color=gray];
+    "Pakku::RecMan::Client_github:hythm7_0.0.2_0" -> "Retry_zef:hythm_0.0.5_0";
+    "Pakku::RecMan::Client_github:hythm7_0.0.2_0" -> "LibCurl_github:CurtTilmes_1.5_1";
+    "Pakku::RecMan::Client_github:hythm7_0.0.2_0" -> "Pakku::Spec_github:hythm7_0.0.6_0";
+
+    "Pakku::RecMan_github:hythm7_0.0.3_0" [color=gray];
+    "Pakku::RecMan_github:hythm7_0.0.3_0" -> "Cro::HTTP_zef:cro_0.8.13_0";
+    "Pakku::RecMan_github:hythm7_0.0.3_0" -> "JSON::Fast_zef:timo_0.21.0_0";
+    "Pakku::RecMan_github:hythm7_0.0.3_0" -> "Pakku::Meta_github:hythm7_0.0.4_0";
+    "Pakku::RecMan_github:hythm7_0.0.3_0" -> "DB::SQLite_cpan:CTILMES_0.7_1";
+    "Pakku::RecMan_github:hythm7_0.0.3_0" -> "LibCurl_github:CurtTilmes_1.5_1";
+    "Pakku::RecMan_github:hythm7_0.0.3_0" -> "Archive::Libarchive_zef:FRITH_0.0.17_0";
+    "Pakku::RecMan_github:hythm7_0.0.3_0" -> "Pakku::Spec_github:hythm7_0.0.6_0";
+    "Pakku::RecMan_github:hythm7_0.0.3_0" -> "File::Find_zef:raku-community-modules_0.2.5_0";
+    "Pakku::RecMan_github:hythm7_0.0.3_0" -> "Badger_zef:raku-community-modules_1.2.0_0";
+    "Pakku::RecMan_github:hythm7_0.0.3_0" -> "Pakku::RecMan::Client_github:hythm7_0.0.7_0";
+
+    "Retry_zef:hythm_0.0.5_0" [color=gray];
+    "Retry_zef:hythm_0.0.5_0" -> "Test::META_zef:jonathanstowe_0.0.20_1.0";
+
+    "Base64_github:ugexe_0.1.0_0" [color=green];
+    "Base64_github:ugexe_0.1.0_0" -> "Rakudo_Yet Another Society_2026.11_0";
+
+    "Pakku::RecMan_github:hythm7_0.0.6_0" [color=gray];
+    "Pakku::RecMan_github:hythm7_0.0.6_0" -> "Pakku::RecMan::Client_github:hythm7_0.0.7_0";
+    "Pakku::RecMan_github:hythm7_0.0.6_0" -> "JSON::Fast_zef:timo_0.21.0_0";
+    "Pakku::RecMan_github:hythm7_0.0.6_0" -> "Archive::Libarchive_zef:FRITH_0.0.17_0";
+    "Pakku::RecMan_github:hythm7_0.0.6_0" -> "Pakku::Meta_github:hythm7_0.0.4_0";
+    "Pakku::RecMan_github:hythm7_0.0.6_0" -> "Cro::HTTP_zef:cro_0.8.13_0";
+    "Pakku::RecMan_github:hythm7_0.0.6_0" -> "DB::SQLite_cpan:CTILMES_0.7_1";
+    "Pakku::RecMan_github:hythm7_0.0.6_0" -> "Badger_zef:raku-community-modules_1.2.0_0";
+    "Pakku::RecMan_github:hythm7_0.0.6_0" -> "LibCurl_github:CurtTilmes_1.5_1";
+    "Pakku::RecMan_github:hythm7_0.0.6_0" -> "File::Find_zef:raku-community-modules_0.2.5_0";
+    "Pakku::RecMan_github:hythm7_0.0.6_0" -> "Pakku::Spec_github:hythm7_0.0.6_0";
+
+    "META6_zef:jonathanstowe_0.0.31_1.0" [color=gray];
+    "META6_zef:jonathanstowe_0.0.31_1.0" -> "JSON::Name_zef:jonathanstowe_0.0.7_1.0";
+    "META6_zef:jonathanstowe_0.0.31_1.0" -> "JSON::Class_zef:jonathanstowe_0.0.21_1.0";
+    "META6_zef:jonathanstowe_0.0.31_1.0" -> "JSON::Fast_zef:timo_0.21.0_0";
+
+    "Cro::TLS_zef:cro_0.8.10_0" [color=green];
+    "Cro::TLS_zef:cro_0.8.10_0" -> "IO::Socket::Async::SSL_zef:raku-community-modules_0.8.2_0";
+    "Cro::TLS_zef:cro_0.8.10_0" -> "Cro::Core_zef:cro_0.8.10_0";
+
+    "Cro::Core_zef:cro_0.8.10_0" [color=green];
+
+    "License::SPDX_zef:jonathanstowe_3.29.0_1.0" [color=gray];
+    "License::SPDX_zef:jonathanstowe_3.29.0_1.0" -> "JSON::Class_zef:jonathanstowe_0.0.21_1.0";
+
+    "IO::Path::ChildSecure__1.001011_0" [color=green];
+
+    "Pakku::RecMan::Client_github:hythm7_0.0.4_0" [color=gray];
+    "Pakku::RecMan::Client_github:hythm7_0.0.4_0" -> "URI::Encode_zef:raku-community-modules_1.0_0";
+    "Pakku::RecMan::Client_github:hythm7_0.0.4_0" -> "LibCurl_github:CurtTilmes_1.5_1";
+    "Pakku::RecMan::Client_github:hythm7_0.0.4_0" -> "Retry_zef:hythm_0.0.5_0";
+    "Pakku::RecMan::Client_github:hythm7_0.0.4_0" -> "Pakku::Spec_github:hythm7_0.0.6_0";
+
+    "Pakku::RecMan_github:hythm7_0.1.0_0" [color=gray];
+    "Pakku::RecMan_github:hythm7_0.1.0_0" -> "File::Find_zef:raku-community-modules_0.2.5_0";
+    "Pakku::RecMan_github:hythm7_0.1.0_0" -> "JSON::Fast_zef:timo_0.21.0_0";
+    "Pakku::RecMan_github:hythm7_0.1.0_0" -> "Badger_zef:raku-community-modules_1.2.0_0";
+    "Pakku::RecMan_github:hythm7_0.1.0_0" -> "Pakku::Meta_github:hythm7_0.0.4_0";
+    "Pakku::RecMan_github:hythm7_0.1.0_0" -> "Archive::Libarchive_zef:FRITH_0.0.17_0";
+    "Pakku::RecMan_github:hythm7_0.1.0_0" -> "DB::SQLite_cpan:CTILMES_0.7_1";
+    "Pakku::RecMan_github:hythm7_0.1.0_0" -> "Cro::HTTP_zef:cro_0.8.13_0";
+    "Pakku::RecMan_github:hythm7_0.1.0_0" -> "Pakku::Spec_github:hythm7_0.0.6_0";
+    "Pakku::RecMan_github:hythm7_0.1.0_0" -> "LibCurl_github:CurtTilmes_1.5_1";
+    "Pakku::RecMan_github:hythm7_0.1.0_0" -> "Pakku::RecMan::Client_github:hythm7_0.0.7_0";
+
+    "Rakudo::Perl6::Tracer__0.1.1_0" [color=red];
+    "Rakudo::Perl6::Tracer__0.1.1_0" -> "Rakudo::Perl6::Parsing__1.0.1_0";
+
+    "Badger_zef:raku-community-modules_1.2.0_0" [color=gray];
+
+    "File::Find_zef:raku-community-modules_0.2.5_0" [color=green];
+
+    "Archive::Libarchive_zef:FRITH_0.0.17_0" [color=gray];
+    "Archive::Libarchive_zef:FRITH_0.0.17_0" -> "NativeHelpers::Blob_zef:raku-community-modules_0.1.13_0";
+    "Archive::Libarchive_zef:FRITH_0.0.17_0" -> "Archive::Libarchive::Raw_zef:FRITH_0.1.5_0";
+
+    "DB_cpan:CTILMES_0.5_1" [color=gray];
+    "DB_cpan:CTILMES_0.5_1" -> "Test::META_zef:jonathanstowe_0.0.20_1.0";
+    "DB_cpan:CTILMES_0.5_1" -> "Test::When_zef:raku-community-modules_2.1_0";
+    "DB_cpan:CTILMES_0.5_1" -> "Concurrent::Stack_zef:raku-community-modules_1.3_0";
+
+    "Pakku::RecMan::Client_github:hythm7_0.0.5_0" [color=gray];
+    "Pakku::RecMan::Client_github:hythm7_0.0.5_0" -> "Retry_zef:hythm_0.0.5_0";
+    "Pakku::RecMan::Client_github:hythm7_0.0.5_0" -> "LibCurl_github:CurtTilmes_1.5_1";
+    "Pakku::RecMan::Client_github:hythm7_0.0.5_0" -> "Pakku::Spec_github:hythm7_0.0.6_0";
+    "Pakku::RecMan::Client_github:hythm7_0.0.5_0" -> "URI::Encode_zef:raku-community-modules_1.0_0";
+
+    "Pakku::RecMan_github:hythm7_0.0.4_0" [color=gray];
+    "Pakku::RecMan_github:hythm7_0.0.4_0" -> "DB::SQLite_cpan:CTILMES_0.7_1";
+    "Pakku::RecMan_github:hythm7_0.0.4_0" -> "Badger_zef:raku-community-modules_1.2.0_0";
+    "Pakku::RecMan_github:hythm7_0.0.4_0" -> "File::Find_zef:raku-community-modules_0.2.5_0";
+    "Pakku::RecMan_github:hythm7_0.0.4_0" -> "Cro::HTTP_zef:cro_0.8.13_0";
+    "Pakku::RecMan_github:hythm7_0.0.4_0" -> "Pakku::RecMan::Client_github:hythm7_0.0.7_0";
+    "Pakku::RecMan_github:hythm7_0.0.4_0" -> "Pakku::Meta_github:hythm7_0.0.4_0";
+    "Pakku::RecMan_github:hythm7_0.0.4_0" -> "LibCurl_github:CurtTilmes_1.5_1";
+    "Pakku::RecMan_github:hythm7_0.0.4_0" -> "JSON::Fast_zef:timo_0.21.0_0";
+    "Pakku::RecMan_github:hythm7_0.0.4_0" -> "Archive::Libarchive_zef:FRITH_0.0.17_0";
+    "Pakku::RecMan_github:hythm7_0.0.4_0" -> "Pakku::Spec_github:hythm7_0.0.6_0";
+
+    "Pakku::RecMan_github:hythm7_0.0.7_0" [color=gray];
+    "Pakku::RecMan_github:hythm7_0.0.7_0" -> "LibCurl_github:CurtTilmes_1.5_1";
+    "Pakku::RecMan_github:hythm7_0.0.7_0" -> "Archive::Libarchive_zef:FRITH_0.0.17_0";
+    "Pakku::RecMan_github:hythm7_0.0.7_0" -> "Pakku::RecMan::Client_github:hythm7_0.0.7_0";
+    "Pakku::RecMan_github:hythm7_0.0.7_0" -> "Pakku::Meta_github:hythm7_0.0.4_0";
+    "Pakku::RecMan_github:hythm7_0.0.7_0" -> "DB::SQLite_cpan:CTILMES_0.7_1";
+    "Pakku::RecMan_github:hythm7_0.0.7_0" -> "File::Find_zef:raku-community-modules_0.2.5_0";
+    "Pakku::RecMan_github:hythm7_0.0.7_0" -> "Pakku::Spec_github:hythm7_0.0.6_0";
+    "Pakku::RecMan_github:hythm7_0.0.7_0" -> "Cro::HTTP_zef:cro_0.8.13_0";
+    "Pakku::RecMan_github:hythm7_0.0.7_0" -> "Badger_zef:raku-community-modules_1.2.0_0";
+    "Pakku::RecMan_github:hythm7_0.0.7_0" -> "JSON::Fast_zef:timo_0.21.0_0";
+
+    "Terminal::ANSIColor_zef:raku-community-modules_0.14_0" [color=green];
+
+    "BitEnum_cpan:CTILMES_0.5_1" [color=gray];
+    "BitEnum_cpan:CTILMES_0.5_1" -> "Test::When_zef:raku-community-modules_2.1_0";
 
     "Pakku::RecMan_github:hythm7_0.0.2_0" [color=gray];
-    "Pakku::RecMan_github:hythm7_0.0.2_0" -> "File::Find_zef:raku-community-modules_0.2.5_0";
-    "Pakku::RecMan_github:hythm7_0.0.2_0" -> "JSON::Fast_zef:timo_0.21.0_0";
     "Pakku::RecMan_github:hythm7_0.0.2_0" -> "LibCurl_github:CurtTilmes_1.5_1";
-    "Pakku::RecMan_github:hythm7_0.0.2_0" -> "Archive::Libarchive_zef:FRITH_0.0.17_0";
-    "Pakku::RecMan_github:hythm7_0.0.2_0" -> "Badger_zef:raku-community-modules_1.2.0_0";
-    "Pakku::RecMan_github:hythm7_0.0.2_0" -> "Pakku::Meta_github:hythm7_0.0.4_0";
-    "Pakku::RecMan_github:hythm7_0.0.2_0" -> "DB::SQLite_cpan:CTILMES_0.7_1";
-    "Pakku::RecMan_github:hythm7_0.0.2_0" -> "Pakku::RecMan::Client_github:hythm7_0.0.7_0";
     "Pakku::RecMan_github:hythm7_0.0.2_0" -> "Cro::HTTP_zef:cro_0.8.13_0";
+    "Pakku::RecMan_github:hythm7_0.0.2_0" -> "File::Find_zef:raku-community-modules_0.2.5_0";
+    "Pakku::RecMan_github:hythm7_0.0.2_0" -> "DB::SQLite_cpan:CTILMES_0.7_1";
+    "Pakku::RecMan_github:hythm7_0.0.2_0" -> "Pakku::Meta_github:hythm7_0.0.4_0";
+    "Pakku::RecMan_github:hythm7_0.0.2_0" -> "JSON::Fast_zef:timo_0.21.0_0";
+    "Pakku::RecMan_github:hythm7_0.0.2_0" -> "Archive::Libarchive_zef:FRITH_0.0.17_0";
+    "Pakku::RecMan_github:hythm7_0.0.2_0" -> "Pakku::RecMan::Client_github:hythm7_0.0.7_0";
     "Pakku::RecMan_github:hythm7_0.0.2_0" -> "Pakku::Spec_github:hythm7_0.0.6_0";
+    "Pakku::RecMan_github:hythm7_0.0.2_0" -> "Badger_zef:raku-community-modules_1.2.0_0";
 
-    "Pakku::RecMan::Client_github:hythm7_0.0.1_0" [color=gray];
-    "Pakku::RecMan::Client_github:hythm7_0.0.1_0" -> "Pakku::Spec_github:hythm7_0.0.6_0";
-    "Pakku::RecMan::Client_github:hythm7_0.0.1_0" -> "LibCurl_github:CurtTilmes_1.5_1";
-    "Pakku::RecMan::Client_github:hythm7_0.0.1_0" -> "Retry_zef:hythm_0.0.5_0";
+    "MIME::Base64_zef:raku-community-modules_1.2.5_0" [color=green];
+
+    "DateTime::Parse_github:sergot_0.9.3_0" [color=green];
 
 
 }

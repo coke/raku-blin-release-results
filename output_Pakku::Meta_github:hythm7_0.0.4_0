@@ -1,15 +1,15 @@
-Running as unit: run-p906506-i915139.service; invocation ID: 0bb3200ce1ad4779af5558b46206ec60
+Running as unit: run-p1772696-i1716066.service; invocation ID: 6d3cf47d18bb4db1b444eb02f56012ca
 Press ^] three times within 1s to disconnect TTY.
 The following candidates are already installed: Pakku::Meta
 ===> Searching for: Pakku::Meta
 ===> Found: Pakku:ver<chou.5>:auth<zef:hythm>:api<0> [via Zef::Repository::Ecosystems<fez>]
-[Pakku] Command: curl --silent -L -o /home/coke/sandbox/blin/data/zef-data/tmp/1797431422.906507.5305.7956340045275/2d2f60313bda02445d1d1d3e5911ac5a0c01dcda.tar.gz https://360.zef.pm/P/AK/PAKKU/2d2f60313bda02445d1d1d3e5911ac5a0c01dcda.tar.gz
-===> Fetching [OK]: Pakku:ver<chou.5>:auth<zef:hythm>:api<0> to /home/coke/sandbox/blin/data/zef-data/tmp/1797431422.906507.5305.7956340045275/2d2f60313bda02445d1d1d3e5911ac5a0c01dcda.tar.gz
+[Pakku] Command: curl --silent -L -o /home/coke/sandbox/blin/data/zef-data/tmp/1797463351.1772697.6396.73516110322/2d2f60313bda02445d1d1d3e5911ac5a0c01dcda.tar.gz https://360.zef.pm/P/AK/PAKKU/2d2f60313bda02445d1d1d3e5911ac5a0c01dcda.tar.gz
+===> Fetching [OK]: Pakku:ver<chou.5>:auth<zef:hythm>:api<0> to /home/coke/sandbox/blin/data/zef-data/tmp/1797463351.1772697.6396.73516110322/2d2f60313bda02445d1d1d3e5911ac5a0c01dcda.tar.gz
 [Pakku] Command: tar -t -f ./2d2f60313bda02445d1d1d3e5911ac5a0c01dcda.tar.gz
 [Pakku] Command: tar -xvf ./2d2f60313bda02445d1d1d3e5911ac5a0c01dcda.tar.gz -C ../2d2f60313bda02445d1d1d3e5911ac5a0c01dcda.tar.gz
 ===> Extraction [OK]: Pakku::Meta to /home/coke/sandbox/blin/data/zef-data/tmp/2d2f60313bda02445d1d1d3e5911ac5a0c01dcda.tar.gz
 ===> Testing: Pakku:ver<chou.5>:auth<zef:hythm>:api<0>
-[Pakku] Command: /tmp/whateverable/rakudo-moar/1517bb3d9434789df95380134110b8e665b2d1c6/bin/perl6 -I /home/coke/sandbox/blin/data/zef-data/tmp/2d2f60313bda02445d1d1d3e5911ac5a0c01dcda.tar.gz/dist t/add-ecosystem.rakutest
+[Pakku] Command: /tmp/whateverable/rakudo-moar/a4f00dea7edb14d925325a9add11e9fcb1fb420c/bin/perl6 -I /home/coke/sandbox/blin/data/zef-data/tmp/2d2f60313bda02445d1d1d3e5911ac5a0c01dcda.tar.gz/dist t/add-ecosystem.rakutest
 [Pakku] ok 1 - add Fixture::Bar from an ecosystem index
 [Pakku] ok 2 - Fixture::Bar is installed from the tarball
 [Pakku] ok 3 - its dependency too
@@ -22,8 +22,8 @@ The following candidates are already installed: Pakku::Meta
 [Pakku] ok 10 - add a git repository
 [Pakku] ok 11 - the dist from the repository is installed
 [Pakku] 1..11
-[Pakku] Command: /tmp/whateverable/rakudo-moar/1517bb3d9434789df95380134110b8e665b2d1c6/bin/perl6 -I /home/coke/sandbox/blin/data/zef-data/tmp/2d2f60313bda02445d1d1d3e5911ac5a0c01dcda.tar.gz/dist t/add-precomp.rakutest
-[Pakku] # Subtest: add to /tmp/pakku-add-precomp-test-906756/custom
+[Pakku] Command: /tmp/whateverable/rakudo-moar/a4f00dea7edb14d925325a9add11e9fcb1fb420c/bin/perl6 -I /home/coke/sandbox/blin/data/zef-data/tmp/2d2f60313bda02445d1d1d3e5911ac5a0c01dcda.tar.gz/dist t/add-precomp.rakutest
+[Pakku] # Subtest: add to /tmp/pakku-add-precomp-test-1772846/custom
 [Pakku]     ok 1 - add Fixture::Bar, with Fixture::Foo and Fixture::Qux beside each other
 [Pakku]     ok 2 - installed in the path itself
 [Pakku]     ok 3 - every unit was precompiled
@@ -34,7 +34,7 @@ The following candidates are already installed: Pakku::Meta
 [Pakku]     ok 8 - every unit loads after the second add
 [Pakku]     ok 9 - and loading recompiled nothing, neither the new dist nor the ones before it
 [Pakku]     1..9
-[Pakku] ok 1 - add to /tmp/pakku-add-precomp-test-906756/custom
+[Pakku] ok 1 - add to /tmp/pakku-add-precomp-test-1772846/custom
 [Pakku] # Subtest: add to home
 [Pakku]     ok 1 - add Fixture::Bar, with Fixture::Foo and Fixture::Qux beside each other
 [Pakku]     ok 2 - the stage moved in, not installed and precompiled again
@@ -42,17 +42,17 @@ The following candidates are already installed: Pakku::Meta
 [Pakku]     # Failed test 'every unit was precompiled'
 [Pakku]     # at t/add-precomp.rakutest line 61
 [Pakku]     # precomp: 
-[Pakku] Failed to get the directory contents of '/tmp/pakku-add-precomp-test-906756/.raku/dist': Failed to open dir: no such file or directory
+[Pakku] Failed to get the directory contents of '/tmp/pakku-add-precomp-test-1772846/.raku/dist': Failed to open dir: no such file or directory
 [Pakku]   in sub load at t/add-precomp.rakutest line 41
 [Pakku]   in block  at t/add-precomp.rakutest line 63
 [Pakku]   in block <unit> at t/add-precomp.rakutest line 49
-[Pakku] Command: /tmp/whateverable/rakudo-moar/1517bb3d9434789df95380134110b8e665b2d1c6/bin/perl6 -I /home/coke/sandbox/blin/data/zef-data/tmp/2d2f60313bda02445d1d1d3e5911ac5a0c01dcda.tar.gz/dist t/add-serial.rakutest
+[Pakku] Command: /tmp/whateverable/rakudo-moar/a4f00dea7edb14d925325a9add11e9fcb1fb420c/bin/perl6 -I /home/coke/sandbox/blin/data/zef-data/tmp/2d2f60313bda02445d1d1d3e5911ac5a0c01dcda.tar.gz/dist t/add-serial.rakutest
 [Pakku] ok 1 - serial add of Fixture::Bar into a custom repo
 [Pakku] ok 2 - Fixture::Bar is installed
 [Pakku] ok 3 - its dependency too
 [Pakku] ok 4 - bin wrapper for bar was deployed
 [Pakku] 1..4
-[Pakku] Command: /tmp/whateverable/rakudo-moar/1517bb3d9434789df95380134110b8e665b2d1c6/bin/perl6 -I /home/coke/sandbox/blin/data/zef-data/tmp/2d2f60313bda02445d1d1d3e5911ac5a0c01dcda.tar.gz/dist t/add.rakutest
+[Pakku] Command: /tmp/whateverable/rakudo-moar/a4f00dea7edb14d925325a9add11e9fcb1fb420c/bin/perl6 -I /home/coke/sandbox/blin/data/zef-data/tmp/2d2f60313bda02445d1d1d3e5911ac5a0c01dcda.tar.gz/dist t/add.rakutest
 [Pakku] ok 1 - Create Pakku with the fixture recman
 [Pakku] ok 2 - refresh with no recman names dispatches
 [Pakku] ok 3 - refresh with a recman name dispatches
@@ -74,7 +74,7 @@ The following candidates are already installed: Pakku::Meta
 [Pakku] ok 19 - add a dist that has a Build.rakumod
 [Pakku] ok 20 - Build.rakumod ran, and was given its directory
 [Pakku] 1..20
-[Pakku] Command: /tmp/whateverable/rakudo-moar/1517bb3d9434789df95380134110b8e665b2d1c6/bin/perl6 -I /home/coke/sandbox/blin/data/zef-data/tmp/2d2f60313bda02445d1d1d3e5911ac5a0c01dcda.tar.gz/dist t/archive.rakutest
+[Pakku] Command: /tmp/whateverable/rakudo-moar/a4f00dea7edb14d925325a9add11e9fcb1fb420c/bin/perl6 -I /home/coke/sandbox/blin/data/zef-data/tmp/2d2f60313bda02445d1d1d3e5911ac5a0c01dcda.tar.gz/dist t/archive.rakutest
 [Pakku] ok 1 - extract Foo-0.2.tar.gz
 [Pakku] ok 2 - META6.json lands at the destination root (Foo-0.2 layout)
 [Pakku] ok 3 - extract Baz-1.0.tar.gz
@@ -148,11 +148,11 @@ The following candidates are already installed: Pakku::Meta
 [Pakku]     ok 2 - right exception type (X::Pakku::Archive)
 [Pakku] ok 28 - a missing archive throws X::Pakku::Archive
 [Pakku] 1..28
-[Pakku] Command: /tmp/whateverable/rakudo-moar/1517bb3d9434789df95380134110b8e665b2d1c6/bin/perl6 -I /home/coke/sandbox/blin/data/zef-data/tmp/2d2f60313bda02445d1d1d3e5911ac5a0c01dcda.tar.gz/dist t/cache.rakutest
+[Pakku] Command: /tmp/whateverable/rakudo-moar/a4f00dea7edb14d925325a9add11e9fcb1fb420c/bin/perl6 -I /home/coke/sandbox/blin/data/zef-data/tmp/2d2f60313bda02445d1d1d3e5911ac5a0c01dcda.tar.gz/dist t/cache.rakutest
 [Pakku] ok 1 - Create Pakku::Cache
 [Pakku] ok 2 - Pakku::Cache type
 [Pakku] 1..2
-[Pakku] Command: /tmp/whateverable/rakudo-moar/1517bb3d9434789df95380134110b8e665b2d1c6/bin/perl6 -I /home/coke/sandbox/blin/data/zef-data/tmp/2d2f60313bda02445d1d1d3e5911ac5a0c01dcda.tar.gz/dist t/cmd.rakutest
+[Pakku] Command: /tmp/whateverable/rakudo-moar/a4f00dea7edb14d925325a9add11e9fcb1fb420c/bin/perl6 -I /home/coke/sandbox/blin/data/zef-data/tmp/2d2f60313bda02445d1d1d3e5911ac5a0c01dcda.tar.gz/dist t/cmd.rakutest
 [Pakku] ok 1 - add Spec
 [Pakku] ok 2 - add ./dist
 [Pakku] ok 3 - add /path/to/dist
@@ -298,7 +298,7 @@ The following candidates are already installed: Pakku::Meta
 [Pakku] ok 143 - config add enable: no parse
 [Pakku] ok 144 - add
 [Pakku] 1..144
-[Pakku] Command: /tmp/whateverable/rakudo-moar/1517bb3d9434789df95380134110b8e665b2d1c6/bin/perl6 -I /home/coke/sandbox/blin/data/zef-data/tmp/2d2f60313bda02445d1d1d3e5911ac5a0c01dcda.tar.gz/dist t/config.rakutest
+[Pakku] Command: /tmp/whateverable/rakudo-moar/a4f00dea7edb14d925325a9add11e9fcb1fb420c/bin/perl6 -I /home/coke/sandbox/blin/data/zef-data/tmp/2d2f60313bda02445d1d1d3e5911ac5a0c01dcda.tar.gz/dist t/config.rakutest
 [Pakku] ok 1 - create new config
 [Pakku] ok 2 - enable option
 [Pakku] ok 3 - confirm enable option in config file
@@ -400,7 +400,7 @@ The following candidates are already installed: Pakku::Meta
 [Pakku] ok 71 - reset config module
 [Pakku] ok 72 - reset config
 [Pakku] 1..72
-[Pakku] Command: /tmp/whateverable/rakudo-moar/1517bb3d9434789df95380134110b8e665b2d1c6/bin/perl6 -I /home/coke/sandbox/blin/data/zef-data/tmp/2d2f60313bda02445d1d1d3e5911ac5a0c01dcda.tar.gz/dist t/core.rakutest
+[Pakku] Command: /tmp/whateverable/rakudo-moar/a4f00dea7edb14d925325a9add11e9fcb1fb420c/bin/perl6 -I /home/coke/sandbox/blin/data/zef-data/tmp/2d2f60313bda02445d1d1d3e5911ac5a0c01dcda.tar.gz/dist t/core.rakutest
 [Pakku] ok 1 - Compose Pakku::Core
 [Pakku] ok 2 - Native dependency exists
 [Pakku] ok 3 - Native dependency missing
@@ -433,7 +433,7 @@ The following candidates are already installed: Pakku::Meta
 [Pakku] ok 25 - a group with a member nobody has is passed over for the next alternative
 [Pakku] ok 26 - no module of Pakku loads CompUnit::Repository::Staging at compile time
 [Pakku] 1..26
-[Pakku] Command: /tmp/whateverable/rakudo-moar/1517bb3d9434789df95380134110b8e665b2d1c6/bin/perl6 -I /home/coke/sandbox/blin/data/zef-data/tmp/2d2f60313bda02445d1d1d3e5911ac5a0c01dcda.tar.gz/dist t/fetch.rakutest
+[Pakku] Command: /tmp/whateverable/rakudo-moar/a4f00dea7edb14d925325a9add11e9fcb1fb420c/bin/perl6 -I /home/coke/sandbox/blin/data/zef-data/tmp/2d2f60313bda02445d1d1d3e5911ac5a0c01dcda.tar.gz/dist t/fetch.rakutest
 [Pakku] ok 1 - a backend was probed: libcurl
 [Pakku] ok 2 - a plain path is copied
 [Pakku] ok 3 - copied file has the same size
@@ -455,11 +455,11 @@ The following candidates are already installed: Pakku::Meta
 [Pakku] ok 11 - # SKIP set PAKKU_TEST_NETWORK=1 to exercise a real https download
 [Pakku] ok 12 - # SKIP set PAKKU_TEST_NETWORK=1 to exercise a real https download
 [Pakku] 1..12
-[Pakku] Command: /tmp/whateverable/rakudo-moar/1517bb3d9434789df95380134110b8e665b2d1c6/bin/perl6 -I /home/coke/sandbox/blin/data/zef-data/tmp/2d2f60313bda02445d1d1d3e5911ac5a0c01dcda.tar.gz/dist t/log.rakutest
+[Pakku] Command: /tmp/whateverable/rakudo-moar/a4f00dea7edb14d925325a9add11e9fcb1fb420c/bin/perl6 -I /home/coke/sandbox/blin/data/zef-data/tmp/2d2f60313bda02445d1d1d3e5911ac5a0c01dcda.tar.gz/dist t/log.rakutest
 [Pakku] ok 1 - Create Pakku::Log
 [Pakku] ok 2 - Pakku::Log type
 [Pakku] 1..2
-[Pakku] Command: /tmp/whateverable/rakudo-moar/1517bb3d9434789df95380134110b8e665b2d1c6/bin/perl6 -I /home/coke/sandbox/blin/data/zef-data/tmp/2d2f60313bda02445d1d1d3e5911ac5a0c01dcda.tar.gz/dist t/meta.rakutest
+[Pakku] Command: /tmp/whateverable/rakudo-moar/a4f00dea7edb14d925325a9add11e9fcb1fb420c/bin/perl6 -I /home/coke/sandbox/blin/data/zef-data/tmp/2d2f60313bda02445d1d1d3e5911ac5a0c01dcda.tar.gz/dist t/meta.rakutest
 [Pakku] ok 1 - Create Meta object
 [Pakku] ok 2 - Meta object is correct type
 [Pakku] ok 3 - Stringfy
@@ -515,9 +515,9 @@ The following candidates are already installed: Pakku::Meta
 [Pakku] ok 33 - a list inside depends is a group
 [Pakku] ok 34 - an empty dependency is no dependency, a broken one is skipped
 [Pakku] 1..34
-[Pakku] Command: /tmp/whateverable/rakudo-moar/1517bb3d9434789df95380134110b8e665b2d1c6/bin/perl6 -I /home/coke/sandbox/blin/data/zef-data/tmp/2d2f60313bda02445d1d1d3e5911ac5a0c01dcda.tar.gz/dist t/network.rakutest
+[Pakku] Command: /tmp/whateverable/rakudo-moar/a4f00dea7edb14d925325a9add11e9fcb1fb420c/bin/perl6 -I /home/coke/sandbox/blin/data/zef-data/tmp/2d2f60313bda02445d1d1d3e5911ac5a0c01dcda.tar.gz/dist t/network.rakutest
 [Pakku] 1..0 # Skipped: set PAKKU_TEST_NETWORK=1 to talk to fez and REA
-[Pakku] Command: /tmp/whateverable/rakudo-moar/1517bb3d9434789df95380134110b8e665b2d1c6/bin/perl6 -I /home/coke/sandbox/blin/data/zef-data/tmp/2d2f60313bda02445d1d1d3e5911ac5a0c01dcda.tar.gz/dist t/recman.rakutest
+[Pakku] Command: /tmp/whateverable/rakudo-moar/a4f00dea7edb14d925325a9add11e9fcb1fb420c/bin/perl6 -I /home/coke/sandbox/blin/data/zef-data/tmp/2d2f60313bda02445d1d1d3e5911ac5a0c01dcda.tar.gz/dist t/recman.rakutest
 [Pakku] ok 1 - local: newest version wins regardless of directory order
 [Pakku] ok 2 - local: version range and auth constraint
 [Pakku] ok 3 - local: lookup by provided unit
@@ -596,7 +596,7 @@ The following candidates are already installed: Pakku::Meta
 [Pakku]     ok 2 - right exception type (X::Pakku::Index)
 [Pakku] ok 65 - dispatcher: the norefresh override applies to every ecosystem
 [Pakku] 1..65
-[Pakku] Command: /tmp/whateverable/rakudo-moar/1517bb3d9434789df95380134110b8e665b2d1c6/bin/perl6 -I /home/coke/sandbox/blin/data/zef-data/tmp/2d2f60313bda02445d1d1d3e5911ac5a0c01dcda.tar.gz/dist t/spec.rakutest
+[Pakku] Command: /tmp/whateverable/rakudo-moar/a4f00dea7edb14d925325a9add11e9fcb1fb420c/bin/perl6 -I /home/coke/sandbox/blin/data/zef-data/tmp/2d2f60313bda02445d1d1d3e5911ac5a0c01dcda.tar.gz/dist t/spec.rakutest
 [Pakku] ok 1 - Spec
 [Pakku] ok 2 - Spec::Spec
 [Pakku] ok 3 - Spec::Spec:ver<0.42>
@@ -869,11 +869,11 @@ The following candidates are already installed: Pakku::Meta
 [Pakku] ok 154 - Fixture::Foo:auth(/^cpan/) does not match the installed Fixture::Foo 0.2
 [Pakku] ok 155 - Fixture::Foo:api(* > 0) does not match the installed Fixture::Foo 0.2
 [Pakku] 1..155
-[Pakku] Command: /tmp/whateverable/rakudo-moar/1517bb3d9434789df95380134110b8e665b2d1c6/bin/perl6 -I /home/coke/sandbox/blin/data/zef-data/tmp/2d2f60313bda02445d1d1d3e5911ac5a0c01dcda.tar.gz/dist t/update.rakutest
+[Pakku] Command: /tmp/whateverable/rakudo-moar/a4f00dea7edb14d925325a9add11e9fcb1fb420c/bin/perl6 -I /home/coke/sandbox/blin/data/zef-data/tmp/2d2f60313bda02445d1d1d3e5911ac5a0c01dcda.tar.gz/dist t/update.rakutest
 [Pakku] ok 1 - Fixture::Foo 0.1 and Fixture::Qux, which needs a Fixture::Foo
 [Pakku] ok 2 - update Fixture::Foo
 [Pakku] ok 3 - only Fixture::Foo was looked up, not Fixture::Qux
-[Pakku] Failed to get the directory contents of '/tmp/pakku-update-test-907401/.raku/dist': Failed to open dir: no such file or directory
+[Pakku] Failed to get the directory contents of '/tmp/pakku-update-test-1773297/.raku/dist': Failed to open dir: no such file or directory
 [Pakku]   in sub installed at t/update.rakutest line 37
 [Pakku]   in block <unit> at t/update.rakutest line 46
 ===> Testing [FAIL]: Pakku:ver<chou.5>:auth<zef:hythm>:api<0>
@@ -885,6 +885,6 @@ The following candidates are already installed: Pakku::Meta
 /home/coke/sandbox/blin/installed/Pakku::Meta_github:hythm7_0.0.4_0/bin
           Finished with result: success
 Main processes terminated with: code=exited, status=0/SUCCESS
-               Service runtime: 58.944s
-             CPU time consumed: 1min 25.486s
-                   Memory peak: 1.3G (swap: 0B)
+               Service runtime: 45.068s
+             CPU time consumed: 1min 5.086s
+                   Memory peak: 1.2G (swap: 0B)

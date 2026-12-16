@@ -1,14 +1,14 @@
-Running as unit: run-p864537-i926156.service
+Running as unit: run-p1744041-i1733980.service
 Press ^] three times within 1s to disconnect TTY.
 ===> Searching for: UML::Translators
 ===> Found: UML::Translators:ver<0.1.8>:auth<zef:antononcube>:api<1> [via Zef::Repository::Ecosystems<fez>]
-[UML::Translators] Command: curl --silent -L -o /home/coke/sandbox/blin/data/zef-data/tmp/1797430120.864543.7255.317532835773/2e2bb3a0fe12136317b0e7a899e84318a35e1efa.tar.gz https://360.zef.pm/U/ML/UML_TRANSLATORS/2e2bb3a0fe12136317b0e7a899e84318a35e1efa.tar.gz
-===> Fetching [OK]: UML::Translators:ver<0.1.8>:auth<zef:antononcube>:api<1> to /home/coke/sandbox/blin/data/zef-data/tmp/1797430120.864543.7255.317532835773/2e2bb3a0fe12136317b0e7a899e84318a35e1efa.tar.gz
+[UML::Translators] Command: curl --silent -L -o /home/coke/sandbox/blin/data/zef-data/tmp/1797462248.1744052.7833.004333618627/2e2bb3a0fe12136317b0e7a899e84318a35e1efa.tar.gz https://360.zef.pm/U/ML/UML_TRANSLATORS/2e2bb3a0fe12136317b0e7a899e84318a35e1efa.tar.gz
+===> Fetching [OK]: UML::Translators:ver<0.1.8>:auth<zef:antononcube>:api<1> to /home/coke/sandbox/blin/data/zef-data/tmp/1797462248.1744052.7833.004333618627/2e2bb3a0fe12136317b0e7a899e84318a35e1efa.tar.gz
 [UML::Translators] Command: tar -t -f ./2e2bb3a0fe12136317b0e7a899e84318a35e1efa.tar.gz
 [UML::Translators] Command: tar -xvf ./2e2bb3a0fe12136317b0e7a899e84318a35e1efa.tar.gz -C ../2e2bb3a0fe12136317b0e7a899e84318a35e1efa.tar.gz
 ===> Extraction [OK]: UML::Translators to /home/coke/sandbox/blin/data/zef-data/tmp/2e2bb3a0fe12136317b0e7a899e84318a35e1efa.tar.gz
 ===> Testing: UML::Translators:ver<0.1.8>:auth<zef:antononcube>:api<1>
-[UML::Translators] Command: /tmp/whateverable/rakudo-moar/1517bb3d9434789df95380134110b8e665b2d1c6/bin/perl6 -I /home/coke/sandbox/blin/data/zef-data/tmp/2e2bb3a0fe12136317b0e7a899e84318a35e1efa.tar.gz/dist t/01-over-classes.rakutest
+[UML::Translators] Command: /tmp/whateverable/rakudo-moar/a4f00dea7edb14d925325a9add11e9fcb1fb420c/bin/perl6 -I /home/coke/sandbox/blin/data/zef-data/tmp/2e2bb3a0fe12136317b0e7a899e84318a35e1efa.tar.gz/dist t/01-over-classes.rakutest
 [UML::Translators] 1..7
 [UML::Translators] ok 1 - to-plant-uml-spec call
 [UML::Translators] ok 2 - to-wl-uml-spec call
@@ -22,7 +22,7 @@ Press ^] three times within 1s to disconnect TTY.
 [UML::Translators] ok 6 - to-uml-spec call with remove=><D>
 [UML::Translators] ok 7 - to-uml-spec call with remove=><D> has "remove D"
 [UML::Translators] # You failed 1 test of 7
-[UML::Translators] Command: /tmp/whateverable/rakudo-moar/1517bb3d9434789df95380134110b8e665b2d1c6/bin/perl6 -I /home/coke/sandbox/blin/data/zef-data/tmp/2e2bb3a0fe12136317b0e7a899e84318a35e1efa.tar.gz/dist t/02-over-grammars.rakutest
+[UML::Translators] Command: /tmp/whateverable/rakudo-moar/a4f00dea7edb14d925325a9add11e9fcb1fb420c/bin/perl6 -I /home/coke/sandbox/blin/data/zef-data/tmp/2e2bb3a0fe12136317b0e7a899e84318a35e1efa.tar.gz/dist t/02-over-grammars.rakutest
 [UML::Translators] 1..5
 [UML::Translators] ok 1 - to-plant-uml-spec call
 [UML::Translators] ok 2 - to-wl-uml-spec call
@@ -32,12 +32,12 @@ Press ^] three times within 1s to disconnect TTY.
 [UML::Translators] # at t/02-over-grammars.rakutest line 36
 [UML::Translators] # expected: 'True'
 [UML::Translators] #      got: 'False'
+[UML::Translators] not ok 5 - Expected methods
 [UML::Translators] # Failed test 'Expected methods'
 [UML::Translators] # at t/02-over-grammars.rakutest line 47
 [UML::Translators] # expected: 'True'
 [UML::Translators] #      got: 'False'
 [UML::Translators] # You failed 2 tests of 5
-[UML::Translators] not ok 5 - Expected methods
 ===> Testing [FAIL]: UML::Translators:ver<0.1.8>:auth<zef:antononcube>:api<1>
 [UML::Translators] Failed to get passing tests, but continuing with --force-test
 ===> Installing: UML::Translators:ver<0.1.8>:auth<zef:antononcube>:api<1>
@@ -47,6 +47,6 @@ Press ^] three times within 1s to disconnect TTY.
 /home/coke/sandbox/blin/installed/UML::Translators_zef:antononcube_0.1.8_1/bin
           Finished with result: success
 Main processes terminated with: code=exited, status=0/SUCCESS
-               Service runtime: 43.329s
-             CPU time consumed: 25.541s
-                   Memory peak: 823M (swap: 0B)
+               Service runtime: 29.093s
+             CPU time consumed: 19.467s
+                   Memory peak: 854.1M (swap: 0B)
